@@ -113,7 +113,7 @@ def write_pdf(path: Path) -> None:
     pdf.setTitle("DexHand D60 cylinder AprilTags")
     pdf.setAuthor("robot-assets")
     pdf.setFont("Helvetica-Bold", 12)
-    pdf.drawCentredString(page_w / 2, page_h - mm(18), "D60 x H80 cylinder | tag36h11")
+    pdf.drawCentredString(page_w / 2, page_h - mm(18), "D60 x H100 cylinder | tag36h11")
     pdf.setFont("Helvetica", 8)
     pdf.drawCentredString(
         page_w / 2,

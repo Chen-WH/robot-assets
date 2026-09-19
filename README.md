@@ -48,4 +48,4 @@ A unified robot asset repository, covering robot descriptions, geometric resourc
 ## Reorientation Objects
 
 - reorientation_cube: Cube MJCF and tag36h11 print/physical-layout assets for 50, 60, and 70 mm pine cubes.
-- reorientation_cylinder: Nominal 60 mm diameter by 80 mm wooden-cylinder MJCF and proposed top/bottom tag36h11 assets.
+- reorientation_cylinder: 60 mm diameter by 100 mm cylinder (118.65 g) MJCF and proposed top/bottom tag36h11 assets.

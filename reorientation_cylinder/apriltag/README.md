@@ -1,7 +1,7 @@
 # DexHand Cylinder AprilTags
 
 Print-ready AprilTag 3 `tag36h11` labels for the nominal 60 mm diameter by
-80 mm tall wooden cylinder.
+100 mm tall cylinder (the end faces are the same 60 mm, so the labels are unchanged).
 
 ## Proposed attachment
 
