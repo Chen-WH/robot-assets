@@ -7,7 +7,7 @@
     "armhand-mjlab": {"path": "~/Git/armhand-mjlab", "commit": "6b75d0f", "docs": ["docs/01-驱动与接触建模.md", "docs/04-踩过的坑.md", "docs/07-真机部署.md", "docs/09-真机实验操作手册.md", "docs/10-耦合与旋转各向异性.md sec 21"]},
     "MimicMap-paper": {"path": "~/research/MimicMap-paper", "commit": "4e06e21", "docs": ["research/calibration/README.md", "research/calibration/linkage_identification.zh-CN.md", "research/hardware/README.md", "research/execution/README.md"]},
     "SpinScope-paper": {"path": "~/research/SpinScope-paper", "note": "results/coupling_study_record.md and results/armfit_2026-10-22 are verbatim copies of armhand-mjlab; no independent identification"},
-    "vendor": ["../末端指节映射关系.csv", "../021_DIP_PIP_分指对应角度完整.xlsx", "params.txt (removed 2026-11-04; git show 2133671:dexrobot_021/params.txt)", "Yuan et al. 2025 RA-L (DexHand 021)"]
+    "vendor": ["../末端指节映射关系.csv", "../021_DIP_PIP_分指对应角度完整.xlsx", "Yuan et al. 2025 RA-L (DexHand 021)"]
   },
 
   "joint_mapping": {
@@ -139,10 +139,9 @@
     },
     "abduction": {
       "ring": {"follower": "l_f_joint4_1", "leader": "l_f_joint2_1", "polycoef_ascending": [0, 1, 0, 0, 0], "source": "prescribed identity"},
-      "little": {"follower": "l_f_joint5_1", "leader": "l_f_joint2_1", "polycoef_ascending": [0.0022, 2.1798, -1.0491, 0, 0], "fit_error": 0.0198, "source": "2nd-order fit of Excel sheet 2, formerly params.txt (git show 2133671:dexrobot_021/params.txt)"},
+      "little": {"follower": "l_f_joint5_1", "leader": "l_f_joint2_1", "reference_data": "../021_DIP_PIP_分指对应角度完整.xlsx sheet 2 (user-confirmed reliable)", "authoritative_fits": "data/MimicMap-paper/coupling_representative_models.json little_splay_from_index_splay__* (MimicMap-paper wp1_tmech_csv_pip_coordinates_v1)", "mimicmap_heldout_rmse_deg": {"constrained_bernstein5": 0.020, "unconstrained_global_quartic": 0.0039, "affine_mimic": 0.60}, "mjcf_polycoef_ascending": [0.0022, 2.1798, -1.0491, 0, 0], "mjcf_note": "earlier 2nd-order fit kept in the MJCF; within 0.001 rad of the MimicMap fits"},
       "mimicmap_single_valued_domain_rad": [0.00205, 0.34782],
-      "mimicmap_agreement": "MimicMap quartic/Bernstein fits agree with the MJCF polynomial within 0.001 rad at 0.05/0.15/0.30 rad",
-      "linkage_note": "index-little double closed chain can be eliminated; 7-point fit 0.000379 deg held-out, but link lengths not identifiable; keep the polynomial (MimicMap 2026-11-04)"
+            "linkage_note": "index-little double closed chain can be eliminated; 7-point fit 0.000379 deg held-out, but link lengths not identifiable; keep the polynomial (MimicMap 2026-11-04)"
     }
   },
 

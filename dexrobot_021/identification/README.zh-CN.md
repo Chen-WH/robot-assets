@@ -4,7 +4,7 @@
 
 - 机器可读的数值：[`dexrobot021_left_identification.json`](dexrobot021_left_identification.json)
 - 拷过来的原始数据和分析输出：`data/`。每个文件的来源仓库、原路径、提交号和 sha256 见 [`MANIFEST.json`](MANIFEST.json)
-- 厂商给的耦合原始表就在上一级目录：`../末端指节映射关系.csv`、`../021_DIP_PIP_分指对应角度完整.xlsx`。原先的 `params.txt`（MATLAB 1–4 阶拟合输出）已于 2026-11-04 从工作区删除，内容可用 `git show 2133671:dexrobot_021/params.txt` 取回
+- 厂商给的耦合原始表就在上一级目录：`../末端指节映射关系.csv`、`../021_DIP_PIP_分指对应角度完整.xlsx`。耦合拟合以 MimicMap-paper 的结果为准（`data/MimicMap-paper/coupling_representative_models.json`，见第 6 节）
 - 臂–手安装、外部相机、桌面的标定不在这里，在 `../../scene/calibration/`（MimicMap-paper 维护）
 
 汇总日期 2026-11-04。来源提交：armhand-mjlab `6b75d0f`，MimicMap-paper `4e06e21`。SpinScope-paper 里的辨识内容（`results/coupling_study_record.md`、`results/armfit_2026-10-22/`）都是从 armhand-mjlab 原样复制来的，没有独立的辨识。
@@ -145,7 +145,8 @@
 ### 外展（`2_1` → `4_1`、`5_1`）
 
 - 无名指：`q4_1 = q2_1`，这是规定的恒等关系。
-- 小指：`q5_1 = 0.0022 + 2.1798 q2_1 − 1.0491 q2_1²`，来自 Excel 第二张表的二阶拟合（原 `params.txt`，拟合误差 0.0198；`git show 2133671:dexrobot_021/params.txt`），用户确认这张表可靠。MimicMap 在单值区间 [0.002, 0.348] rad 上做的拟合与它的差别小于 0.001 rad。
+- 小指：参考数据是 Excel 第二张表（食指/无名指外展对小指外展），用户确认这张表可靠。**以 MimicMap 的拟合为准**（`data/MimicMap-paper/coupling_representative_models.json` 中的 `little_splay_from_index_splay__*`，单值区间 [0.002, 0.348] rad）：约束五次 Bernstein 留出 RMSE 0.020°，无约束四次多项式 0.0039°，仿射 0.60°。
+- MJCF 里现用的是一个早期的二阶拟合 `q5_1 = 0.0022 + 2.1798 q2_1 − 1.0491 q2_1²`，与 MimicMap 的拟合相差不到 0.001 rad。
 - 食指—小指双闭环可以消元，7 点拟合的留出误差为 0.000379°，但杆长不可辨识。MimicMap 2026-11-04 的结论是继续用多项式。
 
 注意：历史研究里曾以 DIP 为主动坐标（PIP(DIP)）。当前资产以 PIP 为主动坐标（DIP(PIP)）。换主动坐标必须重新拟合，不能交换变量名后沿用原系数。

@@ -25,8 +25,8 @@ not runtime control code.
 - `dexhand021_<side>_primitive_mimic`: primitive collision geometry with mimic constraints for RL training.
 
 URDF/USD mimic assets use linear mimic joints. MJCF mimic assets use
-equality-joint polynomial fits; the original fit output `params.txt` was
-removed on 2026-11-04 (`git show 2133671:dexrobot_021/params.txt`), see `identification/`.
+equality-joint polynomial fits. The authoritative coupling fits are
+MimicMap-paper's, copied to `identification/data/MimicMap-paper/coupling_representative_models.json`.
 
 ## Tactile Feedback Guidance
 
