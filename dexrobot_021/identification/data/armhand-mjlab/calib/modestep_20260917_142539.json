@@ -1,0 +1,545 @@
+{
+  "bundle": "deploy/spin_y_v46",
+  "rows": [
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_1",
+      "step_deg": 2.0,
+      "t90_s": 0.1600170135498047,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.17000000000001214,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_1",
+      "step_deg": -2.0,
+      "t90_s": 0.1600050926208496,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.2700000000000058,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_1",
+      "step_deg": 5.0,
+      "t90_s": 0.16005277633666992,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.29000000000000004,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_1",
+      "step_deg": -5.0,
+      "t90_s": 0.14405179023742676,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.19999999999999307,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_1",
+      "step_deg": 10.0,
+      "t90_s": 0.17598986625671387,
+      "overshoot_deg": 0.08000000000000895,
+      "residual_deg": 0.20999999999999908,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_1",
+      "step_deg": -10.0,
+      "t90_s": 0.2079942226409912,
+      "overshoot_deg": 0.07999999999999652,
+      "residual_deg": 0.00999999999999801,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_2",
+      "step_deg": 2.0,
+      "t90_s": 0.17603182792663574,
+      "overshoot_deg": 0.18000000000000416,
+      "residual_deg": 0.36999999999999966,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_2",
+      "step_deg": -2.0,
+      "t90_s": 0.0959787368774414,
+      "overshoot_deg": 0.18000000000000416,
+      "residual_deg": -0.18000000000000416,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_2",
+      "step_deg": 5.0,
+      "t90_s": 0.35199546813964844,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.6399999999999979,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_2",
+      "step_deg": -5.0,
+      "t90_s": 0.1280193328857422,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.08999999999999364,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_2",
+      "step_deg": 10.0,
+      "t90_s": 0.20802521705627441,
+      "overshoot_deg": 0.36000000000000476,
+      "residual_deg": -0.36000000000000476,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint1_2",
+      "step_deg": -10.0,
+      "t90_s": 0.19200897216796875,
+      "overshoot_deg": 0.35999999999999766,
+      "residual_deg": -0.35999999999999766,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_1",
+      "step_deg": 2.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.3600000000000003,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_1",
+      "step_deg": -2.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.659999999999999,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_1",
+      "step_deg": 5.0,
+      "t90_s": 0.7361330986022949,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.5699999999999985,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_1",
+      "step_deg": -5.0,
+      "t90_s": 0.6561284065246582,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.3700000000000001,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_1",
+      "step_deg": 10.0,
+      "t90_s": 0.8161475658416748,
+      "overshoot_deg": 0.19000000000000128,
+      "residual_deg": 0.9399999999999995,
+      "current_hold": 21.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_1",
+      "step_deg": -10.0,
+      "t90_s": 0.8960151672363281,
+      "overshoot_deg": 0.0,
+      "residual_deg": 1.860000000000003,
+      "current_hold": 20.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_2",
+      "step_deg": 2.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.3599999999999939,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_2",
+      "step_deg": -2.0,
+      "t90_s": 0.1760265827178955,
+      "overshoot_deg": 0.18000000000000416,
+      "residual_deg": 0.3599999999999939,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_2",
+      "step_deg": 5.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.6299999999999981,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_2",
+      "step_deg": -5.0,
+      "t90_s": 0.22403383255004883,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.08999999999999986,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_2",
+      "step_deg": 10.0,
+      "t90_s": 0.27199244499206543,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.1899999999999995,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_2",
+      "step_deg": -10.0,
+      "t90_s": 0.23993968963623047,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.1899999999999995,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_3",
+      "step_deg": 2.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.3599999999999939,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_3",
+      "step_deg": -2.0,
+      "t90_s": 0.12801170349121094,
+      "overshoot_deg": 0.18000000000000416,
+      "residual_deg": -0.18000000000000416,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_3",
+      "step_deg": 5.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.6399999999999979,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_3",
+      "step_deg": -5.0,
+      "t90_s": 0.19199180603027344,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.08999999999999364,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_3",
+      "step_deg": 10.0,
+      "t90_s": 0.2560234069824219,
+      "overshoot_deg": 0.36000000000000476,
+      "residual_deg": 0.17999999999999972,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "IMPEDANCE_GRASP",
+      "joint": "l_f_joint2_3",
+      "step_deg": -10.0,
+      "t90_s": 0.2560462951660156,
+      "overshoot_deg": 0.35999999999999766,
+      "residual_deg": -0.35999999999999766,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_1",
+      "step_deg": 2.0,
+      "t90_s": 0.1600050926208496,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.360000000000013,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_1",
+      "step_deg": -2.0,
+      "t90_s": 0.09601306915283203,
+      "overshoot_deg": 0.20999999999998975,
+      "residual_deg": -0.11999999999999522,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_1",
+      "step_deg": 5.0,
+      "t90_s": 0.1280059814453125,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.590000000000007,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_1",
+      "step_deg": -5.0,
+      "t90_s": 0.1599597930908203,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.38999999999999435,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_1",
+      "step_deg": 10.0,
+      "t90_s": 0.20799732208251953,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.3999999999999986,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_1",
+      "step_deg": -10.0,
+      "t90_s": 0.1919717788696289,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.1999999999999993,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_2",
+      "step_deg": 2.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.36999999999999966,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_2",
+      "step_deg": -2.0,
+      "t90_s": 0.09605598449707031,
+      "overshoot_deg": 0.18000000000000416,
+      "residual_deg": -0.18000000000000416,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_2",
+      "step_deg": 5.0,
+      "t90_s": 0.31998634338378906,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.6399999999999979,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_2",
+      "step_deg": -5.0,
+      "t90_s": 0.14398527145385742,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.08999999999999364,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_2",
+      "step_deg": 10.0,
+      "t90_s": 0.20799732208251953,
+      "overshoot_deg": 0.36000000000000476,
+      "residual_deg": -0.36000000000000476,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint1_2",
+      "step_deg": -10.0,
+      "t90_s": 0.17601609230041504,
+      "overshoot_deg": 0.36000000000000476,
+      "residual_deg": -0.36000000000000476,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_1",
+      "step_deg": 2.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.35000000000000075,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_1",
+      "step_deg": -2.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.45000000000000107,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_1",
+      "step_deg": 5.0,
+      "t90_s": 0.6722416877746582,
+      "overshoot_deg": 0.040000000000000036,
+      "residual_deg": 0.0600000000000005,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_1",
+      "step_deg": -5.0,
+      "t90_s": 0.7040958404541016,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.46999999999999886,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_1",
+      "step_deg": 10.0,
+      "t90_s": 0.9441566467285156,
+      "overshoot_deg": 0.0,
+      "residual_deg": 1.2499999999999982,
+      "current_hold": 23.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_1",
+      "step_deg": -10.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 1.9600000000000009,
+      "current_hold": 21.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_2",
+      "step_deg": 2.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.36999999999999966,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_2",
+      "step_deg": -2.0,
+      "t90_s": 0.27208971977233887,
+      "overshoot_deg": 0.18000000000000416,
+      "residual_deg": 0.36999999999999966,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_2",
+      "step_deg": 5.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.6399999999999979,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_2",
+      "step_deg": -5.0,
+      "t90_s": null,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.6399999999999979,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_2",
+      "step_deg": 10.0,
+      "t90_s": 0.2721586227416992,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.17999999999999972,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_2",
+      "step_deg": -10.0,
+      "t90_s": 0.23993968963623047,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.17999999999999972,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_3",
+      "step_deg": 2.0,
+      "t90_s": 0.11200189590454102,
+      "overshoot_deg": 0.18000000000000416,
+      "residual_deg": -0.18000000000000416,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_3",
+      "step_deg": -2.0,
+      "t90_s": 0.09597301483154297,
+      "overshoot_deg": 0.18000000000000416,
+      "residual_deg": -0.18000000000000416,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_3",
+      "step_deg": 5.0,
+      "t90_s": 0.19199752807617188,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.08999999999999364,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_3",
+      "step_deg": -5.0,
+      "t90_s": 0.19199752807617188,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.09999999999999964,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_3",
+      "step_deg": 10.0,
+      "t90_s": 0.22403717041015625,
+      "overshoot_deg": 0.0,
+      "residual_deg": 0.1899999999999995,
+      "current_hold": 0.0
+    },
+    {
+      "mode": "CASCADED_PID",
+      "joint": "l_f_joint2_3",
+      "step_deg": -10.0,
+      "t90_s": 0.256011962890625,
+      "overshoot_deg": 0.35999999999999766,
+      "residual_deg": -0.35999999999999766,
+      "current_hold": 0.0
+    }
+  ]
+}

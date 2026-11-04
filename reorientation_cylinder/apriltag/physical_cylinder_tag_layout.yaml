@@ -13,9 +13,13 @@ nominal_geometry:
   mass_kg: 0.11865
   measurement_status: measured_by_operator_20260919  # was nominal 0.08 m height
 tag_design:
-  complete_label_size_m: 0.036
+  physical_label_shape: circle
+  physical_label_diameter_m: 0.058
+  cylinder_edge_margin_m: 0.001
+  cut_line_width_m: 0.0003
+  complete_tag_image_size_m: 0.036
   detector_black_square_size_m: 0.0288
-  label_corner_radial_margin_m: 0.0045441559
+  tag_corner_to_label_edge_margin_m: 0.0035441559
   size_status: nominal_pending_post_print_measurement
 id_assignment_status: proposed_pending_attachment_confirmation
 in_plane_tag_orientation_status: pending_attachment_measurement
@@ -33,5 +37,6 @@ tags:
     attachment_status: planned
 notes:
   - IDs 6 and 7 avoid collisions with the physical cube IDs 0 through 5.
-  - The 36 mm complete square fits inside a 60 mm circular face with about 4.54 mm radial corner margin.
+  - The 58 mm circular label leaves a nominal 1 mm radial margin on the 60 mm cylinder face.
+  - The centered 36 mm complete tag image has about 3.54 mm between each corner and the circular cut line.
   - Do not derive full T_cylinder_tag transforms until the actual diameter, height, tag black-square size, centering, and in-plane orientation are measured.

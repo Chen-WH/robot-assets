@@ -1,0 +1,56 @@
+{
+  "joint": "ff_mcp",
+  "rows": [
+    {
+      "label": "HALL_POSITION hold",
+      "q0_deg": 37.09,
+      "moved_deg": 0.0,
+      "max_excursion_deg": 0.0,
+      "t90_s": null,
+      "peak_rate_deg_s": 0.0,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "HALL_POSITION +10",
+      "q0_deg": 37.09,
+      "moved_deg": 0.0,
+      "max_excursion_deg": 0.0,
+      "t90_s": null,
+      "peak_rate_deg_s": 0.0,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "HALL_POSITION -10",
+      "q0_deg": 37.09,
+      "moved_deg": 0.0,
+      "max_excursion_deg": 0.0,
+      "t90_s": null,
+      "peak_rate_deg_s": 0.0,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "PROTECT_HALL_POSITION hold",
+      "q0_deg": 37.63,
+      "moved_deg": -5.450000000000003,
+      "max_excursion_deg": 5.450000000000003,
+      "t90_s": 0.13104745099553838,
+      "peak_rate_deg_s": 101.87499999999972,
+      "current_median": 3.0,
+      "aborted": "left window 33..43 at 32.2 deg",
+      "errors": {
+        "0": "MOTOR2_ERROR: Warning: Motor temperature high",
+        "1": "MOTOR1_ERROR: Warning: Motor temperature high",
+        "2": "MOTOR1_ERROR: Warning: Motor temperature high",
+        "3": "MOTOR1_ERROR: Warning: Motor temperature high",
+        "4": "MOTOR1_ERROR: Warning: Motor temperature high",
+        "5": "MOTOR1_ERROR: Warning: Motor temperature high"
+      }
+    }
+  ]
+}

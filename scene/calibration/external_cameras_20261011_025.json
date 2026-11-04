@@ -1,0 +1,194 @@
+{
+  "calibration_id": "external_cameras_20261011_025",
+  "coordinate_convention": "T_A_B transforms coordinates expressed in frame B into frame A; meters; optical frames x right,y down,z forward.",
+  "camera_serials": {
+    "external_d435": "239722073093",
+    "azure_kinect": "000682595012"
+  },
+  "T_base_external_d435": [
+    [
+      0.46269435404413933,
+      -0.29450897004452176,
+      0.8361688832400973,
+      -0.5060657539556608
+    ],
+    [
+      -0.8865170004861709,
+      -0.15503237787997332,
+      0.43595019171676386,
+      -1.0511295140851906
+    ],
+    [
+      0.001242008324738142,
+      -0.9429896226216892,
+      -0.3328198146792422,
+      0.4695208542196816
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_d435_azure": [
+    [
+      0.47791367408238766,
+      0.2084929535842127,
+      -0.8533048742570295,
+      0.5103703151066591
+    ],
+    [
+      -0.26935271502895886,
+      0.9594095670052419,
+      0.08356074224983198,
+      -0.1671646541749382
+    ],
+    [
+      0.8360906858897552,
+      0.1899051632909065,
+      0.5146730942295823,
+      0.4251533222039179
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_base_azure": [
+    [
+      0.9995677645081695,
+      -0.02729342263768676,
+      0.010924890702449608,
+      0.13481117807789567
+    ],
+    [
+      -0.017426310133238105,
+      -0.2507829020229229,
+      0.9678864911590105,
+      -1.2923198688126867
+    ],
+    [
+      -0.023677159273867054,
+      -0.9676585167990213,
+      -0.2511501283994059,
+      0.48628982264968135
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "valid_from_capture": "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_023",
+  "supersedes_camera_relation": "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_008/check/report.json",
+  "reason": "User-confirmed Kinect movement after scene020; D435 unchanged per wrist projection.",
+  "validation": {
+    "selected_source": "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_023/check/report.json",
+    "selection": "First capture selected; repeat and wrist not used to tune it.",
+    "results": [
+      {
+        "scene": "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_023",
+        "role": "fit board; wrist withheld",
+        "cameras": {
+          "d435": {
+            "tags": 21,
+            "grid_rms_px": 0.8224899942182539,
+            "spatial_holdout_rms_px": [
+              0.8583156423337283,
+              1.3530554807274493
+            ],
+            "wrist_component_rms_600px": 0.4674795793723279,
+            "wrist_corner_errors_px": [
+              0.5643754586824459,
+              0.9578447032538279,
+              1.321035526914,
+              1.0337744932747428
+            ]
+          },
+          "azure": {
+            "tags": 21,
+            "grid_rms_px": 0.7294322548906191,
+            "spatial_holdout_rms_px": [
+              0.8253491086886361,
+              0.6669460153465717
+            ],
+            "wrist_component_rms_600px": 0.9705406370281577,
+            "wrist_corner_errors_px": [
+              1.0791451904883116,
+              1.4281849961504094,
+              1.4769285219070216,
+              1.5669442627048376
+            ]
+          }
+        }
+      },
+      {
+        "scene": "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_024",
+        "role": "repeat images; transform fixed to023",
+        "cameras": {
+          "d435": {
+            "tags": 25,
+            "grid_rms_px": 0.8294488024508031,
+            "spatial_holdout_rms_px": [
+              0.8116203586151644,
+              0.90790144397931
+            ],
+            "wrist_component_rms_600px": 0.4488139313089523,
+            "wrist_corner_errors_px": [
+              0.5074454083792382,
+              0.9364661053119516,
+              1.3329637307209172,
+              0.9064223292010001
+            ]
+          },
+          "azure": {
+            "tags": 21,
+            "grid_rms_px": 0.7323368129602268,
+            "spatial_holdout_rms_px": [
+              0.8186751640789918,
+              0.6875697723085168
+            ],
+            "wrist_component_rms_600px": 1.0213600923981814,
+            "wrist_corner_errors_px": [
+              1.0979027821386078,
+              1.6422613762550626,
+              1.4983833766253296,
+              1.5924702938591466
+            ]
+          }
+        }
+      }
+    ],
+    "repeatability": {
+      "translation_mm": 0.16562298013613597,
+      "rotation_deg": 0.012225800186152349
+    },
+    "change_from_old_camera_transform": {
+      "translation_mm": 5.112078415381164,
+      "rotation_deg": 4.573844355749066
+    },
+    "robot_motion_sent": false,
+    "limits": [
+      "Repeatability is not absolute accuracy.",
+      "Soft board remained flat; no independent flatness metrology.",
+      "No depth correction, hand/finger calibration or motion approval is implied."
+    ]
+  },
+  "sources_sha256": {
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_023/check/report.json": "3f83ea4e72eef7ba01600eae80e33486549eaf19b5004017f51fa935c577c8b2",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_024/check/report.json": "4251b2989fdba1858ca1fc7d4aed33a4386846be3c842c414cf067d189e630f2",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/camera_update_025/validation.json": "7b5fa854cc6430983321f12d1713abcc479aedd5cf3d83c319455b12559567a0",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/validate_kinect_recalibration.py": "15dbab74b00c33a29af5a866648674ed9d5c13dc36c808909d43f279e8135901",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/can_central_022/camera_movement_assessment.json": "cfc6bb5d6ceb1c48f92e3f111edb61c6ebc753325831d249a71d264d7f6aa5bb"
+  },
+  "limitations": [
+    "Repeatability is not absolute accuracy.",
+    "Soft board remained flat; no independent flatness metrology.",
+    "No depth correction, hand/finger calibration or motion approval is implied."
+  ],
+  "robot_motion_authorized": false
+}

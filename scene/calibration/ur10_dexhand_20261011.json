@@ -1,0 +1,269 @@
+{
+  "calibration_id": "ur10_dexhand_grasp_20261011",
+  "scope": "Current left-hand grasp installation and this UR10; not a calibration of alternate historical hand installations.",
+  "factory_kinematics": {
+    "checksum": [
+      3848349071,
+      1480996443,
+      4278560391,
+      1962989486,
+      778406536,
+      2155967600
+    ],
+    "theta": [
+      -7.386217052185117e-05,
+      -0.11643577462875375,
+      0.10528309386375366,
+      0.011189604143434057,
+      -0.00014516258295951836,
+      -3.134512055721881e-05
+    ],
+    "a": [
+      -4.4218683806370586e-05,
+      -0.6080146272927933,
+      -0.5708360082555749,
+      3.0994493472307574e-05,
+      -2.7738031944733254e-05,
+      0.0
+    ],
+    "d": [
+      0.1280228091469986,
+      5.763483343254114,
+      -4.600490689183924,
+      -0.9996016691053541,
+      0.11558935873182909,
+      0.0920819248529861
+    ],
+    "alpha": [
+      1.5707953996513322,
+      -0.01234861008032024,
+      -0.005542531517293537,
+      1.5708612588337945,
+      -1.571208967127099,
+      0.0
+    ],
+    "calibration_status": 2
+  },
+  "T_tcp_hand": [
+    [
+      0.7027173669673277,
+      -0.7114349620118915,
+      0.0069711541113663174,
+      9.492975894866606e-05
+    ],
+    [
+      0.7113366004386034,
+      0.7027418578320795,
+      0.012414593314638815,
+      -0.0014320850415524128
+    ],
+    [
+      -0.013731097514648455,
+      -0.003765113259320269,
+      0.999898635304193,
+      0.020587334524212075
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_base_external_d435": [
+    [
+      0.5160476444199331,
+      -0.2960814623377371,
+      0.8037602853765452,
+      -0.5192561482969467
+    ],
+    [
+      -0.8564698756897409,
+      -0.16475734552183793,
+      0.48919767899346883,
+      -1.0517234209210509
+    ],
+    [
+      -0.012416953114098614,
+      -0.9408457816010787,
+      -0.3386074932998639,
+      0.4741426896036931
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_tcp_wrist_tag": [
+    [
+      -0.7149276744541916,
+      0.6991972796801987,
+      0.0012587244859863212,
+      -0.06464946116051119
+    ],
+    [
+      0.6991982231378365,
+      0.7149276477214478,
+      0.0005507126018373611,
+      -0.06274568664952207
+    ],
+    [
+      -0.0005148401828053018,
+      0.001273817603745924,
+      -0.9999990561637041,
+      0.005740367588928837
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "mount_basis": "Dual-camera palm silhouette registration, with old and combined arm poses withheld; user reports camera bracket plus flange total roughly 15mm with uncertain base reference.",
+  "coordinate_convention": "T_A_B maps B coordinates into A; metres/radians; TCP offset is zero; URDF base and RTDE controller base agree.",
+  "validation": {
+    "model_checks": 115,
+    "handeye_rms_600px": 0.493163422989636,
+    "palm_views": {
+      "initial_d435": {
+        "palm_boundary_600px": 1.386623690869767,
+        "palm_iou": 0.9260385005065856,
+        "heldout": false,
+        "thumb": {
+          "iou": 0.7200383509108341,
+          "boundary_600px": 2.62019196065233
+        },
+        "fingers": {
+          "iou": 0.5688830943068232,
+          "boundary_600px": 5.774617408089816
+        }
+      },
+      "initial_azure": {
+        "palm_boundary_600px": 2.6534668742544922,
+        "palm_iou": 0.820418410041841,
+        "heldout": false
+      },
+      "old_d435": {
+        "palm_boundary_600px": 1.1713279782346242,
+        "palm_iou": 0.9435647584246853,
+        "heldout": true,
+        "thumb": {
+          "iou": 0.8098624940730204,
+          "boundary_600px": 1.580756146494459
+        },
+        "fingers": {
+          "iou": 0.5626490552192258,
+          "boundary_600px": 6.770794797435772
+        }
+      },
+      "cross_d435": {
+        "palm_boundary_600px": 1.8188110270765372,
+        "palm_iou": 0.9264022086602732,
+        "heldout": true,
+        "fingers": {
+          "iou": 0.6970334928229666,
+          "boundary_600px": 4.831851399363134
+        }
+      },
+      "cross_azure": {
+        "palm_boundary_600px": 3.5181309444278734,
+        "palm_iou": 0.8494636331486503,
+        "heldout": true,
+        "fingers": {
+          "iou": 0.6769360879545729,
+          "boundary_600px": 5.996126314539236
+        }
+      }
+    },
+    "external_camera_reposition": {
+      "repeatability": {
+        "translation_mm": 0.16562298013613597,
+        "rotation_deg": 0.012225800186152349
+      },
+      "wrist_repeat_rms_600px": 1.0213600923981814
+    }
+  },
+  "sources": {
+    "hardware_runs/foundationpose/session_20261011_001/handeye_motion_014/factory_kinematics.json": "004ba4b2717632575efed6353bd10b0cf07928b7f8c74c8d2df656cc83f2f182",
+    "hardware_runs/foundationpose/session_20261011_001/handeye_motion_014/controller_fk.json": "462c846c915e62ba2b229f387bdc9877fb12ccf475b476635133f1d00f088e27",
+    "hardware_runs/foundationpose/session_20261011_001/handeye_motion_015/handeye_fit.json": "871844e400042f36cedf0b192280a5ac612a6bb8c0c30acfa7ce47cb15999482",
+    "hardware_runs/foundationpose/session_20261011_001/handeye_motion_015/handeye_stability.json": "ba1086f1ffe6b8b70e12550507e1b75332578cc3f3eb1e0d5458ffb7ef34d7ec",
+    "hardware_runs/foundationpose/session_20261011_001/handeye_motion_015/tcp_hand_fit.json": "30cf22b89384a588a9e70e5b02ca12f38359ce44bf02656452ce7037b8d4416e",
+    "hardware_runs/foundationpose/session_20261011_001/handeye_motion_015/installation_attestation.json": "5002aded017d50c08253ac1bbb8f541ba6acec6445fab5527cb96bfd6a030c8f",
+    "hardware_runs/foundationpose/session_20261011_001/asset_update_018/validation.json": "5b543266439cb09984d8c5f74ddf25b35ae9b2d97b91b383cb66a0220f9e6925",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_023/check/report.json": "3f83ea4e72eef7ba01600eae80e33486549eaf19b5004017f51fa935c577c8b2",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_024/check/report.json": "4251b2989fdba1858ca1fc7d4aed33a4386846be3c842c414cf067d189e630f2",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/camera_update_025/validation.json": "7b5fa854cc6430983321f12d1713abcc479aedd5cf3d83c319455b12559567a0",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/validate_kinect_recalibration.py": "15dbab74b00c33a29af5a866648674ed9d5c13dc36c808909d43f279e8135901",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/can_central_022/camera_movement_assessment.json": "cfc6bb5d6ceb1c48f92e3f111edb61c6ebc753325831d249a71d264d7f6aa5bb"
+  },
+  "limitations": [
+    "Visual registration is not independent mechanical metrology.",
+    "Hand finger zero offsets and SDK mapping are unchanged; four-finger open-posture residuals remain.",
+    "Camera bracket geometry retains its CAD placement; allow installation uncertainty in path checks.",
+    "Changing a scene model does not authorize motion; new paths require fresh state and collision checks.",
+    "Historical inhand and wrist-only scene files retain their own installation assumptions."
+  ],
+  "controller_parameters_written": false,
+  "external_camera_calibration": {
+    "calibration_id": "external_cameras_20261011_025",
+    "file": "external_cameras_20261011_025.json",
+    "sha256": "2587aa0b5e4164da9448418d73b9e11c3d3abc41362a45a4ad4839e4e8c82a26",
+    "valid_from_capture": "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_023"
+  },
+  "T_d435_azure": [
+    [
+      0.47791367408238766,
+      0.2084929535842127,
+      -0.8533048742570295,
+      0.5103703151066591
+    ],
+    [
+      -0.26935271502895886,
+      0.9594095670052419,
+      0.08356074224983198,
+      -0.1671646541749382
+    ],
+    [
+      0.8360906858897552,
+      0.1899051632909065,
+      0.5146730942295823,
+      0.4251533222039179
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_base_azure": [
+    [
+      0.9983930597881268,
+      -0.023832861763261347,
+      -0.05141296399814569,
+      0.13533496143840884
+    ],
+    [
+      0.04407279627082709,
+      -0.24373654245570997,
+      0.9688395566349498,
+      -1.2533145981307272
+    ],
+    [
+      -0.03562143730636812,
+      -0.9695486024805096,
+      -0.2422944915434916,
+      0.4811215043439017
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

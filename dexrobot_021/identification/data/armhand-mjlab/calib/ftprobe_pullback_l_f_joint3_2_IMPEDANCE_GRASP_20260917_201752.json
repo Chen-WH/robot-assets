@@ -1,0 +1,40 @@
+{
+  "protocol": "pullback",
+  "joint": "l_f_joint3_2",
+  "mode": "IMPEDANCE_GRASP",
+  "sensor_world": [
+    -0.015,
+    0.709,
+    1.1
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "joint": "l_f_joint3_2",
+      "contact_deg": 51.27,
+      "steps": 69,
+      "pullbacks": 61,
+      "F_after_ratchet": 2.147902813734981,
+      "latch": null,
+      "F_hold_start": 2.1445817878821622,
+      "F_hold_end": 2.1314337330925928,
+      "hold_current_median_mA": 0.0,
+      "total_advance_deg": 1.6399999999999935,
+      "drift_N": 0.030628227479290674
+    },
+    {
+      "trial": 1,
+      "joint": "l_f_joint3_2",
+      "contact_deg": 51.27,
+      "steps": 67,
+      "pullbacks": 61,
+      "F_after_ratchet": 2.0725457203545457,
+      "latch": null,
+      "F_hold_start": 2.0979250398088176,
+      "F_hold_end": 2.073126712183643,
+      "hold_current_median_mA": 0.0,
+      "total_advance_deg": 1.6399999999999935,
+      "drift_N": 0.039611672144014724
+    }
+  ]
+}

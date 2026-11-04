@@ -1,0 +1,10 @@
+hardware: velocity most nearly a function of error at lag 16 ms (within-bin rms 0.225 of 0.470 rad/s)
+  |e| deg    4 deg sweep: v rad/s (n)    8 deg sweep: v rad/s (n)
+   0-1                  0.027 ( 6020)               0.081 ( 4201)
+   1-2                  0.420 ( 1354)               0.486 ( 1505)
+   2-3                  0.615 (  537)               0.698 (  704)
+   3-4                  0.684 (  278)               0.757 (  596)
+   4-6                  0.653 (   55)               0.860 (  701)
+   6-8                              -               0.969 (  457)
+   8-11                             -               0.930 (   80)
+wrote logs/sysid/phase_l_f_joint1_1_noload.json

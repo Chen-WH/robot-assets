@@ -1,0 +1,5 @@
+{
+  "canonical_sha256": "0efcb3221127a2cb548d1ad354d71478a5af1ef7a26c0c6154022b15d962bd97",
+  "source_manifest": "experiments/wp1_sparse_calibration/manifests/dexrobot021_vendor_curves_v1.manifest.json",
+  "scope": "Offline current-coordinate calibration only; no hardware rerun"
+}

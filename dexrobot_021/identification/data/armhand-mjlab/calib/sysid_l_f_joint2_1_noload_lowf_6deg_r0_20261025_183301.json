@@ -1,0 +1,164 @@
+{
+ "bundle": "deploy/spin_y_v46",
+ "joint": "l_f_joint2_1",
+ "label": "noload_lowf",
+ "mode": "IMPEDANCE_GRASP",
+ "amp_deg": 6.0,
+ "repeat": 0,
+ "dt": 0.016,
+ "centre_rad": 0.15800000727176666,
+ "load_mass": 0.0,
+ "key_mass_weighed": null,
+ "tip_mass": 0.0,
+ "load_inertia": 0.0,
+ "torque_cap": 0.35,
+ "hexkey_mm": null,
+ "pose": {},
+ "segments": [
+  {
+   "freq_hz": 0.1,
+   "amp_rad": 0.10471975511965978,
+   "start": 62,
+   "meas_start": 687,
+   "meas_stop": 4437,
+   "stop": 5081
+  },
+  {
+   "freq_hz": 0.15,
+   "amp_rad": 0.10471975511965978,
+   "start": 5081,
+   "meas_start": 5498,
+   "meas_stop": 7998,
+   "stop": 8434
+  },
+  {
+   "freq_hz": 0.2,
+   "amp_rad": 0.10471975511965978,
+   "start": 8434,
+   "meas_start": 8746,
+   "meas_stop": 10621,
+   "stop": 10952
+  },
+  {
+   "freq_hz": 0.3,
+   "amp_rad": 0.10471975511965978,
+   "start": 10952,
+   "meas_start": 11160,
+   "meas_stop": 12410,
+   "stop": 12637
+  },
+  {
+   "freq_hz": 0.4,
+   "amp_rad": 0.10471975511965978,
+   "start": 12637,
+   "meas_start": 12793,
+   "meas_stop": 13731,
+   "stop": 13906
+  },
+  {
+   "freq_hz": 0.5,
+   "amp_rad": 0.10471975511965978,
+   "start": 13906,
+   "meas_start": 14031,
+   "meas_stop": 14781,
+   "stop": 14925
+  },
+  {
+   "freq_hz": 0.75,
+   "amp_rad": 0.10471975511965978,
+   "start": 14925,
+   "meas_start": 15008,
+   "meas_stop": 15508,
+   "stop": 15610
+  },
+  {
+   "freq_hz": 1.0,
+   "amp_rad": 0.10471975511965978,
+   "start": 15610,
+   "meas_start": 15672,
+   "meas_stop": 16047,
+   "stop": 16128
+  }
+ ],
+ "demod": [
+  {
+   "freq_hz": 0.1,
+   "amp_rad": 0.10471975511965978,
+   "mag": 0.9634842866944502,
+   "phase_deg": -13.592550717471312,
+   "cmd_amp_rad": 0.1047198271637223,
+   "resp_amp_rad": 0.10089590797760509
+  },
+  {
+   "freq_hz": 0.15,
+   "amp_rad": 0.10471975511965978,
+   "mag": 0.9754254775731657,
+   "phase_deg": -16.7026707741361,
+   "cmd_amp_rad": 0.10471974311033454,
+   "resp_amp_rad": 0.1021463054347373
+  },
+  {
+   "freq_hz": 0.2,
+   "amp_rad": 0.10471975511965978,
+   "mag": 0.9811945384140414,
+   "phase_deg": -21.9716697802145,
+   "cmd_amp_rad": 0.1047189493616947,
+   "resp_amp_rad": 0.1027496611821514
+  },
+  {
+   "freq_hz": 0.3,
+   "amp_rad": 0.10471975511965978,
+   "mag": 0.9643503182945653,
+   "phase_deg": -38.61613533199819,
+   "cmd_amp_rad": 0.10471860253357423,
+   "resp_amp_rad": 0.1009854176846144
+  },
+  {
+   "freq_hz": 0.4,
+   "amp_rad": 0.10471975511965978,
+   "mag": 0.8105111849062365,
+   "phase_deg": -59.74558559338747,
+   "cmd_amp_rad": 0.10471959846151423,
+   "resp_amp_rad": 0.0848764058319472
+  },
+  {
+   "freq_hz": 0.5,
+   "amp_rad": 0.10471975511965978,
+   "mag": 0.6778356879576705,
+   "phase_deg": -74.17559345045109,
+   "cmd_amp_rad": 0.10471908518594977,
+   "resp_amp_rad": 0.07098233314931615
+  },
+  {
+   "freq_hz": 0.75,
+   "amp_rad": 0.10471975511965978,
+   "mag": 0.38418410876935977,
+   "phase_deg": -102.57963286831446,
+   "cmd_amp_rad": 0.10471418925049863,
+   "resp_amp_rad": 0.040229527472708894
+  },
+  {
+   "freq_hz": 1.0,
+   "amp_rad": 0.10471975511965978,
+   "mag": 0.22888309811556837,
+   "phase_deg": -119.16171810468543,
+   "cmd_amp_rad": 0.10472307172015582,
+   "resp_amp_rad": 0.023969341099488128
+  }
+ ],
+ "late_send_fraction": 0.0,
+ "joint_names": [
+  "l_f_joint1_1",
+  "l_f_joint1_2",
+  "l_f_joint1_3",
+  "l_f_joint2_1",
+  "l_f_joint2_2",
+  "l_f_joint2_3",
+  "l_f_joint3_2",
+  "l_f_joint3_3",
+  "l_f_joint4_2",
+  "l_f_joint4_3",
+  "l_f_joint5_2",
+  "l_f_joint5_3"
+ ]
+}

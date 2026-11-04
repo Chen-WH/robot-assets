@@ -1,0 +1,196 @@
+{
+ "bundle": "deploy/spin_y_v46",
+ "joint": "l_f_joint2_3",
+ "label": "noload",
+ "mode": "IMPEDANCE_GRASP",
+ "amp_deg": 8.0,
+ "repeat": 0,
+ "dt": 0.016,
+ "centre_rad": 0.6499999761581421,
+ "load_mass": 0.0,
+ "key_mass_weighed": null,
+ "tip_mass": 0.0,
+ "load_inertia": 0.0,
+ "torque_cap": 0.35,
+ "hexkey_mm": null,
+ "pose": {},
+ "segments": [
+  {
+   "freq_hz": 0.5,
+   "amp_rad": 0.13962634015954636,
+   "start": 62,
+   "meas_start": 187,
+   "meas_stop": 937,
+   "stop": 1081
+  },
+  {
+   "freq_hz": 0.75,
+   "amp_rad": 0.13962634015954636,
+   "start": 1081,
+   "meas_start": 1164,
+   "meas_stop": 1664,
+   "stop": 1766
+  },
+  {
+   "freq_hz": 1.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 1766,
+   "meas_start": 1828,
+   "meas_stop": 2203,
+   "stop": 2284
+  },
+  {
+   "freq_hz": 1.25,
+   "amp_rad": 0.13962634015954636,
+   "start": 2284,
+   "meas_start": 2334,
+   "meas_stop": 2634,
+   "stop": 2703
+  },
+  {
+   "freq_hz": 1.5,
+   "amp_rad": 0.13962634015954636,
+   "start": 2703,
+   "meas_start": 2745,
+   "meas_stop": 2995,
+   "stop": 3056
+  },
+  {
+   "freq_hz": 2.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 3056,
+   "meas_start": 3087,
+   "meas_stop": 3275,
+   "stop": 3325
+  },
+  {
+   "freq_hz": 2.5,
+   "amp_rad": 0.13962634015954636,
+   "start": 3325,
+   "meas_start": 3350,
+   "meas_stop": 3500,
+   "stop": 3544
+  },
+  {
+   "freq_hz": 3.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 3544,
+   "meas_start": 3569,
+   "meas_stop": 3694,
+   "stop": 3738
+  },
+  {
+   "freq_hz": 4.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 3738,
+   "meas_start": 3763,
+   "meas_stop": 3888,
+   "stop": 3932
+  },
+  {
+   "freq_hz": 6.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 3932,
+   "meas_start": 3957,
+   "meas_stop": 4082,
+   "stop": 4126
+  }
+ ],
+ "demod": [
+  {
+   "freq_hz": 0.5,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.9875386470856852,
+   "phase_deg": -14.114305179499665,
+   "cmd_amp_rad": 0.1396248048969336,
+   "resp_amp_rad": 0.13788489092752057
+  },
+  {
+   "freq_hz": 0.75,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.9954087180077901,
+   "phase_deg": -20.503939499316452,
+   "cmd_amp_rad": 0.13962436707630468,
+   "resp_amp_rad": 0.1389833122340735
+  },
+  {
+   "freq_hz": 1.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.939834875484088,
+   "phase_deg": -36.41726571198721,
+   "cmd_amp_rad": 0.13962162718531568,
+   "resp_amp_rad": 0.1312212746005969
+  },
+  {
+   "freq_hz": 1.25,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.8518700378908935,
+   "phase_deg": -51.61037557803219,
+   "cmd_amp_rad": 0.1396339665853536,
+   "resp_amp_rad": 0.11894999240592094
+  },
+  {
+   "freq_hz": 1.5,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.759880251306744,
+   "phase_deg": -67.28026587763762,
+   "cmd_amp_rad": 0.1396269499843309,
+   "resp_amp_rad": 0.10609976184328754
+  },
+  {
+   "freq_hz": 2.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.5839069131862971,
+   "phase_deg": -86.69983157077837,
+   "cmd_amp_rad": 0.13963068086355152,
+   "resp_amp_rad": 0.08153131984913731
+  },
+  {
+   "freq_hz": 2.5,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.46496684629122753,
+   "phase_deg": -101.31967589191024,
+   "cmd_amp_rad": 0.1396281903741387,
+   "resp_amp_rad": 0.06492247933161441
+  },
+  {
+   "freq_hz": 3.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.349789335867613,
+   "phase_deg": -116.0211580463092,
+   "cmd_amp_rad": 0.13961853134051072,
+   "resp_amp_rad": 0.04883707335240876
+  },
+  {
+   "freq_hz": 4.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.27570258354944316,
+   "phase_deg": -136.6176290237234,
+   "cmd_amp_rad": 0.1396081758181679,
+   "resp_amp_rad": 0.03849033475769379
+  },
+  {
+   "freq_hz": 6.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.15136529536238175,
+   "phase_deg": -169.26254411441522,
+   "cmd_amp_rad": 0.13958665834626344,
+   "resp_amp_rad": 0.021128575769230034
+  }
+ ],
+ "late_send_fraction": 0.0,
+ "joint_names": [
+  "l_f_joint1_1",
+  "l_f_joint1_2",
+  "l_f_joint1_3",
+  "l_f_joint2_1",
+  "l_f_joint2_2",
+  "l_f_joint2_3",
+  "l_f_joint3_2",
+  "l_f_joint3_3",
+  "l_f_joint4_2",
+  "l_f_joint4_3",
+  "l_f_joint5_2",
+  "l_f_joint5_3"
+ ]
+}

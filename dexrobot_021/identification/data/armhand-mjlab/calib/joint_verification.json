@@ -1,0 +1,247 @@
+{
+  "l_f_joint1_1": "ok",
+  "l_f_joint1_2": "ok",
+  "l_f_joint1_3": "ok",
+  "l_f_joint2_1": "ok",
+  "l_f_joint2_2": "ok",
+  "l_f_joint2_3": "ok",
+  "l_f_joint3_2": "ok",
+  "l_f_joint3_3": "ok",
+  "l_f_joint4_2": "ok",
+  "l_f_joint4_3": "ok",
+  "l_f_joint5_2": "ok",
+  "l_f_joint5_3": "ok",
+  "_method": "measured command-to-feedback fit over 3 setpoints per joint",
+  "_moved_the_hand": true,
+  "_complete": true,
+  "_fits": {
+    "l_f_joint1_1": {
+      "slope": 1.0705,
+      "offset_deg": -7.59,
+      "residual_deg": 0.71,
+      "span_deg": 39.5,
+      "held_frac": 0.0,
+      "max_error_deg": 3.71,
+      "commanded_deg": [
+        60.16,
+        79.93,
+        99.69
+      ],
+      "measured_deg": [
+        56.45,
+        78.67,
+        98.77
+      ],
+      "verdict": "bias"
+    },
+    "l_f_joint1_2": {
+      "slope": 0.9716,
+      "offset_deg": 0.51,
+      "residual_deg": 0.73,
+      "span_deg": 32.7,
+      "held_frac": 0.0,
+      "max_error_deg": 1.25,
+      "commanded_deg": [
+        20.05,
+        36.38,
+        52.71
+      ],
+      "measured_deg": [
+        20.36,
+        35.14,
+        52.09
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint1_3": {
+      "slope": 0.9405,
+      "offset_deg": 1.78,
+      "residual_deg": 0.46,
+      "span_deg": 28.5,
+      "held_frac": 0.0,
+      "max_error_deg": 1.29,
+      "commanded_deg": [
+        26.96,
+        41.22,
+        55.47
+      ],
+      "measured_deg": [
+        27.36,
+        40.08,
+        54.18
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint2_1": {
+      "slope": 0.905,
+      "offset_deg": 0.39,
+      "residual_deg": 0.5,
+      "span_deg": 9.1,
+      "held_frac": 0.0,
+      "max_error_deg": 0.82,
+      "commanded_deg": [
+        2.86,
+        7.44,
+        12.01
+      ],
+      "measured_deg": [
+        3.24,
+        6.62,
+        11.52
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint2_2": {
+      "slope": 0.9645,
+      "offset_deg": 0.51,
+      "residual_deg": 0.47,
+      "span_deg": 32.7,
+      "held_frac": 0.0,
+      "max_error_deg": 1.25,
+      "commanded_deg": [
+        20.05,
+        36.38,
+        52.71
+      ],
+      "measured_deg": [
+        20.09,
+        35.14,
+        51.59
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint2_3": {
+      "slope": 0.9469,
+      "offset_deg": 1.59,
+      "residual_deg": 0.31,
+      "span_deg": 28.5,
+      "held_frac": 0.0,
+      "max_error_deg": 1.2,
+      "commanded_deg": [
+        26.96,
+        41.22,
+        55.47
+      ],
+      "measured_deg": [
+        27.27,
+        40.31,
+        54.27
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint3_2": {
+      "slope": 0.9771,
+      "offset_deg": -0.07,
+      "residual_deg": 0.21,
+      "span_deg": 32.7,
+      "held_frac": 0.0,
+      "max_error_deg": 1.17,
+      "commanded_deg": [
+        20.05,
+        36.38,
+        52.71
+      ],
+      "measured_deg": [
+        19.63,
+        35.27,
+        51.54
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint3_3": {
+      "slope": 0.9453,
+      "offset_deg": 1.5,
+      "residual_deg": 0.56,
+      "span_deg": 28.5,
+      "held_frac": 0.0,
+      "max_error_deg": 1.31,
+      "commanded_deg": [
+        26.96,
+        41.22,
+        55.47
+      ],
+      "measured_deg": [
+        27.27,
+        39.9,
+        54.23
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint4_2": {
+      "slope": 0.9603,
+      "offset_deg": 0.51,
+      "residual_deg": 0.54,
+      "span_deg": 32.7,
+      "held_frac": 0.0,
+      "max_error_deg": 1.47,
+      "commanded_deg": [
+        20.05,
+        36.38,
+        52.71
+      ],
+      "measured_deg": [
+        20.04,
+        34.91,
+        51.4
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint4_3": {
+      "slope": 0.9469,
+      "offset_deg": 1.58,
+      "residual_deg": 0.34,
+      "span_deg": 28.5,
+      "held_frac": 0.0,
+      "max_error_deg": 1.2,
+      "commanded_deg": [
+        26.96,
+        41.22,
+        55.47
+      ],
+      "measured_deg": [
+        27.27,
+        40.26,
+        54.27
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint5_2": {
+      "slope": 0.9687,
+      "offset_deg": 0.28,
+      "residual_deg": 0.39,
+      "span_deg": 32.7,
+      "held_frac": 0.0,
+      "max_error_deg": 1.25,
+      "commanded_deg": [
+        20.05,
+        36.38,
+        52.71
+      ],
+      "measured_deg": [
+        19.9,
+        35.14,
+        51.54
+      ],
+      "verdict": "ok"
+    },
+    "l_f_joint5_3": {
+      "slope": 0.9485,
+      "offset_deg": 1.48,
+      "residual_deg": 0.44,
+      "span_deg": 28.5,
+      "held_frac": 0.0,
+      "max_error_deg": 1.16,
+      "commanded_deg": [
+        26.96,
+        41.22,
+        55.47
+      ],
+      "measured_deg": [
+        27.27,
+        40.13,
+        54.32
+      ],
+      "verdict": "ok"
+    }
+  }
+}

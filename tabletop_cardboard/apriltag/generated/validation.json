@@ -1,0 +1,92 @@
+{
+  "family": "tag36h11",
+  "physical_print_verified": false,
+  "tags": [
+    {
+      "id": 100,
+      "hamming": 0,
+      "orientation": "upright_verified"
+    },
+    {
+      "id": 101,
+      "hamming": 0,
+      "orientation": "upright_verified"
+    },
+    {
+      "id": 102,
+      "hamming": 0,
+      "orientation": "upright_verified"
+    },
+    {
+      "id": 103,
+      "hamming": 0,
+      "orientation": "upright_verified"
+    },
+    {
+      "id": 104,
+      "hamming": 0,
+      "orientation": "upright_verified"
+    },
+    {
+      "id": 105,
+      "hamming": 0,
+      "orientation": "upright_verified"
+    },
+    {
+      "id": 106,
+      "hamming": 0,
+      "orientation": "upright_verified"
+    },
+    {
+      "id": 107,
+      "hamming": 0,
+      "orientation": "upright_verified"
+    }
+  ],
+  "pdf_pages": [
+    {
+      "page": 1,
+      "ids": [
+        100,
+        101
+      ],
+      "rasterized_black_square_mm": {
+        "100": 80.01993645679467,
+        "101": 79.9250153888871
+      }
+    },
+    {
+      "page": 2,
+      "ids": [
+        102,
+        103
+      ],
+      "rasterized_black_square_mm": {
+        "102": 80.01993645679467,
+        "103": 79.9250153888871
+      }
+    },
+    {
+      "page": 3,
+      "ids": [
+        104,
+        105
+      ],
+      "rasterized_black_square_mm": {
+        "104": 80.01993645679467,
+        "105": 79.9250153888871
+      }
+    },
+    {
+      "page": 4,
+      "ids": [
+        106,
+        107
+      ],
+      "rasterized_black_square_mm": {
+        "106": 80.01993645679467,
+        "107": 79.9250153888871
+      }
+    }
+  ]
+}

@@ -1,19 +1,22 @@
 # DexHand Cylinder AprilTags
 
 Print-ready AprilTag 3 `tag36h11` labels for the nominal 60 mm diameter by
-100 mm tall cylinder (the end faces are the same 60 mm, so the labels are unchanged).
+100 mm tall cylinder.
 
 ## Proposed attachment
 
-| Face | ID | Outward normal | Complete label | Detector `tagSize` |
-|---|---:|---:|---:|---:|
-| top | 6 | +Z | 36 mm | 28.8 mm (`0.0288`) |
-| bottom | 7 | -Z | 36 mm | 28.8 mm (`0.0288`) |
+| Face | ID | Outward normal | Circular label | Complete tag image | Detector `tagSize` |
+|---|---:|---:|---:|---:|---:|
+| top | 6 | +Z | 58 mm diameter | 36 mm square | 28.8 mm (`0.0288`) |
+| bottom | 7 | -Z | 58 mm diameter | 36 mm square | 28.8 mm (`0.0288`) |
 
-IDs 6 and 7 avoid collisions with the prepared cube's IDs 0 through 5. A
-36 mm square has a 50.91 mm diagonal, leaving about 4.54 mm radial margin to a
-60 mm circular face. Print at `100%` / `Actual size`, then measure the 8x8 black
-square boundary rather than assuming the nominal value.
+IDs 6 and 7 avoid collisions with the prepared cube's IDs 0 through 5. Each
+physical label is a 58 mm white circle, leaving 1 mm of cylinder face visible
+around its edge for easier alignment on the 60 mm face. The centered 36 mm tag
+image and its 28.8 mm black detector boundary are unchanged. The PDF uses a
+continuous 0.3 mm black circle as the cut line. Print at `100%` / `Actual size`,
+cut along the circle, then measure the 8x8 black square boundary rather than
+assuming the nominal value.
 
 The machine-readable planned physical record is
 [`physical_cylinder_tag_layout.yaml`](physical_cylinder_tag_layout.yaml). Tag

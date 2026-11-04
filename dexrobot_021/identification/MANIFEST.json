@@ -1,0 +1,1184 @@
+{
+ "copied_on": "2026-11-04",
+ "files": [
+  {
+   "path": "data/MimicMap-paper/coupling_metrics.json",
+   "sha256": "6e9d1744192fa5ff4fc6fa256bf694c23ca900f1bc622cbaf6bbe8cf74f2b128",
+   "bytes": 2326,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_tmech_csv_pip_coordinates_v1/metrics.json",
+   "source_commit": "4e06e21",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/MimicMap-paper/coupling_provenance.json",
+   "sha256": "f5d9c4b73a43ecebe62fe17f5dcdbbc4d65dd67afa3ff2a8a1cdf97e9e9b1a3d",
+   "bytes": 282,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_tmech_csv_pip_coordinates_v1/provenance.json",
+   "source_commit": "4e06e21",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/MimicMap-paper/coupling_representative_models.json",
+   "sha256": "a2c96be2080689bfd0f698c264de1ea05333057b97270f7d0d26972d736ed95e",
+   "bytes": 5836,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_tmech_csv_pip_coordinates_v1/representative_models.json",
+   "source_commit": "4e06e21",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/MimicMap-paper/pip_dip_freudenstein_calibration.json",
+   "sha256": "17b434a403f2fb58ce5313117894306e21715f05e08fef5616598b40ab22097b",
+   "bytes": 7155,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_freudenstein_v1/calibration.json",
+   "source_commit": "4e06e21",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/armfit_lag2.json",
+   "sha256": "7c7d2ac407fa173b3378e3a6c2f2b3d6d79d734ab822b499b28045b43f3ee660",
+   "bytes": 70840,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/armfit/armfit_lag2.json",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/armfit_lag2.txt",
+   "sha256": "f44863424fc2c56403553298a084fe240a6da1fe9da650e42623823ca26718d9",
+   "bytes": 4009,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/armfit/armfit_lag2.txt",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint1_1_noload.json",
+   "sha256": "bad5e9d88ebb733545716e5227a3fa12413eddbfd675a8bc3ecbd89b3794f72b",
+   "bytes": 791,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint1_1_noload.json",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint1_1_noload.txt",
+   "sha256": "68f49b6d0bede621992302c9eb069ff1645f4c704a5b3c47341d6190f54f892f",
+   "bytes": 678,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint1_1_noload.txt",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_1_noload.json",
+   "sha256": "b3e52b2605e96f1df5350134a80a0dadc01775db83749b2b13db2dd11c0db7ea",
+   "bytes": 741,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_1_noload.json",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_1_noload.txt",
+   "sha256": "46bb00f5ddd45a7ba6561a1bf32895512264ca13f11993154cae30ef23c9fc70",
+   "bytes": 678,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_1_noload.txt",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_2_hex10.json",
+   "sha256": "eed520d50a392b0957b03ab58664cd05ea2f2931c997c046afb01ded16d07c56",
+   "bytes": 789,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_2_hex10.json",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_2_hex10.txt",
+   "sha256": "971d1a579f7a9a6bb1e38d25ff8503b8fa69056ff2ee93710acc697c637b5a4d",
+   "bytes": 677,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_2_hex10.txt",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_2_hex8.json",
+   "sha256": "0f69962b410895f4204e28208446ba5f59350586ec3be08bb54b336d0e8922eb",
+   "bytes": 788,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_2_hex8.json",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_2_hex8.txt",
+   "sha256": "6e43f0c82a7abfe1008ff48ecb5c42f9d50766f2e3d50304ba6730172d95349d",
+   "bytes": 676,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_2_hex8.txt",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_2_noload.json",
+   "sha256": "7c239cde6df44c1dd4bcfac5a02545500d3ac58978478fea8f542dd6df957c89",
+   "bytes": 3782,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_2_noload.json",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_2_noload.txt",
+   "sha256": "b397ab487025b98f235e48f6f03db8cf2dda43ae7d92937d78d0a3da14fc86f4",
+   "bytes": 3215,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_2_noload.txt",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_3_noload.json",
+   "sha256": "fdcb2ca150805bf30a7ab6cf0887ec5d54d50a84bf580ce6d0efac2162b8b65c",
+   "bytes": 786,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_3_noload.json",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/analysis/phase_l_f_joint2_3_noload.txt",
+   "sha256": "54d6e8f45713ba6f02322922476827f7bf3f79057d6a5cc4fdd3a7a4a791d529",
+   "bytes": 678,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "logs/sysid/phase_l_f_joint2_3_noload.txt",
+   "source_commit": "6b75d0f",
+   "note": "logs/ is gitignored; copied from the working tree"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftpress_20260917_200630.json",
+   "sha256": "876277c2860f64929b259be4064fd67cc000d63839af65d7ba8fe8dd40f4aea7",
+   "bytes": 119,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftpress_20260917_200630.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftpress_20260917_200630.npz",
+   "sha256": "b5bbb11af5b2ebd6d23dd829e5da1502c1a4120a3e4946835d476001780baac5",
+   "bytes": 209126,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftpress_20260917_200630.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftpress_20260917_200836.json",
+   "sha256": "22322eb398da9359cf0f35e2e3911d0ac0b343aaec470240af37754640777c32",
+   "bytes": 148,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftpress_20260917_200836.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftpress_20260917_200836.npz",
+   "sha256": "229e01f6d9393e6a4525521a450ad3c47b80980c8f1ce7fc3c4e59de6ec7a38f",
+   "bytes": 322069,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftpress_20260917_200836.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftpress_20260917_201058.json",
+   "sha256": "40d73ffc09fa7255924bf77c8a5b65834132bd01ef85c7e667880ef9c3832c0b",
+   "bytes": 10178,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftpress_20260917_201058.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftpress_20260917_201058.npz",
+   "sha256": "7dec8ead3e729c770f5cf59184d19e4aa8214f786fe54b75818b4b65cff6cebe",
+   "bytes": 827262,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftpress_20260917_201058.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftpress_20260917_201205.json",
+   "sha256": "aa92fbbd849f881b8c159adfc2317845b50f679aa3c306227f71cef8566f7b59",
+   "bytes": 10169,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftpress_20260917_201205.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftpress_20260917_201205.npz",
+   "sha256": "8478cbae8aff2eb5bfa2e589727df89698b8bee5146e5dc93ee3637e2e646625",
+   "bytes": 808272,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftpress_20260917_201205.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_pullback_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201752.json",
+   "sha256": "a6b6c7c0965366b491c793c46aac1d4eb1405d35390bc9d71aa0116d0e775f15",
+   "bytes": 961,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_pullback_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201752.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_pullback_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201752.npz",
+   "sha256": "f769be7efc4d82762b1ff11090afb28594b75a678a5d9292d229748719031267",
+   "bytes": 1375200,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_pullback_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201752.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_pullback_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201844.json",
+   "sha256": "a2186b13d17e1e5138d8345dd62e22f6c36ecec248df7449c690a063b5b4b5c8",
+   "bytes": 558,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_pullback_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201844.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_pullback_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201844.npz",
+   "sha256": "d43e6676b9e9022268c8e844c6ae6a22949b61970b1f67403bbec8a0000f36b9",
+   "bytes": 830552,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_pullback_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201844.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201940.json",
+   "sha256": "8d7283444853d24cae5b1f8e903d7675654409c551bc75cc70c4684f3f55fc30",
+   "bytes": 1018,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201940.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201940.npz",
+   "sha256": "b4ce8085179dfd1d72bbd23680444d5c56b481b25464ba38202ecf030f7fb390",
+   "bytes": 905173,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_201940.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_202043.json",
+   "sha256": "55b66f56974c861cb12f900be8078f111433d28aaf4ce8b344777326d506620e",
+   "bytes": 543,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_202043.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_202043.npz",
+   "sha256": "cc9e56f5f3cdfad266307a12f3eb21cfbf9fc296f00c30ac25faff7a1dc30b54",
+   "bytes": 528568,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_202043.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_202138.json",
+   "sha256": "47d1f2052b4fe85634597ac4c17685e694d6649a1d402cd6184c146f26a8982a",
+   "bytes": 586,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_202138.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_202138.npz",
+   "sha256": "85512de1a32a0ddec0a0e0f104bebbbc5ea3f7f512e2439ea8c29205c19aabaa",
+   "bytes": 400789,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_2_IMPEDANCE_GRASP_20260917_202138.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_3_IMPEDANCE_GRASP_20260917_202247.json",
+   "sha256": "b77fadc06169b05e7b247ca4e302952cf4868317053f6c8439278d7e1c236e56",
+   "bytes": 1585,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_3_IMPEDANCE_GRASP_20260917_202247.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_3_IMPEDANCE_GRASP_20260917_202247.npz",
+   "sha256": "7be8572c5ed7d810a9709ec2a197085ef937041522dd9307a30cec6efe39f474",
+   "bytes": 1260350,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_3_IMPEDANCE_GRASP_20260917_202247.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_3_IMPEDANCE_GRASP_20260917_202344.json",
+   "sha256": "c97ff1fc4afaf59f8f2db4f468695282a09a6838b0b40294e90aa6de64ff24e7",
+   "bytes": 586,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_3_IMPEDANCE_GRASP_20260917_202344.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/ftprobe_step_l_f_joint3_3_IMPEDANCE_GRASP_20260917_202344.npz",
+   "sha256": "c7b1f55abf06b210e870f7b33aeb3e7bf04fe4faa84001bc169cfbf45ee0256f",
+   "bytes": 443714,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/ftprobe_step_l_f_joint3_3_IMPEDANCE_GRASP_20260917_202344.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/joint_verification.json",
+   "sha256": "0dd95ca4312ddf211df19f3a70754fc3600594ec994319e376fcd66ba574d67a",
+   "bytes": 4743,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/joint_verification.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modeprobe_20260917_165238.json",
+   "sha256": "b2bfe0b52ca6325923090efe58b9e2be2df720710fe00bf407c382c458103c12",
+   "bytes": 3198,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modeprobe_20260917_165238.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modeprobe_20260917_165238.npz",
+   "sha256": "f5a2735846ef9f75f3768f9a1aa863cf42db44ee0ff48ea4f5078da3eb422a49",
+   "bytes": 13913,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modeprobe_20260917_165238.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modeprobe_20260917_165314.json",
+   "sha256": "1f147542115eeb3993101e0bf639c04d79722b0b1f5ed3b72c42f5c7e89cdaf3",
+   "bytes": 1515,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modeprobe_20260917_165314.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modeprobe_20260917_165314.npz",
+   "sha256": "10badb5c0f9524957748699409c514e420b40bba66fbf1708023916685739158",
+   "bytes": 4190,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modeprobe_20260917_165314.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modeprobe_20260917_172118.json",
+   "sha256": "2492006a52ae1534c434b477d4ecd879d8adc9a1853d87695506b48bc3525762",
+   "bytes": 805,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modeprobe_20260917_172118.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modeprobe_20260917_172118.npz",
+   "sha256": "021f60f6e36694311c97c1a6c09b76b72c1491f5ed959e53ee61e517d4cac4f2",
+   "bytes": 2436,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modeprobe_20260917_172118.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modeprobe_20260917_172141.json",
+   "sha256": "933c262d92bdf8ad74e65676c51a052e4734e75cdc52a018034cc721292e453d",
+   "bytes": 806,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modeprobe_20260917_172141.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modeprobe_20260917_172141.npz",
+   "sha256": "831fec8eab4c6c59d5cebd7939c4f8e1386806b5e3459b35c9e44c9ce38cb0ca",
+   "bytes": 2442,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modeprobe_20260917_172141.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modestep_20260917_142539.json",
+   "sha256": "daa6ea2ef5f79230fb1a57619477066ef20c7c66be3bcbc321ea1e0f70827a5b",
+   "bytes": 14082,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modestep_20260917_142539.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modestep_20260917_142539.npz",
+   "sha256": "0c2413aa23b979ff87557e48e9d4087219b6fdf75015af821fd63ee291efdfc8",
+   "bytes": 389587,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modestep_20260917_142539.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modesweep_20260917_141913.json",
+   "sha256": "2ab53468536b7f16947e3d9acd4a7488b12a390c13bc24f9f053b2e073dfc7ec",
+   "bytes": 6746,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modesweep_20260917_141913.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modesweep_20260917_141913.npz",
+   "sha256": "f587f198b8a6f02f03ff763017ed31bd7332519a4c13c4efd326237f8e0124c6",
+   "bytes": 101550,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modesweep_20260917_141913.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modesweep_20260917_142015.json",
+   "sha256": "ab0d6199356caa0624581316da798cd1eba7801f871e8ceeab48dfefd5cd1591",
+   "bytes": 6527,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modesweep_20260917_142015.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modesweep_20260917_142015.npz",
+   "sha256": "0d4f174b0f0faef67c98dec4e168c8957320fc1b4abd757a430eb83157050992",
+   "bytes": 99035,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modesweep_20260917_142015.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modesweep_20260917_142103.json",
+   "sha256": "e93ac3e86efbe37a5a10d1a11d07c85ad5d056c32991848e5c3c206a060cd751",
+   "bytes": 5165,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modesweep_20260917_142103.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modesweep_20260917_142103.npz",
+   "sha256": "9efecc902569661e34e101683151d03db8e0b04b78e5f844070f5b67bf4a59ec",
+   "bytes": 66436,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modesweep_20260917_142103.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modesweep_20260917_142200.json",
+   "sha256": "0db5cf8d817c808d7af8bf8d5861bb4448056f931946781cabd03e49dde9b664",
+   "bytes": 19433,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modesweep_20260917_142200.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/modesweep_20260917_142200.npz",
+   "sha256": "b477316e1b31ffb8a9222ac832d739f9bd7796251127972e32f8d47ababc4fc9",
+   "bytes": 448849,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/modesweep_20260917_142200.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/noload_speed.json",
+   "sha256": "ac1de847c466a514d12478f8060afd427e302423e460b5df9c47be48b6b016e7",
+   "bytes": 6501,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/noload_speed.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/overlay_20260915_220928_protractor.json",
+   "sha256": "43a61145259ee7dfd09875f7fcaafd4a8813c9eaad8019b3c3e13c42914a4a75",
+   "bytes": 1496,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/overlay_20260915_220928_protractor.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint1_1_noload_4deg_r0_20261025_182822.json",
+   "sha256": "69a2b914b27074008e2d30aebc64dc748d0e8c04b5faf6638e2af4af9d9e727b",
+   "bytes": 4120,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint1_1_noload_4deg_r0_20261025_182822.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint1_1_noload_4deg_r0_20261025_182822.npz",
+   "sha256": "1cc655dcc2872b3d8361991ae0ddadf6ab4be00c1b63cfc9338f90f2e9a3ef03",
+   "bytes": 122249,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint1_1_noload_4deg_r0_20261025_182822.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint1_1_noload_4deg_r1_20261025_182822.json",
+   "sha256": "1dec35d95726c399f3f3fab4912fbc791a350f23f9fe6f1ae7449325816224a5",
+   "bytes": 4116,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint1_1_noload_4deg_r1_20261025_182822.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint1_1_noload_4deg_r1_20261025_182822.npz",
+   "sha256": "1c719c07373caf4a791149066639265c2fb62ea081c21756b7f915f8589c61f9",
+   "bytes": 122504,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint1_1_noload_4deg_r1_20261025_182822.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint1_1_noload_8deg_r0_20261025_182822.json",
+   "sha256": "e96edfe3bac5ff4a643a9540160599a973c8bc949bc04236a31945babe71d308",
+   "bytes": 4119,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint1_1_noload_8deg_r0_20261025_182822.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint1_1_noload_8deg_r0_20261025_182822.npz",
+   "sha256": "202524152d5e52d158eb86906ed6a84339cd607620900d664d19b26d5057355d",
+   "bytes": 132391,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint1_1_noload_8deg_r0_20261025_182822.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint1_1_noload_8deg_r1_20261025_182822.json",
+   "sha256": "41612857e236898f39e689bbf71682a1fee87bd3e33976a81b2d2e99463d568f",
+   "bytes": 4116,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint1_1_noload_8deg_r1_20261025_182822.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint1_1_noload_8deg_r1_20261025_182822.npz",
+   "sha256": "da43418a73b63f067d30cb5f86dd77874b64aca2a394d880b807086038d85165",
+   "bytes": 132239,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint1_1_noload_8deg_r1_20261025_182822.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_3deg_r0_20261025_182341.json",
+   "sha256": "20964497517b598d3f1ec4dc2ae6c53e41886ea843753e67728e278b8c29c6ca",
+   "bytes": 4146,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_3deg_r0_20261025_182341.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_3deg_r0_20261025_182341.npz",
+   "sha256": "14b06a6c3391df1c761e3961e18b78c576f96ae55b4e3dcff1b76688efcfe2ee",
+   "bytes": 121084,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_3deg_r0_20261025_182341.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_3deg_r1_20261025_182341.json",
+   "sha256": "70fb8da2d6eec4daca40fdd862741be34338bb560f855132b07814c34e4ced88",
+   "bytes": 4145,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_3deg_r1_20261025_182341.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_3deg_r1_20261025_182341.npz",
+   "sha256": "3cb7cba09e1c6e45040189c6f513ac36a873151c67bb523138249ae738bdebb7",
+   "bytes": 121171,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_3deg_r1_20261025_182341.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_6deg_r0_20261025_182341.json",
+   "sha256": "814d10e0775dc7e7f8483f474ae257c1337319fd555734dd8601850d632ecd0f",
+   "bytes": 4145,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_6deg_r0_20261025_182341.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_6deg_r0_20261025_182341.npz",
+   "sha256": "80d9161df9b3906a39d4ffcdecfdf23f0d0c1e5e3ee963dca67a901e6ed9c297",
+   "bytes": 125970,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_6deg_r0_20261025_182341.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_6deg_r1_20261025_182341.json",
+   "sha256": "91a15e211af641726a09aa1bf9d83a9f4ad5f7460b3a30128c6b92b0f66d4cdb",
+   "bytes": 4141,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_6deg_r1_20261025_182341.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_6deg_r1_20261025_182341.npz",
+   "sha256": "7b489aa9d750a6d0c33db969291e2933fbb6a9ba5c247d0b1a6b4ea776d37f4b",
+   "bytes": 126049,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_6deg_r1_20261025_182341.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_lowf_3deg_r0_20261025_183301.json",
+   "sha256": "ad8d039fef5a5fd93d66de0d9c31e84c16564067c5a1f7c4ad58421fbe29ca1a",
+   "bytes": 3459,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_lowf_3deg_r0_20261025_183301.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_lowf_3deg_r0_20261025_183301.npz",
+   "sha256": "09cfab85b9e3f6a6badd74fffea4bc7da8f955fdb2c30bdd773e988f43cee535",
+   "bytes": 441347,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_lowf_3deg_r0_20261025_183301.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_lowf_6deg_r0_20261025_183301.json",
+   "sha256": "916a4074615f37b5e58123fadcf60efbe8a1cc638a2d11385432086fb991da5c",
+   "bytes": 3447,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_lowf_6deg_r0_20261025_183301.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_1_noload_lowf_6deg_r0_20261025_183301.npz",
+   "sha256": "fc682be9e9e4bb4d7a16fb46cb9bfa757be5a1a6709ce22d182a6fd13ddb138e",
+   "bytes": 478578,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_1_noload_lowf_6deg_r0_20261025_183301.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_4deg_r0_20261025_180601.json",
+   "sha256": "602dc4a5cf6b6fb3c6f4bec5c03b04b22cb7ef9e2559da01af3c16150aff7886",
+   "bytes": 4217,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_4deg_r0_20261025_180601.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_4deg_r0_20261025_180601.npz",
+   "sha256": "8d3134f19d6be3b88b812050798b8aca35e6b2b6cddd17696976ca8a1dc1ac29",
+   "bytes": 113070,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_4deg_r0_20261025_180601.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_4deg_r0_20261025_180941.json",
+   "sha256": "b834a0cd076e365fb2b16ee7985ea343942434fd9fb380dacfb33112def5cd7a",
+   "bytes": 4219,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_4deg_r0_20261025_180941.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_4deg_r0_20261025_180941.npz",
+   "sha256": "d59f8c3f803a5f1a7c73dfcee5c0d000838cd0a5b66bb71e54e5f928f0246903",
+   "bytes": 114964,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_4deg_r0_20261025_180941.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_4deg_r1_20261025_180941.json",
+   "sha256": "c4ea8a1656646f82885aa0b402f93f0729f5c27f3c4ce1308397924f2f88e650",
+   "bytes": 4222,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_4deg_r1_20261025_180941.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_4deg_r1_20261025_180941.npz",
+   "sha256": "2773d47278b2eec469f114e321c89e422319d08812f454b50613abcb1db078ad",
+   "bytes": 113089,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_4deg_r1_20261025_180941.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_8deg_r0_20261025_180941.json",
+   "sha256": "86fdf915386d2a31b81d86aea3a3e833524d7839625498eb9767176d4cd701cd",
+   "bytes": 3867,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_8deg_r0_20261025_180941.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_8deg_r0_20261025_180941.npz",
+   "sha256": "331d2b6fdbc822cf445596b6264b52ed85d94700d5296ff1d700cd8ab5a762a4",
+   "bytes": 114694,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_8deg_r0_20261025_180941.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_8deg_r1_20261025_180941.json",
+   "sha256": "24432d05a301611e43306fb416a9640afbfa49bfbbc7aa6ca0fd2915510690b6",
+   "bytes": 3870,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_8deg_r1_20261025_180941.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex10_8deg_r1_20261025_180941.npz",
+   "sha256": "b31444d52eac068e0a8eb9f5af37bc4d77b3c93cd8cba00623f7c4fd53e55a19",
+   "bytes": 114064,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex10_8deg_r1_20261025_180941.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex8_4deg_r0_20261025_175315.json",
+   "sha256": "61fb9423c7bfd8b1f3d3887722f83b4e6f6a1a5a3de6d722608fd7d24a404d23",
+   "bytes": 4335,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex8_4deg_r0_20261025_175315.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex8_4deg_r0_20261025_175315.npz",
+   "sha256": "ba516be64324bb1569c24839fc3f3ff8e4bb3c00f7ff2c0a691cf9eeabf3f9c6",
+   "bytes": 116120,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex8_4deg_r0_20261025_175315.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex8_4deg_r1_20261025_175315.json",
+   "sha256": "c4852811981fc74ca5f99ba81126807ce38c5a380cb0cd60d1931c883b69b891",
+   "bytes": 4333,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex8_4deg_r1_20261025_175315.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex8_4deg_r1_20261025_175315.npz",
+   "sha256": "02d6b4c02cc0bc89f7374cc4768ea5ce4aa36d0331589d9d0e6ee569415a6df5",
+   "bytes": 114249,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex8_4deg_r1_20261025_175315.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex8_8deg_r0_20261025_175315.json",
+   "sha256": "5d516c6de7757bbad7d0a0e3dd70a916e95f572de012a149c5653ed1f83de0f6",
+   "bytes": 4330,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex8_8deg_r0_20261025_175315.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex8_8deg_r0_20261025_175315.npz",
+   "sha256": "71b524f0f58d84418065febe84b4ff491400441b8cd97a074852f9c4785167f2",
+   "bytes": 120671,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex8_8deg_r0_20261025_175315.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex8_8deg_r1_20261025_175315.json",
+   "sha256": "f757efa4a33bb5d2a77465bb621d5c80b0fa9273063505c10bba29f9db5f254a",
+   "bytes": 4334,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex8_8deg_r1_20261025_175315.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_hex8_8deg_r1_20261025_175315.npz",
+   "sha256": "b9a92b30a10a839612724a7eed7e7e98cffed6c1e7b27ea7fb94cfdf1eb5139c",
+   "bytes": 120565,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_hex8_8deg_r1_20261025_175315.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_noload_4deg_r0_20261025_173623.json",
+   "sha256": "9783c97410c6134a60667844244617421daaa126d68ca947c2ed6f7f8be4994e",
+   "bytes": 4176,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_noload_4deg_r0_20261025_173623.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_noload_4deg_r0_20261025_173623.npz",
+   "sha256": "09114791f93847828a8f76e46e6dd92609b12d25dcc1dbfde5bd84f31445ebfb",
+   "bytes": 120934,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_noload_4deg_r0_20261025_173623.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_noload_4deg_r1_20261025_173623.json",
+   "sha256": "105175ae0fcf97af43751552f46284f33c8fdb5f0d373ad2cb6e7756e869200f",
+   "bytes": 4180,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_noload_4deg_r1_20261025_173623.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_noload_4deg_r1_20261025_173623.npz",
+   "sha256": "6b395b38bceed63cbc8732cf879500ae03d7ef04f48b7e76afc4d42148f64f27",
+   "bytes": 125212,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_noload_4deg_r1_20261025_173623.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_noload_8deg_r0_20261025_173623.json",
+   "sha256": "83ced03b2d78f6555b714995e1295e6fd744ae87ae04bc64e34fe9562e674121",
+   "bytes": 4177,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_noload_8deg_r0_20261025_173623.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_noload_8deg_r0_20261025_173623.npz",
+   "sha256": "eb440fca8930d47fb908ce2ae19898bb2cf166789ccec1d250f56fc41bfe6188",
+   "bytes": 134943,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_noload_8deg_r0_20261025_173623.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_noload_8deg_r1_20261025_173623.json",
+   "sha256": "1ecf86316a0fc7d2582b4acccfa583c87de7dc1b3378bb9c0f73d08f4b4c56f2",
+   "bytes": 4174,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_noload_8deg_r1_20261025_173623.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_2_noload_8deg_r1_20261025_173623.npz",
+   "sha256": "ef5dfd2df4b04c0fac7613fdb7bdfdcc2132edb2a002c928072555ebef5990e3",
+   "bytes": 132782,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_2_noload_8deg_r1_20261025_173623.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_3_noload_4deg_r0_20261025_181903.json",
+   "sha256": "cebdd2a6e47fce09c9aa06b6269b3c45cdddf59a0ca4012d6431444b71056d4c",
+   "bytes": 4126,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_3_noload_4deg_r0_20261025_181903.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_3_noload_4deg_r0_20261025_181903.npz",
+   "sha256": "31300755bfde2c69ed092f3ac1ff15366ba4dece280af298e25d67d19140831b",
+   "bytes": 111438,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_3_noload_4deg_r0_20261025_181903.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_3_noload_4deg_r1_20261025_181903.json",
+   "sha256": "75666e04e68d49826ced813716e5c05cd87adc6f06026fd1c3c72389e276a75b",
+   "bytes": 4122,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_3_noload_4deg_r1_20261025_181903.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_3_noload_4deg_r1_20261025_181903.npz",
+   "sha256": "4ca39426cc7abd8c6df6540e6d0f5a144a1de28652a08727d822d5c3048f9d58",
+   "bytes": 111575,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_3_noload_4deg_r1_20261025_181903.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_3_noload_8deg_r0_20261025_181903.json",
+   "sha256": "b1d1eb22d9a8a221c5b0b092da89376ae2de01e1e90c4e71f6e790f005f9b0d4",
+   "bytes": 4115,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_3_noload_8deg_r0_20261025_181903.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_3_noload_8deg_r0_20261025_181903.npz",
+   "sha256": "f721382ba3dc74d0631fc694fa9bd9034a53687b1a20d7890d9eebb3fcc2da97",
+   "bytes": 117867,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_3_noload_8deg_r0_20261025_181903.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_3_noload_8deg_r1_20261025_181903.json",
+   "sha256": "66314a22e4e758c42cb709713674db5d46d46a710987910a3c17dc7a1015ee15",
+   "bytes": 4124,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_3_noload_8deg_r1_20261025_181903.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysid_l_f_joint2_3_noload_8deg_r1_20261025_181903.npz",
+   "sha256": "f8dd4ccc601dbd5aece9d09102e93a0181d051debdebd587af0fb1c116aa8b9f",
+   "bytes": 118046,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysid_l_f_joint2_3_noload_8deg_r1_20261025_181903.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint1_1_noload_r0_20261026_145054.json",
+   "sha256": "e30da2f27f49eea586913a4ce36d5ff6a50d392323006f5f7d78092029f4fe15",
+   "bytes": 4761,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint1_1_noload_r0_20261026_145054.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint1_1_noload_r0_20261026_145054.npz",
+   "sha256": "944a9076242d5f3802ec2197db1a89df21a63344f223d64996c39a2c60c5f9ca",
+   "bytes": 29877,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint1_1_noload_r0_20261026_145054.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint1_1_noload_r1_20261026_145054.json",
+   "sha256": "d486c04f3de3152ef13988bbc62ea522db7504918bdca9331e0ff3f5d1477d2c",
+   "bytes": 4790,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint1_1_noload_r1_20261026_145054.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint1_1_noload_r1_20261026_145054.npz",
+   "sha256": "2b894ceacf4ac6ba2b8a0a9637802fc656f5d6fd1180a62df2dccd67c9cf351d",
+   "bytes": 30038,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint1_1_noload_r1_20261026_145054.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_1_noload_r0_20261026_145132.json",
+   "sha256": "93d4930b1b03844621c33b7327b42f860a6d09c54cc0d9ffd2be8e1f5d32b460",
+   "bytes": 3668,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_1_noload_r0_20261026_145132.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_1_noload_r0_20261026_145132.npz",
+   "sha256": "9d9c9d1d00d575d7866da2a3f52d7c4969fede38b5a70e0463810a7a103e0d7d",
+   "bytes": 24312,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_1_noload_r0_20261026_145132.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_1_noload_r1_20261026_145132.json",
+   "sha256": "74fd006a20a3cb982d83a5e6bdf9120640544aeaab3e2515752f4f17a8b69f79",
+   "bytes": 3651,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_1_noload_r1_20261026_145132.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_1_noload_r1_20261026_145132.npz",
+   "sha256": "b8b1bd8c7f6dc370fb5e5a34574ffa523e13bf57e0bcfe386cb107c9d67ee34a",
+   "bytes": 24486,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_1_noload_r1_20261026_145132.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_2_noload_r0_20261026_144932.json",
+   "sha256": "882accb22ac7f7eaa8f1c423f290aaa50e5d5b7e6ddc5d6a33a00b70a4df71da",
+   "bytes": 4780,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_2_noload_r0_20261026_144932.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_2_noload_r0_20261026_144932.npz",
+   "sha256": "a8c6e1addd1b45e6d50f947f46dfb27d4f290c8985826ac5c049df73f391c2d4",
+   "bytes": 27574,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_2_noload_r0_20261026_144932.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_2_noload_r1_20261026_144932.json",
+   "sha256": "51008157e548396b5feacd49abb1006419ee9d4f4a8449a115749e0b1eea0766",
+   "bytes": 4866,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_2_noload_r1_20261026_144932.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_2_noload_r1_20261026_144932.npz",
+   "sha256": "403ae284999c84c583e9942bfd6a433e2deab79101c844de4a8a53a91e9665e6",
+   "bytes": 27863,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_2_noload_r1_20261026_144932.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_3_noload_r0_20261026_145016.json",
+   "sha256": "22193b00de5ba86dcae0aabfe0baea81ad2e894d1f4f6d22f7dca283609d8cfe",
+   "bytes": 4836,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_3_noload_r0_20261026_145016.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_3_noload_r0_20261026_145016.npz",
+   "sha256": "186dd4a8e7bd7bf01010a1c3ab8daf194469b21a86839b3ac5cebf80e9b2a337",
+   "bytes": 28103,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_3_noload_r0_20261026_145016.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_3_noload_r1_20261026_145016.json",
+   "sha256": "d36eaa6d034df7f356cfe8cb7a5b20563022c5e4ef2cd685e7780d4f16f21ec9",
+   "bytes": 4869,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_3_noload_r1_20261026_145016.json",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  },
+  {
+   "path": "data/armhand-mjlab/calib/sysstep_l_f_joint2_3_noload_r1_20261026_145016.npz",
+   "sha256": "ec4cadec4480d1c7c5295e6ad6d01927a3c8c6d103eba14c83aa5742814654f7",
+   "bytes": 27663,
+   "source_repo": "/home/chenwh/Git/armhand-mjlab",
+   "source_path": "deploy/calib/sysstep_l_f_joint2_3_noload_r1_20261026_145016.npz",
+   "source_commit": "6b75d0f",
+   "note": "tracked in git"
+  }
+ ]
+}

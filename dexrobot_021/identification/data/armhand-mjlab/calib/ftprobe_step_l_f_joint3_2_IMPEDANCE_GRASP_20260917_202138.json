@@ -1,0 +1,29 @@
+{
+  "protocol": "step",
+  "joint": "l_f_joint3_2",
+  "mode": "IMPEDANCE_GRASP",
+  "sensor_world": [
+    -0.015,
+    0.709,
+    1.1
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "joint": "l_f_joint3_2",
+      "contact_deg": 51.27,
+      "overshoot_deg": 10.0,
+      "latch": {
+        "after_s": 0.7163875910046045,
+        "F": 7.198178965248358,
+        "why": {
+          "3": "MOTOR2_ERROR: Motor 2: PARAM_ERROR"
+        }
+      },
+      "F_max": 7.223770442009574,
+      "q_end_deg": 55.63000000000001,
+      "clear_wait_s": 1.0,
+      "drift_N": 0.15501499913369354
+    }
+  ]
+}

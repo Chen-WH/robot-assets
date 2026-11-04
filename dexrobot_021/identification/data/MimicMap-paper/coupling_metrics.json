@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "wp1_tmech_csv_pip_coordinates_v1",
+  "scope": "Held-out source rows; current PIP coordinates; no hardware validation",
+  "metrics": [
+    {
+      "name": "dip_from_pip_csv__affine_mimic__n7_uniform_rmse",
+      "value": 2.7758344907464307,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "dip_from_pip_csv__unconstrained_global_quartic__n7_uniform_rmse",
+      "value": 0.02123432281806265,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "dip_from_pip_csv__constrained_global_quartic__n7_uniform_rmse",
+      "value": 0.021234322684283578,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "dip_from_pip_csv__constrained_bernstein5__n7_uniform_rmse",
+      "value": 0.0719339925343575,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "dip_from_pip_csv__constrained_bernstein5_no_smoothness__n7_uniform_rmse",
+      "value": 0.011478925601054223,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "little_splay_from_index_splay__affine_mimic__n7_uniform_rmse",
+      "value": 0.6008784243425964,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "little_splay_from_index_splay__unconstrained_global_quartic__n7_uniform_rmse",
+      "value": 0.0038534645953226475,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "little_splay_from_index_splay__constrained_global_quartic__n7_uniform_rmse",
+      "value": 0.003853464649536043,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "little_splay_from_index_splay__constrained_bernstein5__n7_uniform_rmse",
+      "value": 0.020094093771331343,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    },
+    {
+      "name": "little_splay_from_index_splay__constrained_bernstein5_no_smoothness__n7_uniform_rmse",
+      "value": 0.0021256004175902645,
+      "unit": "degree",
+      "aggregation": "RMSE_over_unselected_source_rows"
+    }
+  ]
+}

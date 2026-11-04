@@ -1,0 +1,68 @@
+{
+  "protocol": "step",
+  "joint": "l_f_joint3_3",
+  "mode": "IMPEDANCE_GRASP",
+  "sensor_world": [
+    -0.015,
+    0.709,
+    1.1
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "joint": "l_f_joint3_3",
+      "contact_deg": 22.900000000000002,
+      "overshoot_deg": 1.0,
+      "latch": null,
+      "F_max": 1.3893425827791932,
+      "q_end_deg": 23.450000000000003,
+      "clear_wait_s": 0.0,
+      "drift_N": 0.062083434035579525
+    },
+    {
+      "trial": 1,
+      "joint": "l_f_joint3_3",
+      "contact_deg": 22.900000000000002,
+      "overshoot_deg": 2.0,
+      "latch": null,
+      "F_max": 3.01548307903472,
+      "q_end_deg": 24.54,
+      "clear_wait_s": 0.0,
+      "drift_N": 0.042697285135962666
+    },
+    {
+      "trial": 2,
+      "joint": "l_f_joint3_3",
+      "contact_deg": 22.900000000000002,
+      "overshoot_deg": 5.0,
+      "latch": {
+        "after_s": 1.1435165619914187,
+        "F": 6.031131124011954,
+        "why": {
+          "3": "MOTOR2_ERROR: Motor 2: PARAM_ERROR"
+        }
+      },
+      "F_max": 6.122427469537266,
+      "q_end_deg": 27.27,
+      "clear_wait_s": 1.0,
+      "drift_N": 0.09837744915337994
+    },
+    {
+      "trial": 3,
+      "joint": "l_f_joint3_3",
+      "contact_deg": 22.900000000000002,
+      "overshoot_deg": 10.0,
+      "latch": {
+        "after_s": 0.9621181119873654,
+        "F": 7.392593703162974,
+        "why": {
+          "3": "MOTOR2_ERROR: Motor 2: PARAM_ERROR"
+        }
+      },
+      "F_max": 7.392593703162974,
+      "q_end_deg": 29.45,
+      "clear_wait_s": 1.0,
+      "drift_N": 0.03223154541193958
+    }
+  ]
+}

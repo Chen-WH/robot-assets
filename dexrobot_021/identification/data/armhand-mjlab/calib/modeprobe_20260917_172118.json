@@ -1,0 +1,38 @@
+{
+  "joint": "ff_mcp",
+  "rows": [
+    {
+      "label": "SPEED spd=2000 pos=+30",
+      "q0_deg": 37.63,
+      "moved_deg": 0.0,
+      "max_excursion_deg": 0.0,
+      "t90_s": null,
+      "peak_rate_deg_s": 0.0,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "SPEED spd=2000 pos=-30",
+      "q0_deg": 37.09,
+      "moved_deg": 0.0,
+      "max_excursion_deg": 0.0,
+      "t90_s": null,
+      "peak_rate_deg_s": 0.0,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "SPEED spd=8000 pos=+30",
+      "q0_deg": 37.63,
+      "moved_deg": 0.0,
+      "max_excursion_deg": 0.0,
+      "t90_s": null,
+      "peak_rate_deg_s": 0.0,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    }
+  ]
+}

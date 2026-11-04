@@ -1,0 +1,10 @@
+{
+  "finger": "3",
+  "joint": "l_f_joint3_2",
+  "sensor_world": [
+    -0.015,
+    0.709,
+    1.1
+  ],
+  "trials": []
+}

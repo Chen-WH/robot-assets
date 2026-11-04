@@ -1,0 +1,240 @@
+{
+  "dip_from_pip_csv__affine_mimic": {
+    "basis": "power",
+    "coefficients": [
+      -0.07250970960060937,
+      1.4756194468719832
+    ],
+    "domain_rad": [
+      0.0003054702134910956,
+      1.5128704671904871
+    ],
+    "metadata": {
+      "method": "affine_mimic",
+      "degree": 1
+    }
+  },
+  "dip_from_pip_csv__unconstrained_global_quartic": {
+    "basis": "power",
+    "coefficients": [
+      0.00035793105342485766,
+      0.9695320375335967,
+      0.575019184217185,
+      -0.29962426866272585,
+      0.23829008018335485
+    ],
+    "domain_rad": [
+      0.0003054702134910956,
+      1.5128704671904871
+    ],
+    "metadata": {
+      "method": "unconstrained_global_quartic",
+      "degree": 4
+    }
+  },
+  "dip_from_pip_csv__constrained_global_quartic": {
+    "basis": "bernstein",
+    "coefficients": [
+      0.0003579310538063306,
+      0.24274094043491778,
+      0.580960480530281,
+      0.9401104841272574,
+      1.4835749643202711
+    ],
+    "domain_rad": [
+      0.0003054702134910956,
+      1.5128704671904871
+    ],
+    "metadata": {
+      "method": "constrained_global_quartic",
+      "degree": 4,
+      "smoothness": 0.0,
+      "monotonic": "increasing",
+      "output_limits_rad": [
+        0.0,
+        1.5707963267948966
+      ],
+      "solver": "deterministic_active_set_enumeration",
+      "iterations": 64,
+      "converged": true,
+      "kkt_residual": 2.2898349882893854e-16
+    }
+  },
+  "dip_from_pip_csv__constrained_bernstein5": {
+    "basis": "bernstein",
+    "coefficients": [
+      2.8022251984305163e-17,
+      0.20083807965070624,
+      0.4401064499755714,
+      0.7185366905366939,
+      1.0583726022145685,
+      1.4820990843792528
+    ],
+    "domain_rad": [
+      0.0003054702134910956,
+      1.5128704671904871
+    ],
+    "metadata": {
+      "method": "constrained_bernstein5",
+      "degree": 5,
+      "smoothness": 0.001,
+      "monotonic": "increasing",
+      "output_limits_rad": [
+        0.0,
+        1.5707963267948966
+      ],
+      "solver": "deterministic_active_set_enumeration",
+      "iterations": 128,
+      "converged": true,
+      "kkt_residual": 2.220446049250313e-16
+    }
+  },
+  "dip_from_pip_csv__constrained_bernstein5_no_smoothness": {
+    "basis": "bernstein",
+    "coefficients": [
+      0.00030078849118565147,
+      0.1969777189856814,
+      0.43928057400297077,
+      0.730975130659242,
+      1.0461889159953697,
+      1.4836381523508986
+    ],
+    "domain_rad": [
+      0.0003054702134910956,
+      1.5128704671904871
+    ],
+    "metadata": {
+      "method": "constrained_bernstein5_no_smoothness",
+      "degree": 5,
+      "smoothness": 0.0,
+      "monotonic": "increasing",
+      "output_limits_rad": [
+        0.0,
+        1.5707963267948966
+      ],
+      "solver": "deterministic_active_set_enumeration",
+      "iterations": 128,
+      "converged": true,
+      "kkt_residual": 1.942890293094024e-16
+    }
+  },
+  "little_splay_from_index_splay__affine_mimic": {
+    "basis": "power",
+    "coefficients": [
+      0.024628855826950197,
+      0.6256839866171124
+    ],
+    "domain_rad": [
+      0.002049695728342069,
+      0.3478234690240609
+    ],
+    "metadata": {
+      "method": "affine_mimic",
+      "degree": 1
+    }
+  },
+  "little_splay_from_index_splay__unconstrained_global_quartic": {
+    "basis": "power",
+    "coefficients": [
+      0.007521789838191664,
+      0.7601400984767308,
+      -0.20108637428608878,
+      0.14674428767822334,
+      -0.08088018148040788
+    ],
+    "domain_rad": [
+      0.002049695728342069,
+      0.3478234690240609
+    ],
+    "metadata": {
+      "method": "unconstrained_global_quartic",
+      "degree": 4
+    }
+  },
+  "little_splay_from_index_splay__constrained_global_quartic": {
+    "basis": "bernstein",
+    "coefficients": [
+      0.007521789838741326,
+      0.19755681445400164,
+      0.35407744336740615,
+      0.5137697484611765,
+      0.6324396202251827
+    ],
+    "domain_rad": [
+      0.002049695728342069,
+      0.3478234690240609
+    ],
+    "metadata": {
+      "method": "constrained_global_quartic",
+      "degree": 4,
+      "smoothness": 0.0,
+      "monotonic": "increasing",
+      "output_limits_rad": [
+        0.0,
+        0.6981317007977318
+      ],
+      "solver": "deterministic_active_set_enumeration",
+      "iterations": 64,
+      "converged": true,
+      "kkt_residual": 1.1796119636642288e-16
+    }
+  },
+  "little_splay_from_index_splay__constrained_bernstein5": {
+    "basis": "bernstein",
+    "coefficients": [
+      0.007792332179270483,
+      0.15720132977986823,
+      0.29328725381977416,
+      0.41978750660790465,
+      0.5349361207969605,
+      0.6327727728852282
+    ],
+    "domain_rad": [
+      0.002049695728342069,
+      0.3478234690240609
+    ],
+    "metadata": {
+      "method": "constrained_bernstein5",
+      "degree": 5,
+      "smoothness": 0.001,
+      "monotonic": "increasing",
+      "output_limits_rad": [
+        0.0,
+        0.6981317007977318
+      ],
+      "solver": "deterministic_active_set_enumeration",
+      "iterations": 128,
+      "converged": true,
+      "kkt_residual": 9.71445146547012e-17
+    }
+  },
+  "little_splay_from_index_splay__constrained_bernstein5_no_smoothness": {
+    "basis": "bernstein",
+    "coefficients": [
+      0.007532525810729903,
+      0.159033436180892,
+      0.29269001233377295,
+      0.4167388359058613,
+      0.5380130025365489,
+      0.6324286532089524
+    ],
+    "domain_rad": [
+      0.002049695728342069,
+      0.3478234690240609
+    ],
+    "metadata": {
+      "method": "constrained_bernstein5_no_smoothness",
+      "degree": 5,
+      "smoothness": 0.0,
+      "monotonic": "increasing",
+      "output_limits_rad": [
+        0.0,
+        0.6981317007977318
+      ],
+      "solver": "deterministic_active_set_enumeration",
+      "iterations": 128,
+      "converged": true,
+      "kkt_residual": 2.220446049250313e-16
+    }
+  }
+}

@@ -1,0 +1,52 @@
+measurement floor (mode vs mode): 0.086   current model (1,1,1): 0.227   best: 0.138   (lag 2 reads)
+
+best loss per armature scale (over kp, fric), at lags 1 / 2 / 3:
+  arm x0.5  0.149 (kp x0.75 fric x0.1)   0.142 (kp x0.75 fric x0.1)   0.141 (kp x1 fric x0.25)
+  arm x1    0.146 (kp x0.75 fric x0.1)   0.140 (kp x0.75 fric x0.1)   0.139 (kp x1 fric x0.25)
+  arm x2    0.144 (kp x0.75 fric x0.1)   0.138 (kp x0.75 fric x0.1)   0.139 (kp x1 fric x0.25)
+  arm x3    0.143 (kp x0.75 fric x0.25)   0.139 (kp x0.75 fric x0.1)   0.140 (kp x1 fric x0.25)
+  arm x5    0.140 (kp x0.75 fric x0.25)   0.144 (kp x0.75 fric x0.25)   0.152 (kp x1 fric x0.25)
+  arm x7    0.145 (kp x0.75 fric x0.25)   0.152 (kp x0.75 fric x0.25)   0.159 (kp x1 fric x0.5)
+  arm x10   0.159 (kp x0.75 fric x0.25)   0.167 (kp x1 fric x0.5)   0.177 (kp x1 fric x0.5)
+  arm x15   0.182 (kp x1 fric x0.5)   0.191 (kp x1 fric x0.5)   0.200 (kp x2 fric x1.5)
+  arm x20   0.206 (kp x1.5 fric x1)   0.209 (kp x2 fric x1.5)   0.217 (kp x2 fric x1.5)
+  arm x30   0.227 (kp x2 fric x2)   0.231 (kp x3 fric x2)   0.239 (kp x3 fric x2)
+
+bootstrap over the 30 (joint, step) pairs, share of resamples won by each value:
+  arm  x1: 0.02  x2: 0.46  x3: 0.44  x5: 0.09  x7: 0.00
+  kp   x0.5: 0.01  x0.75: 0.75  x1: 0.24  x1.5: 0.00
+  fric x0: 0.01  x0.1: 0.64  x0.25: 0.34  x0.5: 0.01
+
+best loss per kp scale (over arm, fric):
+  kp x0.5  0.155  at arm x2 fric x0
+  kp x0.75 0.138  at arm x2 fric x0.1
+  kp x1    0.142  at arm x3 fric x0.25
+  kp x1.5  0.168  at arm x2 fric x0.5
+  kp x2    0.183  at arm x3 fric x1.5
+  kp x3    0.197  at arm x7 fric x2
+
+best loss per fric scale (over arm, kp):
+  fric x0    0.147  at arm x2 kp x0.75
+  fric x0.1  0.138  at arm x2 kp x0.75
+  fric x0.25 0.142  at arm x3 kp x1
+  fric x0.5  0.149  at arm x5 kp x1
+  fric x1    0.170  at arm x3 kp x1.5
+  fric x1.5  0.183  at arm x3 kp x2
+  fric x2    0.192  at arm x5 kp x2
+
+top cells, with the no-load speed check (rad/s, median p90 per group; measured first):
+  direct_drive (thumb CM    tendon_flexion (*_2)    tendon_flexion (*_3)  direct_drive (abductio
+  measured                          6.93                    5.15                    5.13                    1.17
+  arm x1    kp x1    fric x1    loss 0.227                    6.87                    5.11                    5.08                    1.15
+  arm x2    kp x0.75 fric x0.1  loss 0.138                    7.07                    5.38                    5.44                    0.95
+  arm x3    kp x0.75 fric x0.1  loss 0.139                    7.01                    5.23                    5.20                    0.94
+  arm x1    kp x0.75 fric x0.1  loss 0.140                    7.09                    5.48                    5.67                    0.96
+  arm x3    kp x1    fric x0.25 loss 0.142                    7.02                    5.30                    5.24                    1.24
+  arm x3    kp x0.75 fric x0.25 loss 0.142                    6.97                    5.18                    5.11                    0.91
+  arm x2    kp x1    fric x0.25 loss 0.142                    7.05                    5.39                    5.43                    1.27
+  arm x0.5  kp x0.75 fric x0.1  loss 0.142                    7.09                    5.50                    5.78                    0.95
+  arm x5    kp x0.75 fric x0.25 loss 0.144                    6.77                    4.90                    4.71                    0.88
+  arm x5    kp x0.75 fric x0.1  loss 0.145                    6.80                    4.95                    4.79                    0.91
+  arm x2    kp x0.75 fric x0.25 loss 0.145                    7.04                    5.32                    5.34                    0.93
+  arm x1    kp x1    fric x0.25 loss 0.145                    7.05                    5.43                    5.64                    1.29
+  arm x2    kp x0.75 fric x0    loss 0.147                    7.10                    5.42                    5.50                    0.97

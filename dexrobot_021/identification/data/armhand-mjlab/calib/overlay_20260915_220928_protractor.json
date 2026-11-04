@@ -1,0 +1,59 @@
+{
+  "source": "overlay_20260915_220928.npz (images left out of the repo; 23 MB)",
+  "what": "protractor check of the index finger: is the SDK *_dip channel the DIP or the PIP joint",
+  "measured_by": "operator with a protractor, one reading per pose, script held the pose",
+  "protractor_deg_note": "manual_deg is the PIP reading; the DIP readings were recorded in docs/06",
+  "dip_readings_deg_from_docs": {
+    "zero": -10,
+    "deg:2_4=37": 21,
+    "deg:2_4=55": 43,
+    "deg:2_2=37": null
+  },
+  "poses": [
+    {
+      "pose": "zero",
+      "feedback_deg": {
+        "1_4": 0.54,
+        "2_1": 0.37,
+        "2_2": 0.34,
+        "5_2": 0.54
+      },
+      "protractor_pip_deg": 0.0,
+      "joints_moved_during_measurement_deg": 0.35
+    },
+    {
+      "pose": "deg:2_4=37",
+      "feedback_deg": {
+        "1_4": 0.27,
+        "2_1": 0.29,
+        "2_4": 36.54,
+        "5_2": 0.54
+      },
+      "protractor_pip_deg": 33.0,
+      "joints_moved_during_measurement_deg": 0.55
+    },
+    {
+      "pose": "deg:2_4=55",
+      "feedback_deg": {
+        "1_1": 0.13,
+        "2_1": 0.37,
+        "2_4": 54.54,
+        "5_2": 0.54
+      },
+      "protractor_pip_deg": 51.0,
+      "joints_moved_during_measurement_deg": 0.52
+    },
+    {
+      "pose": "deg:2_2=37",
+      "feedback_deg": {
+        "1_1": 0.17,
+        "2_1": 0.3,
+        "2_2": 36.54,
+        "2_4": 0.54,
+        "5_2": 0.54
+      },
+      "protractor_pip_deg": 35.0,
+      "joints_moved_during_measurement_deg": 0.18
+    }
+  ]
+}

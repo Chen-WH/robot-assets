@@ -1,0 +1,124 @@
+{
+  "dimensions_m": [
+    0.7,
+    0.7
+  ],
+  "dimensions_source": "User confirmed table 70 cm x 70 cm",
+  "normal_base": [
+    0.028165670313101937,
+    0.003394018002851511,
+    0.9995975068284283
+  ],
+  "height_along_normal_m": 0.10997375650875353,
+  "corners_base": [
+    [
+      0.36064389205943703,
+      -0.49391284034670946,
+      0.10153319503423888
+    ],
+    [
+      -0.3383337686548773,
+      -0.5261310310835248,
+      0.121337689675381
+    ],
+    [
+      -0.30606132870848435,
+      -1.2253851649291,
+      0.12280258550105862
+    ],
+    [
+      0.39291633200583,
+      -1.193166974192285,
+      0.10299809085991651
+    ]
+  ],
+  "center_base": [
+    0.027291281675476342,
+    -0.8596490026379048,
+    0.11216789026764876
+  ],
+  "axes_base": [
+    [
+      0.9985395153061635,
+      -0.04610348563770423,
+      0.028165670313101937
+    ],
+    [
+      0.04602598676687907,
+      0.9989344769222509,
+      0.003394018002851511
+    ],
+    [
+      -0.02829213520163157,
+      -0.002092708322396608,
+      0.9995975068284283
+    ]
+  ],
+  "edge_fit_rms_m": 0.0010580104341653192,
+  "edge_fit_p95_m": 0.001955945193943649,
+  "edge_points": [
+    290,
+    420
+  ],
+  "raw_edge_points": [
+    302,
+    613
+  ],
+  "raw_fit_p95_m": 0.01485593467485448,
+  "collision_footprint_base_xy": [
+    [
+      0.36064389205943703,
+      -0.49391284034670946
+    ],
+    [
+      -0.3383337686548773,
+      -0.5261310310835248
+    ],
+    [
+      -0.30606132870848435,
+      -1.2253851649291
+    ],
+    [
+      0.39291633200583,
+      -1.193166974192285
+    ]
+  ],
+  "collision_boundary_verified": true,
+  "collision_boundary_source": "User-confirmed 70 cm square; two RGB edges registered through calibrated camera and fitted table plane, overlay checked; 40 mm collision inflation covers unobserved corners and edge registration uncertainty",
+  "hardware_command_sent": false,
+  "observed_support_min_signed_boundary_distance_m": 0.036682766685303354,
+  "collision_boundary_margin_m": 0.04,
+  "limitations": [
+    "Size is user-confirmed, pose is camera-derived rather than surveyed.",
+    "Only two edges are visible; opposite edges follow the square dimension constraint.",
+    "Fit residual is not absolute boundary accuracy."
+  ],
+  "capture_source": "hardware_runs/current_state/can_scene/rgbd.npz",
+  "T_base_camera": [
+    [
+      0.46269435404413933,
+      -0.29450897004452176,
+      0.8361688832400973,
+      -0.5060657539556608
+    ],
+    [
+      -0.8865170004861709,
+      -0.15503237787997332,
+      0.43595019171676386,
+      -1.0511295140851906
+    ],
+    [
+      0.001242008324738142,
+      -0.9429896226216892,
+      -0.3328198146792422,
+      0.4695208542196816
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "edge_extraction_source": "experiments/wp7_hardware_validation/scripts/fit_current_table_boundary.py"
+}

@@ -19,3 +19,5 @@ __pycache__/
 venv/
 .venv/
 .vscode/
+# hand identification raw arrays (dexrobot_021/identification/README.zh-CN.md)
+!dexrobot_021/identification/data/**/*.npz

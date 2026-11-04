@@ -1,4 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
+<!-- Local rig calibration 2026-10-11: factory UR kinematics and image-validated TCP-to-hand registration. See ../calibration/ur10_dexhand_20261011.json. -->
 <robot name="ur10_dexhand">
   <link name="world" />
   <joint name="world_to_base_link" type="fixed">
@@ -223,7 +224,7 @@
   <joint name="shoulder_pan_joint" type="revolute">
     <parent link="base_link_inertia" />
     <child link="shoulder_link" />
-    <origin rpy="0 0 0" xyz="0 0 0.1273" />
+    <origin xyz="0 0 0.1280228091469986" rpy="0 0 -7.386217052185117e-05" />
     <axis xyz="0 0 1" />
     <limit effort="330.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="2.0943951023931953" />
     <dynamics damping="0" friction="0" />
@@ -231,7 +232,7 @@
   <joint name="shoulder_lift_joint" type="revolute">
     <parent link="shoulder_link" />
     <child link="upper_arm_link" />
-    <origin rpy="1.570796327 0 0" xyz="0 0 0" />
+    <origin xyz="-4.421868380637059e-05 0 0" rpy="1.570795399651328 -9.459039824766258e-05 8.769884818349283e-11" />
     <axis xyz="0 0 1" />
     <limit effort="330.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="2.0943951023931953" />
     <dynamics damping="0" friction="0" />
@@ -239,7 +240,7 @@
   <joint name="elbow_joint" type="revolute">
     <parent link="upper_arm_link" />
     <child link="forearm_link" />
-    <origin rpy="0 0 0" xyz="-0.612 0 0" />
+    <origin xyz="-0.6121663290580012 0 0" rpy="-0.01226480050372896 0.001436294872299682 3.989865718876436e-05" />
     <axis xyz="0 0 1" />
     <limit effort="150.0" lower="-3.141592653589793" upper="3.141592653589793" velocity="3.141592653589793" />
     <dynamics damping="0" friction="0" />
@@ -247,7 +248,7 @@
   <joint name="wrist_1_joint" type="revolute">
     <parent link="forearm_link" />
     <child link="wrist_1_link" />
-    <origin rpy="0 0 0" xyz="-0.5723 0 0.163941" />
+    <origin xyz="-0.5708621712810004 0.0009080718612980768 0.1638457980733833" rpy="-0.005542184545479849 6.201712195452735e-05 -0.000106545579574444" />
     <axis xyz="0 0 1" />
     <limit effort="56.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.141592653589793" />
     <dynamics damping="0" friction="0" />
@@ -255,7 +256,7 @@
   <joint name="wrist_2_joint" type="revolute">
     <parent link="wrist_1_link" />
     <child link="wrist_2_link" />
-    <origin rpy="1.570796327 0 0" xyz="0 -0.1157 -2.373046667922381e-11" />
+    <origin xyz="3.099449347230757e-05 -0.1155893584881569 -7.505452732077948e-06" rpy="1.570861258834479 0.000145162582653402 9.425702551801862e-09" />
     <axis xyz="0 0 1" />
     <limit effort="56.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.141592653589793" />
     <dynamics damping="0" friction="0" />
@@ -263,7 +264,7 @@
   <joint name="wrist_3_joint" type="revolute">
     <parent link="wrist_2_link" />
     <child link="wrist_3_link" />
-    <origin rpy="1.570796326589793 3.141592653589793 3.141592653589793" xyz="0 0.0922 -1.891053610911353e-11" />
+    <origin xyz="-2.773803194473325e-05 0.09208191701349744 -3.799671498286026e-05" rpy="-1.571208967127301 -3.134511788860372e-05 1.293426077353388e-08" />
     <axis xyz="0 0 1" />
     <limit effort="56.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.141592653589793" />
     <dynamics damping="0" friction="0" />
@@ -1192,7 +1193,7 @@
     <child link="l_f_link5_pad" />
   </joint>
   <joint name="mount_link_to_left_hand_base" type="fixed">
-    <origin xyz="0 0 0" rpy="3.14159265359 0 -1.57079632679" />
+    <origin xyz="0.001079776653303574 0.0009454954279882195 -0.01568733452421227" rpy="3.137827176438997 -0.0137315290352773 -1.576906605096538" />
     <parent link="mount_link" />
     <child link="left_hand_base" />
   </joint>

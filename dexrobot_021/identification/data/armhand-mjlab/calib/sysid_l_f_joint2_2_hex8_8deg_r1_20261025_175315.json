@@ -1,0 +1,205 @@
+{
+ "bundle": "deploy/spin_y_v46",
+ "joint": "l_f_joint2_2",
+ "label": "hex8",
+ "mode": "IMPEDANCE_GRASP",
+ "amp_deg": 8.0,
+ "repeat": 1,
+ "dt": 0.016,
+ "centre_rad": 0.6499999761581421,
+ "load_mass": 0.07392,
+ "key_mass_weighed": 0.07392,
+ "tip_mass": 0.0,
+ "load_inertia": 0.001224104337204301,
+ "torque_cap": 0.35,
+ "hexkey_mm": [
+  8.0,
+  152.0,
+  42.0,
+  28.0,
+  15.0
+ ],
+ "pose": {
+  "l_f_joint2_3": 0.4363323129985824
+ },
+ "segments": [
+  {
+   "freq_hz": 0.5,
+   "amp_rad": 0.13962634015954636,
+   "start": 62,
+   "meas_start": 187,
+   "meas_stop": 937,
+   "stop": 1081
+  },
+  {
+   "freq_hz": 0.75,
+   "amp_rad": 0.13962634015954636,
+   "start": 1081,
+   "meas_start": 1164,
+   "meas_stop": 1664,
+   "stop": 1766
+  },
+  {
+   "freq_hz": 1.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 1766,
+   "meas_start": 1828,
+   "meas_stop": 2203,
+   "stop": 2284
+  },
+  {
+   "freq_hz": 1.25,
+   "amp_rad": 0.13962634015954636,
+   "start": 2284,
+   "meas_start": 2334,
+   "meas_stop": 2634,
+   "stop": 2703
+  },
+  {
+   "freq_hz": 1.5,
+   "amp_rad": 0.13962634015954636,
+   "start": 2703,
+   "meas_start": 2745,
+   "meas_stop": 2995,
+   "stop": 3056
+  },
+  {
+   "freq_hz": 2.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 3056,
+   "meas_start": 3087,
+   "meas_stop": 3275,
+   "stop": 3325
+  },
+  {
+   "freq_hz": 2.5,
+   "amp_rad": 0.13962634015954636,
+   "start": 3325,
+   "meas_start": 3350,
+   "meas_stop": 3500,
+   "stop": 3544
+  },
+  {
+   "freq_hz": 3.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 3544,
+   "meas_start": 3569,
+   "meas_stop": 3694,
+   "stop": 3738
+  },
+  {
+   "freq_hz": 4.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 3738,
+   "meas_start": 3763,
+   "meas_stop": 3888,
+   "stop": 3932
+  },
+  {
+   "freq_hz": 6.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 3932,
+   "meas_start": 3957,
+   "meas_stop": 4082,
+   "stop": 4126
+  }
+ ],
+ "demod": [
+  {
+   "freq_hz": 0.5,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.9923917505662732,
+   "phase_deg": -14.654395281990848,
+   "cmd_amp_rad": 0.13963404619828082,
+   "resp_amp_rad": 0.13857167554536376
+  },
+  {
+   "freq_hz": 0.75,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.9928974141689519,
+   "phase_deg": -22.871880012865724,
+   "cmd_amp_rad": 0.13962875201576014,
+   "resp_amp_rad": 0.13863702682008608
+  },
+  {
+   "freq_hz": 1.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.9255477663721716,
+   "phase_deg": -37.077002351990764,
+   "cmd_amp_rad": 0.1396189191074288,
+   "resp_amp_rad": 0.12922397872317762
+  },
+  {
+   "freq_hz": 1.25,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.8326352713413638,
+   "phase_deg": -49.33698078258206,
+   "cmd_amp_rad": 0.1396269516898505,
+   "resp_amp_rad": 0.11625832480684618
+  },
+  {
+   "freq_hz": 1.5,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.7409348755199445,
+   "phase_deg": -63.697191547743124,
+   "cmd_amp_rad": 0.1396184562288614,
+   "resp_amp_rad": 0.10344818348621825
+  },
+  {
+   "freq_hz": 2.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.5985431019112517,
+   "phase_deg": -86.02334095543218,
+   "cmd_amp_rad": 0.13961727792275225,
+   "resp_amp_rad": 0.08356695860828947
+  },
+  {
+   "freq_hz": 2.5,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.5198555727791451,
+   "phase_deg": -97.85978415707527,
+   "cmd_amp_rad": 0.1395938238517229,
+   "resp_amp_rad": 0.07256862725486848
+  },
+  {
+   "freq_hz": 3.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.40170201896453334,
+   "phase_deg": -117.32331366533796,
+   "cmd_amp_rad": 0.13963566717216314,
+   "resp_amp_rad": 0.05609192942251755
+  },
+  {
+   "freq_hz": 4.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.2897038229097074,
+   "phase_deg": -131.9860925788667,
+   "cmd_amp_rad": 0.1396050640967689,
+   "resp_amp_rad": 0.04044412076638869
+  },
+  {
+   "freq_hz": 6.0,
+   "amp_rad": 0.13962634015954636,
+   "mag": 0.2651180402804627,
+   "phase_deg": -167.88696910132973,
+   "cmd_amp_rad": 0.13957546514689045,
+   "resp_amp_rad": 0.03700397379097762
+  }
+ ],
+ "late_send_fraction": 0.0,
+ "joint_names": [
+  "l_f_joint1_1",
+  "l_f_joint1_2",
+  "l_f_joint1_3",
+  "l_f_joint2_1",
+  "l_f_joint2_2",
+  "l_f_joint2_3",
+  "l_f_joint3_2",
+  "l_f_joint3_3",
+  "l_f_joint4_2",
+  "l_f_joint4_3",
+  "l_f_joint5_2",
+  "l_f_joint5_3"
+ ],
+ "note": "H measured 15 mm after the run (12 mm was the estimate passed on the command line); inertia recomputed"
+}

@@ -1,0 +1,48 @@
+{
+  "protocol": "step",
+  "joint": "l_f_joint3_2",
+  "mode": "IMPEDANCE_GRASP",
+  "sensor_world": [
+    -0.015,
+    0.709,
+    1.1
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "joint": "l_f_joint3_2",
+      "contact_deg": 51.27,
+      "overshoot_deg": 1.0,
+      "latch": null,
+      "F_max": 0.7957387942974575,
+      "q_end_deg": 51.81,
+      "drift_N": 0.00648903660726811
+    },
+    {
+      "trial": 1,
+      "joint": "l_f_joint3_2",
+      "contact_deg": 51.27,
+      "overshoot_deg": 2.0,
+      "latch": null,
+      "F_max": 2.308117847163533,
+      "q_end_deg": 52.91,
+      "drift_N": 0.04037313390589493
+    },
+    {
+      "trial": 2,
+      "joint": "l_f_joint3_2",
+      "contact_deg": 51.27,
+      "overshoot_deg": 5.0,
+      "latch": {
+        "after_s": 0.9028968060010811,
+        "F": 6.335412436401414,
+        "why": {
+          "3": "MOTOR2_ERROR: Motor 2: PARAM_ERROR"
+        }
+      },
+      "F_max": 6.396022380853905,
+      "q_end_deg": 55.09,
+      "drift_N": 6.3588789024188035
+    }
+  ]
+}

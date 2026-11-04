@@ -1,0 +1,26 @@
+{
+  "protocol": "pullback",
+  "joint": "l_f_joint3_2",
+  "mode": "IMPEDANCE_GRASP",
+  "sensor_world": [
+    -0.015,
+    0.709,
+    1.1
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "joint": "l_f_joint3_2",
+      "contact_deg": 51.27,
+      "steps": 63,
+      "pullbacks": 61,
+      "F_after_ratchet": 3.360555548305571,
+      "latch": null,
+      "F_hold_start": 3.3877984400006382,
+      "F_hold_end": 3.3574472936351256,
+      "hold_current_median_mA": 0.0,
+      "total_advance_deg": 2.179999999999998,
+      "drift_N": 0.04958060843638568
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "joint": "ff_mcp",
+  "rows": [
+    {
+      "label": "MIT_TORQUE cur=255 +20",
+      "q0_deg": 27.27,
+      "moved_deg": 19.630000000000006,
+      "max_excursion_deg": 20.18000000000001,
+      "t90_s": 0.25869089100160636,
+      "peak_rate_deg_s": 205.00000000000006,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=255 -20",
+      "q0_deg": 47.45000000000001,
+      "moved_deg": -20.18000000000001,
+      "max_excursion_deg": 20.73000000000001,
+      "t90_s": 0.2748906619963236,
+      "peak_rate_deg_s": 169.99999999999991,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=150 +20",
+      "q0_deg": 27.27,
+      "moved_deg": 19.630000000000006,
+      "max_excursion_deg": 19.630000000000006,
+      "t90_s": 0.274996258012834,
+      "peak_rate_deg_s": 136.25000000000043,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=150 -20",
+      "q0_deg": 46.900000000000006,
+      "moved_deg": -19.630000000000006,
+      "max_excursion_deg": 19.630000000000006,
+      "t90_s": 0.2752823479968356,
+      "peak_rate_deg_s": 205.00000000000006,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=80 +20",
+      "q0_deg": 27.27,
+      "moved_deg": 20.18000000000001,
+      "max_excursion_deg": 20.18000000000001,
+      "t90_s": 0.2598906560015166,
+      "peak_rate_deg_s": 238.75,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=80 -20",
+      "q0_deg": 46.900000000000006,
+      "moved_deg": -19.630000000000006,
+      "max_excursion_deg": 19.630000000000006,
+      "t90_s": 0.2755423719936516,
+      "peak_rate_deg_s": 238.75,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=40 +20",
+      "q0_deg": 27.27,
+      "moved_deg": 20.18000000000001,
+      "max_excursion_deg": 20.18000000000001,
+      "t90_s": 0.25887927900475916,
+      "peak_rate_deg_s": 136.24999999999997,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=40 -20",
+      "q0_deg": 47.45000000000001,
+      "moved_deg": -19.64000000000001,
+      "max_excursion_deg": 19.64000000000001,
+      "t90_s": 0.25829851800517645,
+      "peak_rate_deg_s": 238.75,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=20 +20",
+      "q0_deg": 27.81,
+      "moved_deg": 19.090000000000007,
+      "max_excursion_deg": 19.090000000000007,
+      "t90_s": 0.2425593799998751,
+      "peak_rate_deg_s": 136.8750000000003,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    },
+    {
+      "label": "MIT_TORQUE cur=20 -20",
+      "q0_deg": 46.900000000000006,
+      "moved_deg": -19.630000000000006,
+      "max_excursion_deg": 19.630000000000006,
+      "t90_s": 0.2756564269948285,
+      "peak_rate_deg_s": 169.99999999999991,
+      "current_median": 0.0,
+      "aborted": null,
+      "errors": {}
+    }
+  ]
+}

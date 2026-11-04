@@ -49,3 +49,7 @@ A unified robot asset repository, covering robot descriptions, geometric resourc
 
 - reorientation_cube: Cube MJCF and tag36h11 print/physical-layout assets for 50, 60, and 70 mm pine cubes.
 - reorientation_cylinder: 60 mm diameter by 100 mm cylinder (118.65 g) MJCF and proposed top/bottom tag36h11 assets.
+
+## Tabletop Cardboard
+
+- [tabletop_cardboard](tabletop_cardboard/README.zh-CN.md): 300 x 600 mm and 400 x 800 mm cardboard AprilTag print assets for explicit-contact tabletop experiments; tag36h11 IDs 100-107, 80 mm black square / 100 mm full label, A4 PDF, SVG/PNG, and planned corner layouts.

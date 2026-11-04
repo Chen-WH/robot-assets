@@ -1,0 +1,218 @@
+{
+  "l_f_joint1_1": {
+    "group": "direct_drive (thumb CMR)",
+    "range_deg": 126.05071766085678,
+    "extend->flex": {
+      "travelled_deg": 107.13000000000001,
+      "peak": 6.543853001848223,
+      "p90_while_moving": 6.470670145592907,
+      "median_while_moving": 5.139377240745836,
+      "time_to_90pct_s": 0.432
+    },
+    "flex->extend": {
+      "travelled_deg": 100.41000000000001,
+      "peak": 9.999314952321697,
+      "p90_while_moving": 7.382400899074055,
+      "median_while_moving": 3.8692703224192564,
+      "time_to_90pct_s": 0.464
+    }
+  },
+  "l_f_joint1_2": {
+    "group": "tendon_flexion (*_2)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 71.45,
+      "peak": 15.414659708755106,
+      "p90_while_moving": 7.602450559889237,
+      "median_while_moving": 5.946433454028695,
+      "time_to_90pct_s": 0.32
+    },
+    "flex->extend": {
+      "travelled_deg": 68.18,
+      "peak": 7.648947015306738,
+      "p90_while_moving": 5.741945095388467,
+      "median_while_moving": 3.5530140899584772,
+      "time_to_90pct_s": 0.336
+    }
+  },
+  "l_f_joint1_3": {
+    "group": "tendon_flexion (*_3)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 70.91000000000001,
+      "peak": 7.78116547815116,
+      "p90_while_moving": 6.256934991993523,
+      "median_while_moving": 3.896859390523918,
+      "time_to_90pct_s": 0.4
+    },
+    "flex->extend": {
+      "travelled_deg": 67.64,
+      "peak": 5.942093767405603,
+      "p90_while_moving": 4.168331627363733,
+      "median_while_moving": 2.4016583353819665,
+      "time_to_90pct_s": 0.432
+    }
+  },
+  "l_f_joint2_1": {
+    "group": "direct_drive (abduction)",
+    "range_deg": 18.105467159417092,
+    "extend->flex": {
+      "travelled_deg": 17.0,
+      "peak": 2.106213331282303,
+      "p90_while_moving": 1.3465562923133962,
+      "median_while_moving": 0.6164562496998375,
+      "time_to_90pct_s": 0.672
+    },
+    "flex->extend": {
+      "travelled_deg": 16.169999999999998,
+      "peak": 1.22288730015097,
+      "p90_while_moving": 0.9899556034959489,
+      "median_while_moving": 0.5574344865020147,
+      "time_to_90pct_s": 0.752
+    }
+  },
+  "l_f_joint2_2": {
+    "group": "tendon_flexion (*_2)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 71.45,
+      "peak": 9.536324592456227,
+      "p90_while_moving": 6.602079365122335,
+      "median_while_moving": 4.465318811873186,
+      "time_to_90pct_s": 0.352
+    },
+    "flex->extend": {
+      "travelled_deg": 67.64,
+      "peak": 6.516423419987383,
+      "p90_while_moving": 4.739275499434528,
+      "median_while_moving": 2.9545064515005097,
+      "time_to_90pct_s": 0.448
+    }
+  },
+  "l_f_joint2_3": {
+    "group": "tendon_flexion (*_3)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 71.45,
+      "peak": 8.366156158704753,
+      "p90_while_moving": 6.0800606790787235,
+      "median_while_moving": 3.856386358660859,
+      "time_to_90pct_s": 0.368
+    },
+    "flex->extend": {
+      "travelled_deg": 67.09000000000002,
+      "peak": 6.5677745047163345,
+      "p90_while_moving": 4.177409612274268,
+      "median_while_moving": 2.3997005195884076,
+      "time_to_90pct_s": 0.41600000000000004
+    }
+  },
+  "l_f_joint3_2": {
+    "group": "tendon_flexion (*_2)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 70.91000000000001,
+      "peak": 8.931095807031802,
+      "p90_while_moving": 5.655524883825143,
+      "median_while_moving": 3.5998572711391805,
+      "time_to_90pct_s": 0.336
+    },
+    "flex->extend": {
+      "travelled_deg": 66.55000000000001,
+      "peak": 5.95219997211832,
+      "p90_while_moving": 4.207965222585359,
+      "median_while_moving": 2.9642813799129737,
+      "time_to_90pct_s": 0.432
+    }
+  },
+  "l_f_joint3_3": {
+    "group": "tendon_flexion (*_3)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 71.45,
+      "peak": 8.912088102124812,
+      "p90_while_moving": 6.931091340938908,
+      "median_while_moving": 3.59243683162782,
+      "time_to_90pct_s": 0.368
+    },
+    "flex->extend": {
+      "travelled_deg": 68.18,
+      "peak": 4.742726240172931,
+      "p90_while_moving": 3.9363188283783574,
+      "median_while_moving": 2.945048585135667,
+      "time_to_90pct_s": 0.41600000000000004
+    }
+  },
+  "l_f_joint4_2": {
+    "group": "tendon_flexion (*_2)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 71.45,
+      "peak": 8.309413995125343,
+      "p90_while_moving": 4.944532442227664,
+      "median_while_moving": 3.8861201605816227,
+      "time_to_90pct_s": 0.368
+    },
+    "flex->extend": {
+      "travelled_deg": 68.18,
+      "peak": 4.760890733268046,
+      "p90_while_moving": 4.193112264216247,
+      "median_while_moving": 2.3882912884235123,
+      "time_to_90pct_s": 0.464
+    }
+  },
+  "l_f_joint4_3": {
+    "group": "tendon_flexion (*_3)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 71.45,
+      "peak": 9.113136782990528,
+      "p90_while_moving": 7.497587993982825,
+      "median_while_moving": 4.172250711316984,
+      "time_to_90pct_s": 0.352
+    },
+    "flex->extend": {
+      "travelled_deg": 68.18,
+      "peak": 7.081508135041677,
+      "p90_while_moving": 4.145525919940701,
+      "median_while_moving": 2.9599225678888668,
+      "time_to_90pct_s": 0.432
+    }
+  },
+  "l_f_joint5_2": {
+    "group": "tendon_flexion (*_2)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 71.45,
+      "peak": 7.093870810505259,
+      "p90_while_moving": 5.365399521368439,
+      "median_while_moving": 4.149552311738337,
+      "time_to_90pct_s": 0.352
+    },
+    "flex->extend": {
+      "travelled_deg": 67.64,
+      "peak": 5.371255504216805,
+      "p90_while_moving": 4.431403378573227,
+      "median_while_moving": 2.403099424130337,
+      "time_to_90pct_s": 0.432
+    }
+  },
+  "l_f_joint5_3": {
+    "group": "tendon_flexion (*_3)",
+    "range_deg": 74.48451063493135,
+    "extend->flex": {
+      "travelled_deg": 71.45,
+      "peak": 9.485336396528842,
+      "p90_while_moving": 7.21997492386404,
+      "median_while_moving": 4.7269828584906515,
+      "time_to_90pct_s": 0.384
+    },
+    "flex->extend": {
+      "travelled_deg": 67.64,
+      "peak": 5.941562812461235,
+      "p90_while_moving": 3.6180633715260098,
+      "median_while_moving": 2.970550616029029,
+      "time_to_90pct_s": 0.41600000000000004
+    }
+  }
+}

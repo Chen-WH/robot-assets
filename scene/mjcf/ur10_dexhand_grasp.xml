@@ -112,11 +112,9 @@
   <worldbody>
     <light pos="0 0 1.5" dir="0 0 -1" directional="true" />
     <geom name="floor" size="0 0 0.05" type="plane" material="groundplane" />
-    <!-- Table center is placed on the UR10 base +y axis while preserving the
-         approximately 0.774 m radial distance inferred from the AprilGrid.
-         Local +y is aligned with world +y (yaw=0). -->
-    <body name="table" pos="0 0.7736 0" quat="1 0 0 0">
-      <geom name="table_top" type="box" pos="0 0 1.055" size="0.35 0.35 0.02" material="table_top" />
+    <!-- Tabletop pose from calibrated RGB edges and user-confirmed 70 cm square. See ../calibration/table_boundary_20261012.json; planning adds a 40 mm XY margin. Table thickness and legs remain nominal. -->
+    <body name="table" pos="-0.014059253613488795 0.8505161389953908 -0.00040486056476426655" quat="0.9995025810589114 -0.004444048966847119 -0.006034530239503802 0.030633728635980132">
+      <geom name="table_top" type="box" pos="0.0003306548373348539 0.0002182783327953075 1.0526971715724713" size=".35 .35 .02" material="table_top" quat="0.007664198402461338 -0.008224706377408684 -0.005520427087775975 0.999921566500404" />
       <geom name="table_leg_nw" type="box" pos="-0.30 0.30 0.5175" size="0.025 0.025 0.5175" material="table_legs" />
       <geom name="table_leg_ne" type="box" pos="0.30 0.30 0.5175" size="0.025 0.025 0.5175" material="table_legs" />
       <geom name="table_leg_sw" type="box" pos="-0.30 -0.30 0.5175" size="0.025 0.025 0.5175" material="table_legs" />
@@ -124,27 +122,27 @@
     </body>
     <body name="link0" childclass="ur10" pos="0 0 0.96">
       <geom quat="-1 0 0 0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="base" />
-      <body name="shoulder_link" pos="0 0 0.1273" quat="0 0 0 1">
+      <body name="shoulder_link" pos="0 0 0.1280228091469986" quat="3.693108525259174e-05 0 0 0.9999999993180475">
         <inertial pos="0.021 -0.027 0" quat="0.988634 -0.000680926 0.148578 -0.0229591" mass="7.1" diaginertia="0.0353866 0.0352903 0.0202532" />
         <joint name="joint1" pos="0 0 0" axis="0 0 1" range="-6.28319 6.28319" damping="10" />
         <geom quat="0 0 0 1" type="mesh" rgba="0.7 0.7 0.7 1" mesh="shoulder" />
-        <body name="upper_arm_link" quat="0.707107 0.707107 0 0">
+        <body name="upper_arm_link" quat="0.7071071081903811 0.7071064526008802 -3.3442740502448e-05 3.344277150868401e-05" pos="-4.421868380637059e-05 0 0">
           <inertial pos="-0.232 0 0.158" quat="0.500033 0.499784 0.489585 0.510381" mass="12.7" diaginertia="0.77068 0.769758 0.0278114" />
           <joint name="joint2" pos="0 0 0" axis="0 0 1" range="-6.28319 6.28319" damping="10" />
           <geom pos="0 0 0.220941" quat="0.5 0.5 -0.5 -0.5" type="mesh" rgba="0.7 0.7 0.7 1" mesh="upperarm" />
-          <body name="forearm_link" pos="-0.612 0 0">
+          <body name="forearm_link" pos="-0.6121663290580012 0 0" quat="0.9999809387426519 -0.006132374559485204 0.0007180115344062116 2.435288787560208e-05">
             <inertial pos="-0.3323 0 0.068" quat="0.492051 0.507971 0.507346 0.492394" mass="4.27" diaginertia="0.30928 0.306743 0.00985709" />
             <joint name="joint3" pos="0 0 0" axis="0 0 1" range="-3.14159 3.14159" damping="5" />
             <geom pos="0 0 0.049042" quat="0.5 0.5 -0.5 -0.5" type="mesh" rgba="0.7 0.7 0.7 1" mesh="forearm" />
-            <body name="wrist_1_link" pos="-0.5723 0 0.163941">
+            <body name="wrist_1_link" pos="-0.5708621712810004 0.0009080718612980768 0.1638457980733833" quat="0.9999961586310894 -0.002771087069056405 3.115606549880196e-05 -5.318665772333053e-05">
               <inertial pos="0 -0.018 0.007" quat="0.525776 0.850564 -0.0100431 9.45801e-05" mass="2" diaginertia="0.00296017 0.00269992 0.00209991" />
               <joint name="joint4" pos="0 0 0" axis="0 0 1" range="-6.28319 6.28319" damping="2" />
               <geom pos="0 0 -0.1149" quat="0.707107 0.707107 0 0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="wrist1" />
-              <body name="wrist_2_link" pos="0 -0.1157 -2.37305e-11" quat="0.707107 0.707107 0 0">
+              <body name="wrist_2_link" pos="3.099449347230757e-05 -0.1155893584881569 -7.505452732077948e-06" quat="0.7070838220089065 0.7071297358937985 5.13243895650393e-05 -5.132105707597113e-05">
                 <inertial pos="0 0.018 -0.007" quat="0.525776 0.850564 -0.0100431 9.45801e-05" mass="2" diaginertia="0.00296017 0.00269992 0.00209991" />
                 <joint name="joint5" pos="0 0 0" axis="0 0 1" range="-6.28319 6.28319" damping="2" />
                 <geom pos="0 0 -0.1158" quat="1 0 0 0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="wrist2" />
-                <body name="wrist_3_link" pos="0 0.0922 -1.89105e-11" quat="0.707107 -0.707107 0 0">
+                <body name="wrist_3_link" pos="-2.773803194473325e-05 0.09208191701349744 -3.799671498286026e-05" quat="-0.7069608756621473 0.7072526564371326 1.108445989112514e-05 1.107988693934067e-05">
                   <inertial pos="0 0 -0.026" quat="0.707107 0 0 0.707107" mass="0.365" diaginertia="0.00041 0.0004 0.00034" />
                   <joint name="joint6" pos="0 0 0" axis="0 0 1" range="-6.28319 6.28319" damping="2" />
                   <geom pos="0 0 -0.0922" quat="0.707107 0.707107 0 0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="wrist3" />
@@ -168,7 +166,7 @@
                       <camera name="d435i_rgb" pos="0.03 0 0" fovy="42.5" quat="0 0 -1 0" resolution="1920 1080" output="rgb" />
                       <camera name="d435i_depth" pos="0.015 0 0" fovy="57" quat="0 0 -1 0" resolution="1280 720" output="depth" />
                     </body>
-                    <body name="left_hand_base" pos="0 0 0" quat="0.0000    0.7071   -0.7071   -0.0000" childclass="dexhand021_left">
+                    <body name="left_hand_base" pos="0.001079776653303531 0.0009454954279915121 -0.01568733452421207" quat="-0.006196782899675691 -0.7049161423645466 0.7092549258806617 -0.00350460120381043" childclass="dexhand021_left">
                       <geom name="left_hand_base_visual" type="mesh" mesh="left_hand_base" contype="0" conaffinity="0" group="2" density="0" rgba="0.75294 0.75294 0.75294 1" class="hand_visual" />
                       <geom name="left_hand_base_collision" type="mesh" mesh="left_hand_base_convex" contype="0" conaffinity="1" group="1" density="0" class="hand_collision" />
                       <body name="l_f_link1_1" pos="0.032783 -0.023781 0.11211" quat="0.775383 -0.151562 0.0221299 -0.612635">

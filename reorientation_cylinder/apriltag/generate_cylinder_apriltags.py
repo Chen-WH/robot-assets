@@ -6,7 +6,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from reportlab.lib.colors import Color, black, white
+from reportlab.lib.colors import black, white
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
 
@@ -15,6 +15,8 @@ MM_TO_PT = 72.0 / 25.4
 MODULES = 10
 DETECTION_MODULES = 8
 LABEL_SIZE_MM = 36.0
+CUT_DIAMETER_MM = 58.0
+CUT_LINE_WIDTH_MM = 0.3
 TAGS = (("top", 6), ("bottom", 7))
 
 # Black=1 payloads from OpenCV 4.12 DICT_APRILTAG_36h11 generateImageMarker(8).
@@ -92,19 +94,17 @@ def draw_tag(pdf: canvas.Canvas, tag_id: int, x: float, y: float, size: float) -
                 )
 
 
-def draw_crop_marks(pdf: canvas.Canvas, x: float, y: float, size: float) -> None:
-    offset = mm(1.0)
-    length = mm(3.0)
-    pdf.setStrokeColor(Color(0.55, 0.55, 0.55))
-    pdf.setLineWidth(0.25)
-    for cx, cy, sx, sy in (
-        (x, y, -1, -1),
-        (x + size, y, 1, -1),
-        (x, y + size, -1, 1),
-        (x + size, y + size, 1, 1),
-    ):
-        pdf.line(cx + sx * offset, cy, cx + sx * (offset + length), cy)
-        pdf.line(cx, cy + sy * offset, cx, cy + sy * (offset + length))
+def draw_cut_circle(pdf: canvas.Canvas, center_x: float, center_y: float) -> None:
+    """Draw the continuous black line whose centerline is the 58 mm cut path."""
+    pdf.setStrokeColor(black)
+    pdf.setLineWidth(mm(CUT_LINE_WIDTH_MM))
+    pdf.circle(
+        center_x,
+        center_y,
+        mm(CUT_DIAMETER_MM) / 2,
+        stroke=1,
+        fill=0,
+    )
 
 
 def write_pdf(path: Path) -> None:
@@ -118,19 +118,26 @@ def write_pdf(path: Path) -> None:
     pdf.drawCentredString(
         page_w / 2,
         page_h - mm(24),
-        "Print at 100% / Actual size | full label 36 mm | detector tagSize 28.8 mm",
+        "Print at 100% / Actual size | cut circle 58 mm | detector tagSize 28.8 mm",
     )
-    size = mm(LABEL_SIZE_MM)
-    gap = mm(30)
-    origin_x = (page_w - 2 * size - gap) / 2
-    y = (page_h - size) / 2
+    circle_size = mm(CUT_DIAMETER_MM)
+    tag_size = mm(LABEL_SIZE_MM)
+    gap = mm(25)
+    origin_x = (page_w - 2 * circle_size - gap) / 2
+    center_y = page_h / 2
     for index, (face, tag_id) in enumerate(TAGS):
-        x = origin_x + index * (size + gap)
-        draw_tag(pdf, tag_id, x, y, size)
-        draw_crop_marks(pdf, x, y, size)
+        center_x = origin_x + circle_size / 2 + index * (circle_size + gap)
+        tag_x = center_x - tag_size / 2
+        tag_y = center_y - tag_size / 2
+        draw_tag(pdf, tag_id, tag_x, tag_y, tag_size)
+        draw_cut_circle(pdf, center_x, center_y)
         pdf.setFillColor(black)
         pdf.setFont("Helvetica-Bold", 9)
-        pdf.drawCentredString(x + size / 2, y - mm(5), f"{face.upper()} | ID {tag_id}")
+        pdf.drawCentredString(
+            center_x,
+            center_y - circle_size / 2 - mm(5),
+            f"{face.upper()} | ID {tag_id}",
+        )
     pdf.showPage()
     pdf.save()
 
@@ -143,7 +150,10 @@ def write_mapping(path: Path) -> None:
                 "payload_source: OpenCV 4.12 DICT_APRILTAG_36h11 generateImageMarker",
                 "layout: 10x10 complete image with one-module white border",
                 "print_scale: 1.0",
-                "complete_label_size_m: 0.036",
+                "physical_label_shape: circle",
+                "physical_label_diameter_m: 0.058",
+                "cut_line: continuous black circle, 0.3 mm wide",
+                "complete_tag_image_size_m: 0.036",
                 "detector_tag_size_m: 0.0288",
                 "proposed_faces:",
                 "  top:",

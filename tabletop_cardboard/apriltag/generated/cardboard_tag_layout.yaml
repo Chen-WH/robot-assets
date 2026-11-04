@@ -1,0 +1,223 @@
+schema_version: '1.0'
+family: tag36h11
+detector_tag_size_m: 0.08
+full_label_size_m: 0.1
+white_border_each_side_m: 0.01
+board_edge_to_label_edge_m: 0.0
+status: attached_flush_not_measured
+object_frame:
+  origin: geometric centre of the tagged top face
+  axes: +X long edge right; +Y short edge up in layout; +Z out of top face
+tag_frame: 'AprilTag detector: +x image right, +y image down, +z into the printed
+  face'
+tag_image_orientation: top edge toward board +Y for all IDs
+board_thickness_m: null
+tag_paper_thickness_m: null
+measured_detector_tag_size_m: null
+specimens:
+- id: cardboard30x60
+  nominal_top_face_dimensions_m:
+  - 0.6
+  - 0.3
+  actual_dimensions_m: null
+  attachment_status: attached_flush_corners_reported_by_user
+  tags:
+  - id: 100
+    position: top_left
+    nominal_center_m:
+    - -0.25
+    - 0.1
+    - 0.0
+    T_board_tag_nominal:
+    - - 1
+      - 0
+      - 0
+      - -0.25
+    - - 0
+      - -1
+      - 0
+      - 0.1
+    - - 0
+      - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 0
+      - 1
+    T_board_tag_measured: null
+  - id: 101
+    position: top_right
+    nominal_center_m:
+    - 0.25
+    - 0.1
+    - 0.0
+    T_board_tag_nominal:
+    - - 1
+      - 0
+      - 0
+      - 0.25
+    - - 0
+      - -1
+      - 0
+      - 0.1
+    - - 0
+      - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 0
+      - 1
+    T_board_tag_measured: null
+  - id: 102
+    position: bottom_right
+    nominal_center_m:
+    - 0.25
+    - -0.1
+    - 0.0
+    T_board_tag_nominal:
+    - - 1
+      - 0
+      - 0
+      - 0.25
+    - - 0
+      - -1
+      - 0
+      - -0.1
+    - - 0
+      - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 0
+      - 1
+    T_board_tag_measured: null
+  - id: 103
+    position: bottom_left
+    nominal_center_m:
+    - -0.25
+    - -0.1
+    - 0.0
+    T_board_tag_nominal:
+    - - 1
+      - 0
+      - 0
+      - -0.25
+    - - 0
+      - -1
+      - 0
+      - -0.1
+    - - 0
+      - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 0
+      - 1
+    T_board_tag_measured: null
+- id: cardboard40x80
+  nominal_top_face_dimensions_m:
+  - 0.8
+  - 0.4
+  actual_dimensions_m: null
+  attachment_status: attached_flush_corners_reported_by_user
+  tags:
+  - id: 104
+    position: top_left
+    nominal_center_m:
+    - -0.35
+    - 0.15
+    - 0.0
+    T_board_tag_nominal:
+    - - 1
+      - 0
+      - 0
+      - -0.35
+    - - 0
+      - -1
+      - 0
+      - 0.15
+    - - 0
+      - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 0
+      - 1
+    T_board_tag_measured: null
+  - id: 105
+    position: top_right
+    nominal_center_m:
+    - 0.35
+    - 0.15
+    - 0.0
+    T_board_tag_nominal:
+    - - 1
+      - 0
+      - 0
+      - 0.35
+    - - 0
+      - -1
+      - 0
+      - 0.15
+    - - 0
+      - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 0
+      - 1
+    T_board_tag_measured: null
+  - id: 106
+    position: bottom_right
+    nominal_center_m:
+    - 0.35
+    - -0.15
+    - 0.0
+    T_board_tag_nominal:
+    - - 1
+      - 0
+      - 0
+      - 0.35
+    - - 0
+      - -1
+      - 0
+      - -0.15
+    - - 0
+      - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 0
+      - 1
+    T_board_tag_measured: null
+  - id: 107
+    position: bottom_left
+    nominal_center_m:
+    - -0.35
+    - -0.15
+    - 0.0
+    T_board_tag_nominal:
+    - - 1
+      - 0
+      - 0
+      - -0.35
+    - - 0
+      - -1
+      - 0
+      - -0.15
+    - - 0
+      - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 0
+      - 1
+    T_board_tag_measured: null

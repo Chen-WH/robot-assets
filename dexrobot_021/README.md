@@ -10,6 +10,12 @@ not runtime control code.
 - `mjcf/`: MuJoCo variants, including mimic/equality-joint models.
 - `usd/`: Isaac Sim / IsaacLab USD assets and conversion metadata.
 - `tools/`: asset-local conversion and repair utilities.
+- `identification/`: hardware identification of the bench left hand (SDK joint
+  mapping, command/feedback bias, latency, speed-vs-error, steps, compliance,
+  stall latch, coupling fits, recommended sim drive), collected from
+  armhand-mjlab and MimicMap-paper. Start at
+  [`identification/README.zh-CN.md`](identification/README.zh-CN.md); numbers in
+  `identification/dexrobot021_left_identification.json`.
 
 ## Variants
 
@@ -19,7 +25,8 @@ not runtime control code.
 - `dexhand021_<side>_primitive_mimic`: primitive collision geometry with mimic constraints for RL training.
 
 URDF/USD mimic assets use linear mimic joints. MJCF mimic assets use
-equality-joint polynomial fits from `params.txt`.
+equality-joint polynomial fits; the original fit output `params.txt` was
+removed on 2026-11-04 (`git show 2133671:dexrobot_021/params.txt`), see `identification/`.
 
 ## Tactile Feedback Guidance
 
