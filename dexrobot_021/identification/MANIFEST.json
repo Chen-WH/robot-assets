@@ -1179,6 +1179,1253 @@
    "source_path": "deploy/calib/sysstep_l_f_joint2_3_noload_r1_20261026_145016.npz",
    "source_commit": "6b75d0f",
    "note": "tracked in git"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_00_hold_20hz.json",
+   "sha256": "73579afcd9d41d0d22a396d7d3c6a3a709146e95833eacc36d88a5ae77dfd21f",
+   "bytes": 1336,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_00_hold_20hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_00_hold_20hz.npz",
+   "sha256": "61d6abd05207e271e7f6e71cb10cafe8e93633e9f1f42eea022befdf5929d4c6",
+   "bytes": 2924,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_00_hold_20hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_01_sweep_20hz_4deg_r0.json",
+   "sha256": "cbf6ddc03b9033da12baea85ed899da3d23ec6a49228b4da172abef24ee89a45",
+   "bytes": 2132,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_01_sweep_20hz_4deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_01_sweep_20hz_4deg_r0.npz",
+   "sha256": "0d40e12e3921284f1c841aad07ea56d67d8d620835f2dba70721600fe9e7ded7",
+   "bytes": 9648,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_01_sweep_20hz_4deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_02_sweep_20hz_8deg_r0.json",
+   "sha256": "305fe81b56ce8b26072117bcfa6501ec05bb6c51e5f8d8e4bf0c89e2c821c87c",
+   "bytes": 2134,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_02_sweep_20hz_8deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_02_sweep_20hz_8deg_r0.npz",
+   "sha256": "7ffa7a21efe2c15751be3da23c17aaf57ed44f7f2be74f0068fd95396d458c20",
+   "bytes": 10213,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_02_sweep_20hz_8deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_03_sweep_62.5hz_8deg_r0.json",
+   "sha256": "1bb943ebc8971faee340d858a2a8b715d3c4ee6c389014fb5fc7f97f5a9d2602",
+   "bytes": 2134,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_03_sweep_62.5hz_8deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_03_sweep_62.5hz_8deg_r0.npz",
+   "sha256": "7ae4b01346b9b62c4214089776c28f740935e4650e18e1ed66c8532454baafbd",
+   "bytes": 25550,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_03_sweep_62.5hz_8deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_04_lead_20hz_lead2_a1.json",
+   "sha256": "2d82aeea7dac61a6c3f8a215e4059f6d467c52c3c60bc57a29e66c0016bbee52",
+   "bytes": 1391,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_04_lead_20hz_lead2_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_04_lead_20hz_lead2_a1.npz",
+   "sha256": "5a524563d820a26ca2135347a01c47b760eba640a800f17403f5f9b583568ce3",
+   "bytes": 6273,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_04_lead_20hz_lead2_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_05_poll_100hz.json",
+   "sha256": "605987f55353c683201b2437d3530a3b68e663b8853470cf600e71960bddf933",
+   "bytes": 1385,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_05_poll_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143718/l_f_joint2_2_05_poll_100hz.npz",
+   "sha256": "dda1a6c8531be72848d3b079a758f3d1bb7b7667c944d49969f47ddb42c2e015",
+   "bytes": 19106,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143718/l_f_joint2_2_05_poll_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_00_hold_20hz.json",
+   "sha256": "92daf14ad3a3340f6d0c0400d6115abe9356d9a180cf8234d0063c199790c380",
+   "bytes": 1333,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_00_hold_20hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_00_hold_20hz.npz",
+   "sha256": "083713427ec589c4363944a4468f459ab08c337a30469b4e464ff4dcf9368e0b",
+   "bytes": 2966,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_00_hold_20hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_01_sweep_20hz_4deg_r0.json",
+   "sha256": "506f82518ebccf38c5f41a8ddae66757e931bed8646a400d0147106efd6b02f1",
+   "bytes": 3198,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_01_sweep_20hz_4deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_01_sweep_20hz_4deg_r0.npz",
+   "sha256": "dcb005e42783f5851d5b2bc34a6782fb1161e755c821a4a3af76c473b3bd2787",
+   "bytes": 20939,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_01_sweep_20hz_4deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_02_sweep_20hz_8deg_r0.json",
+   "sha256": "167950baa97223745a82be604c798f186a77de4ddf12e445d153a1a7d0bf0ff0",
+   "bytes": 3199,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_02_sweep_20hz_8deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_02_sweep_20hz_8deg_r0.npz",
+   "sha256": "427b5a308596c29a046d9d2b68817be73cad564097c5ad0afc42e23a00817dd0",
+   "bytes": 22385,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_02_sweep_20hz_8deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_03_sweep_62.5hz_8deg_r0.json",
+   "sha256": "769c7166624eb907307abbd09f266ae4b5619c8ce41a35be063f180a31f05eac",
+   "bytes": 3205,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_03_sweep_62.5hz_8deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_03_sweep_62.5hz_8deg_r0.npz",
+   "sha256": "9a7f333ccc29cc67bff7a0d1ff637be7ba1636230141331424597011bd8cd9de",
+   "bytes": 64215,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_03_sweep_62.5hz_8deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_04_sweep_20hz_4deg_r1.json",
+   "sha256": "72b88affded6875b082152c2ebf7826e939b4cb8b6db2c4d4e7eede6c41376c8",
+   "bytes": 3185,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_04_sweep_20hz_4deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_04_sweep_20hz_4deg_r1.npz",
+   "sha256": "7f36f88d6a86c86d3886844605f9114761341a00025a97e6c29acdfe4c25edc2",
+   "bytes": 20936,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_04_sweep_20hz_4deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_05_sweep_20hz_8deg_r1.json",
+   "sha256": "2ce210efe119d3ce02def7d8b01a82b8c2650039de201ec88a0cfda3b6b2cf2a",
+   "bytes": 3197,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_05_sweep_20hz_8deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_05_sweep_20hz_8deg_r1.npz",
+   "sha256": "af56244a2b4ada566339d075abe32a1eff7a0756b218b7c4d29dea95eec4df0c",
+   "bytes": 22313,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_05_sweep_20hz_8deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_06_sweep_62.5hz_8deg_r1.json",
+   "sha256": "d1cc1107060f6e1979982d01ace8bfd096b1fd1e2a58afaaa1a15e5cd674c555",
+   "bytes": 3216,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_06_sweep_62.5hz_8deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_06_sweep_62.5hz_8deg_r1.npz",
+   "sha256": "a473b011822ad712bc5cef814d6c7e2d75bc5e6d9e4f85fabe524ede4586c4b3",
+   "bytes": 63607,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_06_sweep_62.5hz_8deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_07_lead_20hz_lead2_a1.json",
+   "sha256": "fa5562821c6690e4946136557b34f99258239daefd76d7abac5b4115c5807a64",
+   "bytes": 1389,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_07_lead_20hz_lead2_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_07_lead_20hz_lead2_a1.npz",
+   "sha256": "7ee2027b9ee9b89ebb92a5ee3778c512d89b1495ebc6759d6557e0ad5eb5ed7a",
+   "bytes": 6445,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_07_lead_20hz_lead2_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_08_lead_20hz_lead2_a0.5.json",
+   "sha256": "47bef3ea5adc0461da99d024605f0d46c23ae666b3016741de52b5e3d615b9df",
+   "bytes": 1374,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_08_lead_20hz_lead2_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_08_lead_20hz_lead2_a0.5.npz",
+   "sha256": "eeb3bfca1b2452d6f87b471fa88cd70d043e40f468dfde9e99c459d48e70ac30",
+   "bytes": 6510,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_08_lead_20hz_lead2_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_09_lead_20hz_lead5_a1.json",
+   "sha256": "f83579e6e790b64d9802cd15c74798146b08d7b087caa8ead9806d381fb68a5b",
+   "bytes": 1389,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_09_lead_20hz_lead5_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_09_lead_20hz_lead5_a1.npz",
+   "sha256": "8b97a09bb1f19d1f5c928efa6724fbd57ac51f8a9ebe0c524745e48747841a68",
+   "bytes": 6964,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_09_lead_20hz_lead5_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_10_lead_20hz_lead5_a0.5.json",
+   "sha256": "c5b5cbd1930c8613e16eacffbf6c6279f07121d3bd391403c9d61ff46f55060b",
+   "bytes": 1387,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_10_lead_20hz_lead5_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_10_lead_20hz_lead5_a0.5.npz",
+   "sha256": "95ab962cab4d30136e1071181814a1ee6e1eea51469508cacb26ce7083320a2a",
+   "bytes": 6730,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_10_lead_20hz_lead5_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_11_lead_20hz_lead8.6_a1_ABORTED.json",
+   "sha256": "a6cc4be9cbdc5feb2675cb5e8bfd2689d569b6a1b7b00845d29b241737f1f9ac",
+   "bytes": 1197,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_11_lead_20hz_lead8.6_a1_ABORTED.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_143943/l_f_joint2_2_11_lead_20hz_lead8.6_a1_ABORTED.npz",
+   "sha256": "56d46e8009791a6ffdfb82eef32ce88962cbba298ad648223144dddedd7363d9",
+   "bytes": 6078,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_143943/l_f_joint2_2_11_lead_20hz_lead8.6_a1_ABORTED.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144527/l_f_joint2_2_11_lead_20hz_lead8.6_a1.json",
+   "sha256": "5c41113561237eb9398a68c53260f83d0b514973ffe0443784fad4c364ba9ca5",
+   "bytes": 1501,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144527/l_f_joint2_2_11_lead_20hz_lead8.6_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144527/l_f_joint2_2_11_lead_20hz_lead8.6_a1.npz",
+   "sha256": "f845d97c5c6e89824231b0472fa5570fb03e8ecaa81c04a6d3925249fee733c6",
+   "bytes": 7109,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144527/l_f_joint2_2_11_lead_20hz_lead8.6_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144527/l_f_joint2_2_12_lead_20hz_lead8.6_a0.5.json",
+   "sha256": "018471a07c21b1bc8358661604156960dae2920a384e92ddd4a5d16c8237f473",
+   "bytes": 1502,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144527/l_f_joint2_2_12_lead_20hz_lead8.6_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144527/l_f_joint2_2_12_lead_20hz_lead8.6_a0.5.npz",
+   "sha256": "2c1e496037ec24946b78d919d2a5ed28d8d8cfcbd1eff7fbd56ed62f7009de46",
+   "bytes": 6486,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144527/l_f_joint2_2_12_lead_20hz_lead8.6_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144527/l_f_joint2_2_13_poll_100hz.json",
+   "sha256": "6d4a2844c03a8e1566fe20be91f6d5d86c995976eda5c462f6fe6d98f3214cc2",
+   "bytes": 1482,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144527/l_f_joint2_2_13_poll_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144527/l_f_joint2_2_13_poll_100hz.npz",
+   "sha256": "befac9b93ed7f0ffdc02bee976731fbe0de5db43d89cfcdb3065ec015ea71cb5",
+   "bytes": 19484,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144527/l_f_joint2_2_13_poll_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_00_hold_20hz.json",
+   "sha256": "71e0c8e329c78add127286e6727503d3f0db12652107ff7c98bb914f311e212b",
+   "bytes": 1331,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_00_hold_20hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_00_hold_20hz.npz",
+   "sha256": "ff0d3c736a1c0ac8d7d7b78a466e3256743eb06f076c5ad7df607686f951c5b1",
+   "bytes": 2998,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_00_hold_20hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_01_sweep_20hz_4deg_r0.json",
+   "sha256": "ae36c69d127e87853dba2391cb57cd5a4cb22ea3459714511a2421dddde0aa90",
+   "bytes": 3182,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_01_sweep_20hz_4deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_01_sweep_20hz_4deg_r0.npz",
+   "sha256": "66f55bb99bf25351c53dcc8c9285b97132b2f6c7bf666a2d01e45134d7bde09f",
+   "bytes": 20345,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_01_sweep_20hz_4deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_02_sweep_20hz_8deg_r0.json",
+   "sha256": "1bf9d3df181008cef42ad9ba180f11f71053ce0690787576868137046153b6df",
+   "bytes": 3188,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_02_sweep_20hz_8deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_02_sweep_20hz_8deg_r0.npz",
+   "sha256": "6f73590f927e4d4971166156b8420bcbeb3868c447a7649088e97e15110bea7f",
+   "bytes": 21765,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_02_sweep_20hz_8deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_03_sweep_62.5hz_8deg_r0.json",
+   "sha256": "eff3758a8d6a22f1b80248da8021e898c8e44e8af45f731e16c092beb075ad6b",
+   "bytes": 3204,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_03_sweep_62.5hz_8deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_03_sweep_62.5hz_8deg_r0.npz",
+   "sha256": "3580eb0cd4c7558f630d40beb721326228033aa74e8c00de6a6f069b2fac62c5",
+   "bytes": 62065,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_03_sweep_62.5hz_8deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_04_sweep_20hz_4deg_r1.json",
+   "sha256": "9871cadd8fad36a4518b5bd410fa73421bba7ece4045c183d76620d4793ab3c7",
+   "bytes": 3201,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_04_sweep_20hz_4deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_04_sweep_20hz_4deg_r1.npz",
+   "sha256": "cc834046df6fdb1db78b8591b408dd19bc6ed7e53be4a70043be3e0f4bc27cf1",
+   "bytes": 20434,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_04_sweep_20hz_4deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_05_sweep_20hz_8deg_r1.json",
+   "sha256": "028b5d54c3acff3fff2802aa3df45b6e3dab387d8473efd10ae014611771cdb6",
+   "bytes": 3197,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_05_sweep_20hz_8deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_05_sweep_20hz_8deg_r1.npz",
+   "sha256": "362eb3f83202ee7a3c1c006f384097ed1b7f027e2acabd100692a3238dc1553c",
+   "bytes": 21754,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_05_sweep_20hz_8deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_06_sweep_62.5hz_8deg_r1.json",
+   "sha256": "37bf75d3c59d79e0a432f6b839a1dca6a0b6559453b0cc3ff1b7ded8670d92b5",
+   "bytes": 3218,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_06_sweep_62.5hz_8deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_06_sweep_62.5hz_8deg_r1.npz",
+   "sha256": "9eb8874c9f883a946bcaf188d34d33d33c4307ce397edebadaa2125b6d7a0a16",
+   "bytes": 62199,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_06_sweep_62.5hz_8deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_07_lead_20hz_lead2_a1.json",
+   "sha256": "10b75879d8593442a97f1a7d8eae5328b7bdd714bf7b0db3bd52e894cdded277",
+   "bytes": 1388,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_07_lead_20hz_lead2_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_07_lead_20hz_lead2_a1.npz",
+   "sha256": "52da316ffe262a3fd0416be1774ec63a14370ee3deef4dc82ad180d9b01a8afa",
+   "bytes": 6296,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_07_lead_20hz_lead2_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_08_lead_20hz_lead2_a0.5.json",
+   "sha256": "b948413736f3df57acdc50477830b9f918dd63ae8d4d1d6f0aa180aea90c0d6f",
+   "bytes": 1389,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_08_lead_20hz_lead2_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_08_lead_20hz_lead2_a0.5.npz",
+   "sha256": "fe7b48635fc98a1514415db3fdfb966f72e7233d31fc62c07211ed087705e850",
+   "bytes": 6357,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_08_lead_20hz_lead2_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_09_lead_20hz_lead5_a1.json",
+   "sha256": "923c8402b97d0f0df5aa707f7ad04d02b2058c7dacb78c2105e4b2e5837a827d",
+   "bytes": 1388,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_09_lead_20hz_lead5_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_09_lead_20hz_lead5_a1.npz",
+   "sha256": "826e572b15a66f127307600beaf0ce8535022345adecf273350807618e46f1ec",
+   "bytes": 6807,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_09_lead_20hz_lead5_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_10_lead_20hz_lead5_a0.5.json",
+   "sha256": "1c8ab658e11f3312b7c34ff88edba59b51ecb0089828793cf62234cdf6d0b421",
+   "bytes": 1388,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_10_lead_20hz_lead5_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_10_lead_20hz_lead5_a0.5.npz",
+   "sha256": "c77da169128178f02647d5dd4e9ca974d1eb14cbc68f87de8da7c3e828b29148",
+   "bytes": 6555,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_10_lead_20hz_lead5_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_11_lead_20hz_lead8.6_a1.json",
+   "sha256": "ddb7cc9d183aba98f639adb8c8b48445b67b5339e5ca55ebf565f3f9286f8039",
+   "bytes": 1387,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_11_lead_20hz_lead8.6_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_11_lead_20hz_lead8.6_a1.npz",
+   "sha256": "5e32929bb4db17e5de8c1a16cb1b42cc37288a6274e273213bf7a3984159be0b",
+   "bytes": 6996,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_11_lead_20hz_lead8.6_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_12_lead_20hz_lead8.6_a0.5.json",
+   "sha256": "57b1e598d9693a97bbf07996f196e76f7bfee239c1b5c2587b0fd41027c06dc6",
+   "bytes": 1388,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_12_lead_20hz_lead8.6_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_12_lead_20hz_lead8.6_a0.5.npz",
+   "sha256": "d2a2d1e02f2d15b258dc48e95ab08c0ca3f0303eeb0bdc617c547ffa757cd230",
+   "bytes": 6268,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_12_lead_20hz_lead8.6_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_13_poll_100hz.json",
+   "sha256": "b35a128a7f813c7c52e69eefc99b76e583158eeea3a67e2a9b075de1f4d803c4",
+   "bytes": 1369,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_13_poll_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_144608/l_f_joint2_3_13_poll_100hz.npz",
+   "sha256": "ee0d2f04b3b647cb3d107ffbfd92bc69dc59427a45520b896cb62fc35a232c63",
+   "bytes": 18745,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_144608/l_f_joint2_3_13_poll_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_00_hold_20hz.json",
+   "sha256": "8bd11327bf94a7245489c108bc9926687e392403581363988a159f51533e9e2d",
+   "bytes": 1346,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_00_hold_20hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_00_hold_20hz.npz",
+   "sha256": "c403f8a3a165025f93cdfc3288f1d6dc759be4fc83add050f3829918876b4801",
+   "bytes": 3077,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_00_hold_20hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_01_sweep_20hz_4deg_r0.json",
+   "sha256": "5fc1916cb2875f2be31160782a6ded1ede99cd0c05ca20adf4bf4dcd4dedc51d",
+   "bytes": 3211,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_01_sweep_20hz_4deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_01_sweep_20hz_4deg_r0.npz",
+   "sha256": "ac19cf9501a8fc97ed88abed2c030235307d12529512659dd9ac27f3e0dc23e6",
+   "bytes": 22213,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_01_sweep_20hz_4deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_02_sweep_20hz_8deg_r0.json",
+   "sha256": "1fa63738638295bee907240ddb0d6a84c50d4213f7c5c8b5053e068f49ece478",
+   "bytes": 3214,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_02_sweep_20hz_8deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_02_sweep_20hz_8deg_r0.npz",
+   "sha256": "20aca4c26ddd2d56c4b2176f353228140d4eba2b067b6efca7003e19096e1475",
+   "bytes": 24431,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_02_sweep_20hz_8deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_03_sweep_62.5hz_8deg_r0.json",
+   "sha256": "7781547319dda5b0f2a65b73ee145e04a0b645cc9ca7824a9f18a7ced5b906a3",
+   "bytes": 3232,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_03_sweep_62.5hz_8deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_03_sweep_62.5hz_8deg_r0.npz",
+   "sha256": "1f8fed4a5ecac0e10e56ba5e6fb0ffac2795a743cd2d6b0bb55c48cea3e7b4ae",
+   "bytes": 69652,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_03_sweep_62.5hz_8deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_04_sweep_20hz_4deg_r1.json",
+   "sha256": "fc51622b7215b5b5f6552d82e284051c64056763c8e2c7cace2d1b527c70a058",
+   "bytes": 3213,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_04_sweep_20hz_4deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_04_sweep_20hz_4deg_r1.npz",
+   "sha256": "00e5e39c80c8f98dbd1198f978c0796c7b4c3c4e03b4ce6e78ab70b7240278bf",
+   "bytes": 22274,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_04_sweep_20hz_4deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_05_sweep_20hz_8deg_r1.json",
+   "sha256": "cc5f700878557a5bc6b09ecf89e6aa9e69211df9144b0b402b28085b56e3b9cb",
+   "bytes": 3217,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_05_sweep_20hz_8deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_05_sweep_20hz_8deg_r1.npz",
+   "sha256": "914399ed6d8f9d779429c66302a47a2089cd08d86ae0089f9a6d23717bcc45c3",
+   "bytes": 24480,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_05_sweep_20hz_8deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_06_sweep_62.5hz_8deg_r1.json",
+   "sha256": "a33af3d9b6558d7bfa2a9293509c99a2aa6ab63ffb18d039bcab0b7e2b40f51d",
+   "bytes": 3227,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_06_sweep_62.5hz_8deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_06_sweep_62.5hz_8deg_r1.npz",
+   "sha256": "6a3f40e56a9840f7201d1e4e4982754cd7aef5e26567c414a9b7b80dae95f41c",
+   "bytes": 69577,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_06_sweep_62.5hz_8deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_07_lead_20hz_lead2_a1.json",
+   "sha256": "65f2091691fa87e8bf848876e83397ffd30330432037d5bc3588517fefd9730d",
+   "bytes": 1404,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_07_lead_20hz_lead2_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_07_lead_20hz_lead2_a1.npz",
+   "sha256": "0000c768e0dd809619df7adfc1ece2183d5d8d7fd3470aff6598360a414fe743",
+   "bytes": 7239,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_07_lead_20hz_lead2_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_08_lead_20hz_lead2_a0.5.json",
+   "sha256": "61989004fc44e373ebe1ae37c01ec00c2921c91e4fdc32ff52f9a56c8ba18e61",
+   "bytes": 1402,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_08_lead_20hz_lead2_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_08_lead_20hz_lead2_a0.5.npz",
+   "sha256": "74dca82ec4465352e8d93e42cc96a9b0ce538569a636b35c0ff6062a7ba2c6a4",
+   "bytes": 7381,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_08_lead_20hz_lead2_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_09_lead_20hz_lead5_a1.json",
+   "sha256": "78c363dcc6e5514d3e877c0cb899abe670fb170b0f3466a24a0a5206f7943ba2",
+   "bytes": 1390,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_09_lead_20hz_lead5_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_09_lead_20hz_lead5_a1.npz",
+   "sha256": "d5622508975f7efdf957a39bdb810b54a78e897842f9465f3108e2fff3e26d73",
+   "bytes": 7562,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_09_lead_20hz_lead5_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_10_lead_20hz_lead5_a0.5.json",
+   "sha256": "929567b1a6288c4785298ef109fe756d2ed6c23244c79ae34c2b611c5b00511c",
+   "bytes": 1403,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_10_lead_20hz_lead5_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_10_lead_20hz_lead5_a0.5.npz",
+   "sha256": "fbf3efb21b135bf98861b26e1b42d5512a528675d03b583ecf7ec7e0cab95988",
+   "bytes": 7077,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_10_lead_20hz_lead5_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_11_lead_20hz_lead8.6_a1.json",
+   "sha256": "9483c5bd2af86ac707f5f55d71549cd9491adec9c992a64a3aef4732aba2a70c",
+   "bytes": 1403,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_11_lead_20hz_lead8.6_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_11_lead_20hz_lead8.6_a1.npz",
+   "sha256": "eea1d17a6d83754ffb6874e5d07f2cd2ecc00c8b7c87d9950cb1d1501ad4d3d6",
+   "bytes": 7456,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_11_lead_20hz_lead8.6_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_12_lead_20hz_lead8.6_a0.5.json",
+   "sha256": "3b31ceecb2beb69136c45bf55866b8b6230b41797b116317c4d60253cb8bcbc7",
+   "bytes": 1402,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_12_lead_20hz_lead8.6_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_12_lead_20hz_lead8.6_a0.5.npz",
+   "sha256": "e705df644256d948f4b72d1963bed39d16a49610483cca5b8b2994b8ea964420",
+   "bytes": 6812,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_12_lead_20hz_lead8.6_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_13_poll_100hz.json",
+   "sha256": "79365f75d2a2b6c9844f162e5bbeac6296339316751d4c180c9295da4b7022ec",
+   "bytes": 1385,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_13_poll_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145052/l_f_joint1_1_13_poll_100hz.npz",
+   "sha256": "f17fca19a1932cdcfefaebd5d2325292b174c12e67a191d30374b4bbaedfceef",
+   "bytes": 21140,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145052/l_f_joint1_1_13_poll_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_00_hold_20hz.json",
+   "sha256": "e1fc2946f8acbfffff9048a5bbb74339260aa7c23952ae6580d19bb72238190b",
+   "bytes": 1348,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_00_hold_20hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_00_hold_20hz.npz",
+   "sha256": "ac24b800400838fb7928a82042d4ed9003c0b8b94cde1c1cec1316183e2e1be6",
+   "bytes": 3148,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_00_hold_20hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_01_sweep_20hz_3deg_r0.json",
+   "sha256": "0b0eafec68bcec852b85ea0e88ca6fa73d2e349b94188421770c26779f263ff3",
+   "bytes": 3222,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_01_sweep_20hz_3deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_01_sweep_20hz_3deg_r0.npz",
+   "sha256": "a6fccb1af587260ff39d5058817f54e61068199b89bc35b2fffe391cafdd0fc2",
+   "bytes": 22926,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_01_sweep_20hz_3deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_02_sweep_20hz_6deg_r0.json",
+   "sha256": "f99a134cca4a506407da46be58232c28be2979e2ea5d862e8f84ad8c7e751e31",
+   "bytes": 3223,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_02_sweep_20hz_6deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_02_sweep_20hz_6deg_r0.npz",
+   "sha256": "52dc49e050b5a75771323b635f8a07f9e1ef1e186a7caee4ed4aa2d4f6bdd20b",
+   "bytes": 24037,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_02_sweep_20hz_6deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_03_sweep_62.5hz_6deg_r0.json",
+   "sha256": "138ea539ae676e30769dd76f53c4422d79117074080aa7b1f20bf1f2c9616834",
+   "bytes": 3231,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_03_sweep_62.5hz_6deg_r0.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_03_sweep_62.5hz_6deg_r0.npz",
+   "sha256": "56875124f2203a210cb0638ed514271d08c12df395b3cd154dff5c066e415a7b",
+   "bytes": 68359,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_03_sweep_62.5hz_6deg_r0.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_04_sweep_20hz_3deg_r1.json",
+   "sha256": "a55ae989bdd61b025b399d88aebc59dd1ca5d35c20d044e8aae8593f9cae26ea",
+   "bytes": 3224,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_04_sweep_20hz_3deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_04_sweep_20hz_3deg_r1.npz",
+   "sha256": "9892f8cddf5b24ef06d28befd4c1a24c14b54036ab0d1f5e0f369aa4b9a1a369",
+   "bytes": 22774,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_04_sweep_20hz_3deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_05_sweep_20hz_6deg_r1.json",
+   "sha256": "bb5177ce58a7852212020be6eba1df18caceafed4a6d17e7887ef8b96f94c594",
+   "bytes": 3217,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_05_sweep_20hz_6deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_05_sweep_20hz_6deg_r1.npz",
+   "sha256": "333cc64aca37102639d3317482e9dea379f2aceaebb8ab533bdf04533078e9a9",
+   "bytes": 24130,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_05_sweep_20hz_6deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_06_sweep_62.5hz_6deg_r1.json",
+   "sha256": "e57b7f4271e1a2c31a9c58d2703e210fa5dcfbfe400b608c796dad4565e47665",
+   "bytes": 3245,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_06_sweep_62.5hz_6deg_r1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_06_sweep_62.5hz_6deg_r1.npz",
+   "sha256": "698442e4e0805e40a5935cb51a0881b7d63ad3ac19b9cb1fbed74d2c53e935c7",
+   "bytes": 68329,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_06_sweep_62.5hz_6deg_r1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_07_lead_20hz_lead2_a1.json",
+   "sha256": "b255c2a88bb257457f5beae56b6d415a4b905d9064941121547957010e56e70d",
+   "bytes": 1403,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_07_lead_20hz_lead2_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_07_lead_20hz_lead2_a1.npz",
+   "sha256": "759b7dfb52b1f62ec092b42caaa1c761d35ff11c151a997a39e2329117c9018e",
+   "bytes": 7303,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_07_lead_20hz_lead2_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_08_lead_20hz_lead2_a0.5.json",
+   "sha256": "7b99f0e3c3e9cf3290d0cb883e858a37f6bdf0049a301b5438174ad43e58c917",
+   "bytes": 1403,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_08_lead_20hz_lead2_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_08_lead_20hz_lead2_a0.5.npz",
+   "sha256": "e52ad4394ac21ea83cc83bde846645d95194f51e4514061d55fb723ce031e23f",
+   "bytes": 7279,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_08_lead_20hz_lead2_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_09_lead_20hz_lead5_a1.json",
+   "sha256": "13e2c5080e3c404c9a591361020cc50011b2a703e248b934859aaafff186b5b3",
+   "bytes": 1391,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_09_lead_20hz_lead5_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_09_lead_20hz_lead5_a1.npz",
+   "sha256": "bdf64509e6ef7fd704d4d80a7726e520313f4d4ebe0a2fb03767f553bc0cfcc2",
+   "bytes": 7152,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_09_lead_20hz_lead5_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_10_lead_20hz_lead5_a0.5.json",
+   "sha256": "ee2122a00616fb762d0951dd4920443f44802d5976a9ebb279e64b3e8c677890",
+   "bytes": 1391,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_10_lead_20hz_lead5_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_10_lead_20hz_lead5_a0.5.npz",
+   "sha256": "2067358d99f3b3cb37cec8ddafcea4e9d03e22ca60080a6402e1f9f3d2efb629",
+   "bytes": 7065,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_10_lead_20hz_lead5_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_11_lead_20hz_lead8.6_a1.json",
+   "sha256": "9dc85122357284aa54bf40f3f027063197e80b9aca2a251dc60b903bd0f2a0a5",
+   "bytes": 1390,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_11_lead_20hz_lead8.6_a1.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_11_lead_20hz_lead8.6_a1.npz",
+   "sha256": "53d1c977cf8a95c86f6234455251ad7fc61e12f60f1faa173cb474047f39c51c",
+   "bytes": 7035,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_11_lead_20hz_lead8.6_a1.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_12_lead_20hz_lead8.6_a0.5.json",
+   "sha256": "3ad136343faf985f3ee7bbe8ba53b1129c18b88fed45bf6571764e122e2ae43c",
+   "bytes": 1392,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_12_lead_20hz_lead8.6_a0.5.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_12_lead_20hz_lead8.6_a0.5.npz",
+   "sha256": "b85b705f40ec3b0f48595afff5e68aab79418b341b94145a23df3b7a3ce17006",
+   "bytes": 6978,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_12_lead_20hz_lead8.6_a0.5.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_13_poll_100hz.json",
+   "sha256": "a26055c805991723b0ee13bc58d9cda49ffd073c6933a017b8d06fe3376f0bbc",
+   "bytes": 1383,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_13_poll_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_145543/l_f_joint2_1_13_poll_100hz.npz",
+   "sha256": "a15267b6eb842bafc9a9569ac3fc2b9d48dc603d6bd633fdf376923a9afccb95",
+   "bytes": 20197,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_145543/l_f_joint2_1_13_poll_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_150137/l_f_joint1_1_14_resend_100hz.json",
+   "sha256": "bb4edd731cde65fdefde5af7bbf087590a04df2fbf1e31b6f24a3a8d50ec3fa7",
+   "bytes": 1393,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_150137/l_f_joint1_1_14_resend_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_150137/l_f_joint1_1_14_resend_100hz.npz",
+   "sha256": "c6cf5efde67f9377555d7522b2d9551305fb99ff48ef330b13c1ab4b5b32fba8",
+   "bytes": 25805,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_150137/l_f_joint1_1_14_resend_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_150137/l_f_joint2_1_14_resend_100hz.json",
+   "sha256": "634a7c26de0fb6d134233eac4da4b57d7d4b953938c73f5ba9a96fad1811ee57",
+   "bytes": 1379,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_150137/l_f_joint2_1_14_resend_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_150137/l_f_joint2_1_14_resend_100hz.npz",
+   "sha256": "6d7e1b44fcad9ddde88136848dddd25a309b53430e628b807fafcc0f89cb7c56",
+   "bytes": 23564,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_150137/l_f_joint2_1_14_resend_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_150137/l_f_joint2_2_14_resend_100hz.json",
+   "sha256": "663c5030bfde1f8e90316f937088fd1edd63d103fc45e1a0f940357ceadb83b5",
+   "bytes": 1395,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_150137/l_f_joint2_2_14_resend_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_150137/l_f_joint2_2_14_resend_100hz.npz",
+   "sha256": "68155b507ade4177a0132db21aacd485719032fa369b65f66dba5206f420127c",
+   "bytes": 22793,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_150137/l_f_joint2_2_14_resend_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_150137/l_f_joint2_3_14_resend_100hz.json",
+   "sha256": "f930c773a80535a1925455c70cae64b08ba5f6338fc533cf537740db47f70eeb",
+   "bytes": 1393,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_150137/l_f_joint2_3_14_resend_100hz.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/20261105_150137/l_f_joint2_3_14_resend_100hz.npz",
+   "sha256": "50ad42a94b0e5f50b8c2525b0edfebb50e9d4b19abc728b589e3b2b0c167766e",
+   "bytes": 25181,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/20261105_150137/l_f_joint2_3_14_resend_100hz.npz",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/OPERATOR_NOTE.json",
+   "sha256": "afafca657569fa91196f398c44f5aa6300bc253bbc47e4341215fd18881259b7",
+   "bytes": 320,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/OPERATOR_NOTE.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_143718.json",
+   "sha256": "feba400ba59c7d8b8662c2c1bffcba6bcca7df8a047b62117831d90e418e5f93",
+   "bytes": 1075,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_143718.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_143718.txt",
+   "sha256": "250d8b8c5d8c83cd66fbd8758f252f0d16a1cfd0b508e4a19c6a143cf8b47fdf",
+   "bytes": 825,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_143718.txt",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_143943.json",
+   "sha256": "faed3414d04661bb89761b68f0ba1129b02cf2ee16afcf4faf7fc6a5cc2cdb46",
+   "bytes": 1897,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_143943.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_143943.txt",
+   "sha256": "9cfcd87440b6a1e89b4ec7f67ba5e0f054df5261b25bdd287cd0f8f106bd62ba",
+   "bytes": 1697,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_143943.txt",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_144527.json",
+   "sha256": "74f2585af24efb03775d2f32c061ff0ba5d63306a49d75f4978788775520f356",
+   "bytes": 597,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_144527.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_144527.txt",
+   "sha256": "0bf21b7a5795501a7f74729279ffc381ed701653a06cf155a4916101388da6f6",
+   "bytes": 374,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_144527.txt",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_144608.json",
+   "sha256": "8baba902abc6db1ec49b5a437eff338b9e8238f07c1be74f118147b61bb0f2a5",
+   "bytes": 2499,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_144608.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_144608.txt",
+   "sha256": "bcfb78267c2e34224e943637e8547f00547d796264500f974aa8a7176b35d8d2",
+   "bytes": 1911,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_144608.txt",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_145052.json",
+   "sha256": "4d5d3d4abd3412bca23367e6ec340732bf63e5b9bb6b2a592867fad3d8fc184a",
+   "bytes": 2456,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_145052.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_145052.txt",
+   "sha256": "62471b0b4e6cb94f336bff3ed386be8bf88d36191833ca498b6c95f20f5f2635",
+   "bytes": 1905,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_145052.txt",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_145543.json",
+   "sha256": "a7408f1a6324a26759fb83b2b3f3d0c47cb838fc8e195a67f858a0c7fb4ef1c1",
+   "bytes": 2409,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_145543.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_145543.txt",
+   "sha256": "5864f83c70694c3915a6ad1f9dadb0e6da967bf4acc83cca3481cf8201c3eec5",
+   "bytes": 1925,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_145543.txt",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_150137.json",
+   "sha256": "8e65a4daa9e196bba2fd489c53cda03b4cbf2faf3f8fd3a6c233a36b6ece9a7c",
+   "bytes": 1135,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_150137.json",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/DexWM-mjlab/real/E033R/analysis/20261105_150137.txt",
+   "sha256": "e7d1152f63765d345ff1033edda44ca45810215c3bae1b3abe88dc86b6049bd2",
+   "bytes": 613,
+   "source_repo": "/home/chenwh/Git/DexWM-mjlab",
+   "source_path": "logs/real/E033R/analysis/20261105_150137.txt",
+   "source_commit": "3f6b6eb"
+  },
+  {
+   "path": "data/MimicMap-paper/hardware_vision_20261105/fits.json",
+   "sha256": "41914bdbf9f87ee27c25d54a5f32224534feb245d7b736172e0afba5cdaeb638",
+   "bytes": 16272,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_hardware_vision_v1/fits.json",
+   "source_commit": "07961e0",
+   "note": "tracked in git (branch hardware-vision-calibration-20261105)"
+  },
+  {
+   "path": "data/MimicMap-paper/hardware_vision_20261105/pip_dip_points.csv",
+   "sha256": "3317ab86db44609691e2ee3146e7a6753d9ae9aa848a7551a86ed08fc5debd71",
+   "bytes": 17848,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_hardware_vision_v1/pip_dip_points.csv",
+   "source_commit": "07961e0",
+   "note": "tracked in git (branch hardware-vision-calibration-20261105)"
+  },
+  {
+   "path": "data/MimicMap-paper/hardware_vision_20261105/splay_points.csv",
+   "sha256": "d21827901b8a01fd2f854e44df28d4cadb4e24b7a712f2a391122cb549e5c294",
+   "bytes": 12830,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_hardware_vision_v1/splay_points.csv",
+   "source_commit": "07961e0",
+   "note": "tracked in git (branch hardware-vision-calibration-20261105)"
+  },
+  {
+   "path": "data/MimicMap-paper/hardware_vision_20261105/cmr_points.csv",
+   "sha256": "ca6f428851ab83247c44458e0ecee25b62c47f34444ad7017e349b2542ad477a",
+   "bytes": 5410,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_hardware_vision_v1/cmr_points.csv",
+   "source_commit": "07961e0",
+   "note": "tracked in git (branch hardware-vision-calibration-20261105)"
+  },
+  {
+   "path": "data/MimicMap-paper/hardware_vision_20261105/daheng_fit_rotation.json",
+   "sha256": "56277cbd4ab9fb57d5eb538efd8edcb8c4f076e9ecdb35e01daed497f27f955f",
+   "bytes": 3457,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "results/wp1_hardware_vision_v1/source/daheng_fit_rotation.json",
+   "source_commit": "07961e0",
+   "note": "tracked in git (branch hardware-vision-calibration-20261105)"
+  },
+  {
+   "path": "data/MimicMap-paper/hardware_vision_20261105/findings.zh-CN.md",
+   "sha256": "f1ce6ccee99df064016218defef2785c1478fb6ffcb2c23d0f2ce5f1ec9e6d53",
+   "bytes": 7316,
+   "source_repo": "/home/chenwh/research/MimicMap-paper",
+   "source_path": "research/calibration/hardware_vision_20261105.zh-CN.md",
+   "source_commit": "07961e0",
+   "note": "tracked in git (branch hardware-vision-calibration-20261105)"
   }
- ]
+ ],
+ "updated_on": "2026-11-05"
 }

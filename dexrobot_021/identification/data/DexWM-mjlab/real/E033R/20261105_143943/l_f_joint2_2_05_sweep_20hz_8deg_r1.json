@@ -1,0 +1,156 @@
+{
+ "kind": "sweep",
+ "rate_hz": 20.0,
+ "amp_deg": 8.0,
+ "repeat": 1,
+ "freqs": [
+  0.5,
+  1.0,
+  2.0,
+  3.0,
+  4.0
+ ],
+ "joint": "l_f_joint2_2",
+ "dt": 0.05,
+ "operator_note": "started by the session on the operator's word, operator at the e-stop. full run, palm orientation not stated yet",
+ "centre_rad": 0.65,
+ "joint_names": [
+  "l_f_joint1_1",
+  "l_f_joint1_2",
+  "l_f_joint1_3",
+  "l_f_joint2_1",
+  "l_f_joint2_2",
+  "l_f_joint2_3",
+  "l_f_joint3_2",
+  "l_f_joint3_3",
+  "l_f_joint4_2",
+  "l_f_joint4_3",
+  "l_f_joint5_2",
+  "l_f_joint5_3"
+ ],
+ "stamp": "20261105_143943",
+ "hold_pose_rad": [
+  0.0,
+  0.0,
+  0.00942477796076938,
+  0.005235987755982988,
+  0.65,
+  0.019024088846738195,
+  0.00942477796076938,
+  0.00942477796076938,
+  0.00942477796076938,
+  0.0,
+  0.00942477796076938,
+  0.00942477796076938
+ ],
+ "provenance": {
+  "repo": "8e9782e",
+  "armhand": "6b75d0f",
+  "pyzlg_dexhand": "fa68b5c",
+  "argv": [
+   "scripts/real/rate20hz.py",
+   "--execute",
+   "--operator-confirmed",
+   "--joints",
+   "l_f_joint2_2",
+   "--note",
+   "full run, palm orientation not stated yet"
+  ],
+  "python": "3.11.15"
+ },
+ "delta_rad": 0.041666666666666664,
+ "segments": [
+  {
+   "freq_hz": 0.5,
+   "amp_rad": 0.13962634015954636,
+   "start": 20,
+   "meas_start": 60,
+   "meas_stop": 300,
+   "stop": 346
+  },
+  {
+   "freq_hz": 1.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 346,
+   "meas_start": 366,
+   "meas_stop": 486,
+   "stop": 512
+  },
+  {
+   "freq_hz": 2.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 512,
+   "meas_start": 522,
+   "meas_stop": 582,
+   "stop": 598
+  },
+  {
+   "freq_hz": 3.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 598,
+   "meas_start": 606,
+   "meas_stop": 646,
+   "stop": 660
+  },
+  {
+   "freq_hz": 4.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 660,
+   "meas_start": 668,
+   "meas_stop": 708,
+   "stop": 722
+  }
+ ],
+ "checks": {
+  "late_share": 0.0,
+  "period_median_s": 0.05000018095597625,
+  "period_max_s": 0.05031631502788514,
+  "nan_reads": 0,
+  "other_joint_nan_reads": 0,
+  "distinct_reads": 31,
+  "problems": [],
+  "span_deg": 16.359999999999996,
+  "demod": [
+   {
+    "freq_hz": 0.5,
+    "amp_rad": 0.13962634015954636,
+    "mag": 0.9711945265402643,
+    "phase_deg": -23.50146890931769,
+    "cmd_amp_rad": 0.13962593877239465,
+    "resp_amp_rad": 0.13560394749879576
+   },
+   {
+    "freq_hz": 1.0,
+    "amp_rad": 0.13962634015954636,
+    "mag": 0.8953470213706145,
+    "phase_deg": -57.17924712617065,
+    "cmd_amp_rad": 0.13962316460204138,
+    "resp_amp_rad": 0.12501118454077678
+   },
+   {
+    "freq_hz": 2.0,
+    "amp_rad": 0.13962634015954636,
+    "mag": 0.5689124975115146,
+    "phase_deg": -117.78336336238425,
+    "cmd_amp_rad": 0.1396432222702342,
+    "resp_amp_rad": 0.0794447743423145
+   },
+   {
+    "freq_hz": 3.0,
+    "amp_rad": 0.13962634015954636,
+    "mag": 0.33994861344566824,
+    "phase_deg": -145.3601629523236,
+    "cmd_amp_rad": 0.13967003340072764,
+    "resp_amp_rad": 0.04748063419448753
+   },
+   {
+    "freq_hz": 4.0,
+    "amp_rad": 0.13962634015954636,
+    "mag": 0.2209008346483381,
+    "phase_deg": 179.23588331916775,
+    "cmd_amp_rad": 0.13964844647956912,
+    "resp_amp_rad": 0.03084845838468059
+   }
+  ]
+ }
+}

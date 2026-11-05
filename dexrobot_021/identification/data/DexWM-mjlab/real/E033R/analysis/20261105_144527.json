@@ -1,0 +1,27 @@
+{
+ "l_f_joint2_2": {
+  "speed": {},
+  "lead": [
+   {
+    "lead_deg": 8.6,
+    "action": 1.0,
+    "speed_median": 0.7203426733393701,
+    "speed_p90": 1.3552018192177149,
+    "lead_median_deg": 6.414999999999998,
+    "at_clamp_share": 0.008333333333333333,
+    "current_mA_median": 7.0,
+    "span_deg": 28.910000000000004
+   },
+   {
+    "lead_deg": 8.6,
+    "action": 0.5,
+    "speed_median": 0.4758142177277245,
+    "speed_p90": 1.0407442363763715,
+    "lead_median_deg": 2.802465548919133,
+    "at_clamp_share": 0.0,
+    "current_mA_median": 4.0,
+    "span_deg": 24.550000000000004
+   }
+  ]
+ }
+}

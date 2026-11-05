@@ -7,22 +7,28 @@
     "armhand-mjlab": {"path": "~/Git/armhand-mjlab", "commit": "6b75d0f", "docs": ["docs/01-驱动与接触建模.md", "docs/04-踩过的坑.md", "docs/07-真机部署.md", "docs/09-真机实验操作手册.md", "docs/10-耦合与旋转各向异性.md sec 21"]},
     "MimicMap-paper": {"path": "~/research/MimicMap-paper", "commit": "4e06e21", "docs": ["research/calibration/README.md", "research/calibration/linkage_identification.zh-CN.md", "research/hardware/README.md", "research/execution/README.md"]},
     "SpinScope-paper": {"path": "~/research/SpinScope-paper", "note": "results/coupling_study_record.md and results/armfit_2026-10-22 are verbatim copies of armhand-mjlab; no independent identification"},
-    "vendor": ["../末端指节映射关系.csv", "../021_DIP_PIP_分指对应角度完整.xlsx", "Yuan et al. 2025 RA-L (DexHand 021)"]
+    "vendor": ["../末端指节映射关系.csv", "../021_DIP_PIP_分指对应角度完整.xlsx", "Yuan et al. 2025 RA-L (DexHand 021)"],
+    "DexWM-mjlab": {"path": "~/Git/DexWM-mjlab", "commit": "3f6b6eb", "docs": ["docs/04-实验登记表.md E033R", "docs/02-平台与数据.md"]}
   },
-
   "joint_mapping": {
     "note": "SDK takes degrees. SDK '*_dip' is the PIP motor/Hall sensor (joint *_3), not the DIP. DIP (*_4) has no motor or sensor. Confirmed by protractor 2026-09-15 and Yuan et al. 2025.",
     "sim_to_sdk": {
-      "l_f_joint1_1": "th_rot", "l_f_joint1_2": "th_mcp", "l_f_joint1_3": "th_dip",
-      "l_f_joint2_1": "ff_spr", "l_f_joint2_2": "ff_mcp", "l_f_joint2_3": "ff_dip",
-      "l_f_joint3_2": "mf_mcp", "l_f_joint3_3": "mf_dip",
-      "l_f_joint4_2": "rf_mcp", "l_f_joint4_3": "rf_dip",
-      "l_f_joint5_2": "lf_mcp", "l_f_joint5_3": "lf_dip"
+      "l_f_joint1_1": "th_rot",
+      "l_f_joint1_2": "th_mcp",
+      "l_f_joint1_3": "th_dip",
+      "l_f_joint2_1": "ff_spr",
+      "l_f_joint2_2": "ff_mcp",
+      "l_f_joint2_3": "ff_dip",
+      "l_f_joint3_2": "mf_mcp",
+      "l_f_joint3_3": "mf_dip",
+      "l_f_joint4_2": "rf_mcp",
+      "l_f_joint4_3": "rf_dip",
+      "l_f_joint5_2": "lf_mcp",
+      "l_f_joint5_3": "lf_dip"
     },
     "signs": "all +1, offset 0 in use (verify_hand.py 2026-09-17: mapping 1:1, all signs correct)",
     "followers_not_on_sdk": ["l_f_joint1_4", "l_f_joint2_4", "l_f_joint3_4", "l_f_joint4_4", "l_f_joint5_4", "l_f_joint4_1", "l_f_joint5_1"]
   },
-
   "joint_command_to_feedback_fit": {
     "source": "data/armhand-mjlab/calib/joint_verification.json (2026-09-17, 3 setpoints per joint, empty hand)",
     "model": "measured_deg = slope * commanded_deg + offset_deg",
@@ -30,13 +36,13 @@
       "l_f_joint1_1": {"slope": 1.0705, "offset_deg": -7.59, "residual_deg": 0.71, "max_error_deg": 3.71, "commanded_span_deg": [60.16, 99.69]},
       "l_f_joint1_2": {"slope": 0.9716, "offset_deg": 0.51, "residual_deg": 0.73, "max_error_deg": 1.25},
       "l_f_joint1_3": {"slope": 0.9405, "offset_deg": 1.78, "residual_deg": 0.46, "max_error_deg": 1.29},
-      "l_f_joint2_1": {"slope": 0.9050, "offset_deg": 0.39, "residual_deg": 0.50, "max_error_deg": 0.82},
+      "l_f_joint2_1": {"slope": 0.905, "offset_deg": 0.39, "residual_deg": 0.5, "max_error_deg": 0.82},
       "l_f_joint2_2": {"slope": 0.9645, "offset_deg": 0.51, "residual_deg": 0.47, "max_error_deg": 1.25},
-      "l_f_joint2_3": {"slope": 0.9469, "offset_deg": 1.59, "residual_deg": 0.31, "max_error_deg": 1.20},
+      "l_f_joint2_3": {"slope": 0.9469, "offset_deg": 1.59, "residual_deg": 0.31, "max_error_deg": 1.2},
       "l_f_joint3_2": {"slope": 0.9771, "offset_deg": -0.07, "residual_deg": 0.21, "max_error_deg": 1.17},
-      "l_f_joint3_3": {"slope": 0.9453, "offset_deg": 1.50, "residual_deg": 0.56, "max_error_deg": 1.31},
+      "l_f_joint3_3": {"slope": 0.9453, "offset_deg": 1.5, "residual_deg": 0.56, "max_error_deg": 1.31},
       "l_f_joint4_2": {"slope": 0.9603, "offset_deg": 0.51, "residual_deg": 0.54, "max_error_deg": 1.47},
-      "l_f_joint4_3": {"slope": 0.9469, "offset_deg": 1.58, "residual_deg": 0.34, "max_error_deg": 1.20},
+      "l_f_joint4_3": {"slope": 0.9469, "offset_deg": 1.58, "residual_deg": 0.34, "max_error_deg": 1.2},
       "l_f_joint5_2": {"slope": 0.9687, "offset_deg": 0.28, "residual_deg": 0.39, "max_error_deg": 1.25},
       "l_f_joint5_3": {"slope": 0.9485, "offset_deg": 1.48, "residual_deg": 0.44, "max_error_deg": 1.16}
     },
@@ -47,16 +53,21 @@
       "sdk_90deg_command": "feedback saturates at 74.7 deg (= MJCF upper limit 1.3 rad)"
     }
   },
-
   "sensing": {
     "feedback_quantisation_deg": 0.09,
     "feedback_quantisation_note": "smallest non-zero change of the joint read; 73 % of reads at a hold report no change (staircase). Sweep logs quote 0.01 rad resolution.",
     "joint_read_lag_vs_motor_encoder_s": 0.006,
     "fingertip_touch_channel": "feedback.touch[*].normal_force read 0.00 N under 5.3 N real contact (2026-09-17); not usable as a force gauge without its own calibration",
     "rpm_feedback": "saturates near int16 max (~32400); unusable",
-    "hall_scale_config": "config.yaml hall_scale 2.1/2.1/1.8/4.0/2.2/1.6...: meaning not given by vendor (docs/05 item 8)"
+    "hall_scale_config": "config.yaml hall_scale 2.1/2.1/1.8/4.0/2.2/1.6...: meaning not given by vendor (docs/05 item 8)",
+    "feedback_quantisation_per_joint_deg": {
+      "l_f_joint2_2": 0.54,
+      "l_f_joint2_3": 0.54,
+      "l_f_joint1_1": 0.09,
+      "l_f_joint2_1": 0.1,
+      "note": "smallest non-zero step of the joint read in 62.5 Hz sweeps (E033R; the 2026-10-25 index MCP sweep gives 0.54 too). The other eight joints not checked. Use the motor encoder for speeds: 1.48 mrad per count on the index MCP."
+    }
   },
-
   "command_path": {
     "control_rate_hz": 62.5,
     "usable_modes": ["IMPEDANCE_GRASP", "CASCADED_PID", "MIT_TORQUE"],
@@ -65,18 +76,18 @@
     "speed_current_note": "move_joints 'speed' (0-32767) and 'current' fields have no effect (speed=0 still travels 67 deg in 0.34 s); 'current' is packed in one byte, >255 raises",
     "sdk_side_filter": "pyzlg_dexhand move_joints sends directly; the 150 Hz alpha 0.2 filter exists only in the SDK ROS example node. Firmware-internal filtering unknown.",
     "command_lag_s": {"value": [0.016, 0.028], "method": "lag that makes speed-vs-error most single-valued in the 0.5-6 Hz sweeps (MCP 24 ms, PIP 20 ms, thumb rot 16 ms, abduction 28 ms)"},
-    "step_dead_time_s": {"value": [0.040, 0.060], "note": "large steps start later than the sweep phase implies"}
+    "step_dead_time_s": {"value": [0.04, 0.06], "note": "large steps start later than the sweep phase implies"},
+    "angle_less_frame_warning": "move_joints with no angle does NOT hold the target: at 8 deg of error the current read 0 mA and a 1 Hz sine had gain 0.04-0.11 when these frames ran between targets (E033R). Do not poll with them while a joint should move."
   },
-
   "free_motion_kinematics": {
     "source": "docs/01 sec 3.2; data/armhand-mjlab/analysis/phase_*.{json,txt}; data/armhand-mjlab/calib/sysid_*",
     "speed_vs_error_8deg_sweep_rad_s": {
       "abs_error_bins_deg": ["1-2", "2-3", "3-4", "4-6", "6-8", "8-11"],
       "mcp_noload": [0.47, 0.59, 0.67, 0.75, 0.82, 0.82],
-      "mcp_hex8": [0.49, 0.61, 0.70, 0.77, 0.86, 0.80],
+      "mcp_hex8": [0.49, 0.61, 0.7, 0.77, 0.86, 0.8],
       "mcp_hex10": [0.48, 0.62, 0.69, 0.78, 0.86, 0.83],
       "pip_noload": [0.47, 0.61, 0.68, 0.75, 0.84, 0.79],
-      "thumb_rot_noload": [0.49, 0.70, 0.76, 0.86, 0.97, 0.93],
+      "thumb_rot_noload": [0.49, 0.7, 0.76, 0.86, 0.97, 0.93],
       "abduction_noload_6deg": [0.07, 0.15, 0.17, 0.17, 0.18, null]
     },
     "speed_vs_error_notes": "below 1 deg error almost no motion (MCP 0.05-0.09 rad/s); curve concave and independent of added inertia (+60..130 %) => firmware position-loop kinematics, not torque/inertia; 4 deg sweeps 10-25 % lower at the same error (not a single-valued function)",
@@ -84,31 +95,48 @@
       "source": "data/armhand-mjlab/calib/sysstep_* (2026-10-26, empty hand, index MCP axis vertical)",
       "peak_speed_approx": "step / (0.10-0.15 s) for 7.5-30 deg",
       "saturation_rad_s": {"flexion": 6.8, "extension_mcp_pip": [4.2, 4.8], "thumb_rot_both": 6.2},
-      "t90_s": {"mcp_7.5deg": [0.195, 0.200], "mcp_15deg": [0.210, 0.235], "mcp_30deg": [0.230, 0.255], "mcp_60deg": [0.320, 0.410], "pip_15deg": [0.225, 0.230], "pip_60deg": [0.335, 0.400], "thumb_rot_15deg": [0.190, 0.210], "thumb_rot_60deg": [0.280, 0.345], "abduction_3_7deg": [0.45, 0.81], "abduction_14deg": [0.71, 0.79]},
+      "t90_s": {
+        "mcp_7.5deg": [0.195, 0.2],
+        "mcp_15deg": [0.21, 0.235],
+        "mcp_30deg": [0.23, 0.255],
+        "mcp_60deg": [0.32, 0.41],
+        "pip_15deg": [0.225, 0.23],
+        "pip_60deg": [0.335, 0.4],
+        "thumb_rot_15deg": [0.19, 0.21],
+        "thumb_rot_60deg": [0.28, 0.345],
+        "abduction_3_7deg": [0.45, 0.81],
+        "abduction_14deg": [0.71, 0.79]
+      },
       "overshoot_deg_max": 2.3,
-      "final_error_deg_median": [0.10, 0.15]
+      "final_error_deg_median": [0.1, 0.15]
     },
     "noload_full_travel_p90_rad_s": {
       "source": "data/armhand-mjlab/calib/noload_speed.json (2026-09-05; *_4 keys renamed *_3)",
       "group_p90": {"mcp_*_2": 5.15, "pip_*_3": 5.13, "thumb_rot_1_1": 6.93, "abduction_2_1": 1.17},
       "per_joint_flex_ext": {
-        "l_f_joint1_1": [6.47, 7.38], "l_f_joint1_2": [7.60, 5.74], "l_f_joint1_3": [6.26, 4.17],
-        "l_f_joint2_1": [1.35, 0.99], "l_f_joint2_2": [6.60, 4.74], "l_f_joint2_3": [6.08, 4.18],
-        "l_f_joint3_2": [5.66, 4.21], "l_f_joint3_3": [6.93, 3.94], "l_f_joint4_2": [4.94, 4.19],
-        "l_f_joint4_3": [7.50, 4.15], "l_f_joint5_2": [5.37, 4.43], "l_f_joint5_3": [7.22, 3.62]
+        "l_f_joint1_1": [6.47, 7.38],
+        "l_f_joint1_2": [7.6, 5.74],
+        "l_f_joint1_3": [6.26, 4.17],
+        "l_f_joint2_1": [1.35, 0.99],
+        "l_f_joint2_2": [6.6, 4.74],
+        "l_f_joint2_3": [6.08, 4.18],
+        "l_f_joint3_2": [5.66, 4.21],
+        "l_f_joint3_3": [6.93, 3.94],
+        "l_f_joint4_2": [4.94, 4.19],
+        "l_f_joint4_3": [7.5, 4.15],
+        "l_f_joint5_2": [5.37, 4.43],
+        "l_f_joint5_3": [7.22, 3.62]
       },
       "asymmetry": "flexion faster than extension on every tendon joint"
     },
     "motor_current_mA": {"moving_flexion": [80, 137], "moving_extension": [60, 80], "holding": 0}
   },
-
   "transmission_compliance": {
     "visible_only_under_load": true,
     "hex8_load": {"inertia_kgm2": 0.00122, "resonance_hz": 13.1, "k_nm_per_rad": 8.2},
     "hex10_load": {"inertia_kgm2": 0.00259, "resonance_hz": 5.5, "k_nm_per_rad": 3.1},
     "note": "two loads disagree (stiffness nonlinearity or different zip-tie tightness); hex10 repeats scatter 1.30-1.60 at 6 Hz"
   },
-
   "contact_and_stall": {
     "source": "docs/04 #48; data/armhand-mjlab/calib/ftpress_*, ftprobe_*",
     "fingertip_force_per_deg_mcp_rigid_N": [1.4, 1.7],
@@ -124,33 +152,44 @@
     "board_lock_time_register_default_ms": 200,
     "sim_contrast": "MJCF *_2 stall 0.9 N*m can be held indefinitely; hardware latches at 0.11-0.4 N*m equivalent"
   },
-
   "coupling": {
     "convention": "angles in rad; follower = f(leader); leader is the motor joint",
     "pip_dip": {
       "reference_data": "../末端指节映射关系.csv (vendor mocap of one finger, fingers interchangeable). Excel sheet 1 columns C/G are NOT PIP-DIP pairs: do not use",
-      "mjcf_polynomial": {"follower": "l_f_joint*_4", "leader": "l_f_joint*_3", "polycoef_ascending": [0.0001, 0.6446, 0.2340, -0.0631, 0.0359], "rmse_vs_csv_deg": 0.06},
+      "mjcf_polynomial": {"follower": "l_f_joint*_4", "leader": "l_f_joint*_3", "polycoef_ascending": [0.0001, 0.6446, 0.234, -0.0631, 0.0359], "rmse_vs_csv_deg": 0.06},
       "linear_mimic_urdf": {"q4": "0.9023 * q3 - 0.0410"},
       "mimicmap_fits_file": "data/MimicMap-paper/coupling_representative_models.json",
       "mimicmap_fits_domain_note": "power AND bernstein coefficients are in t = (x - lo) / (hi - lo) on domain_rad, not raw x",
       "mimicmap_recommended": "dip_from_pip_csv__constrained_bernstein5 (lambda 1e-3, monotone, limits [0, pi/2]) held-out RMSE 0.072 deg; unconstrained quartic 0.021 deg; affine 2.78 deg",
-      "freudenstein": {"file": "data/MimicMap-paper/pip_dip_freudenstein_calibration.json", "test_rmse_deg": 3.1e-6, "note": "seven CSV points; link lengths are an equivalent parameterisation, not identified real dimensions; high-order derivatives noise-sensitive"},
-      "domain_rad": [0.000305, 1.51287]
+      "freudenstein": {
+        "file": "data/MimicMap-paper/pip_dip_freudenstein_calibration.json",
+        "test_rmse_deg": 3.1e-06,
+        "note": "seven CSV points; link lengths are an equivalent parameterisation, not identified real dimensions; high-order derivatives noise-sensitive"
+      },
+      "domain_rad": [0.000305, 1.51287],
+      "WARNING_2026_11_05": "Hardware vision measurement (hardware_vision_20261105) shows DIP >= PIP; the mjcf_polynomial and linear_mimic_urdf below are INVERTED (12 deg RMS off). Not changed in the assets yet."
     },
     "abduction": {
       "ring": {"follower": "l_f_joint4_1", "leader": "l_f_joint2_1", "polycoef_ascending": [0, 1, 0, 0, 0], "source": "prescribed identity"},
-      "little": {"follower": "l_f_joint5_1", "leader": "l_f_joint2_1", "reference_data": "../021_DIP_PIP_分指对应角度完整.xlsx sheet 2 (user-confirmed reliable)", "authoritative_fits": "data/MimicMap-paper/coupling_representative_models.json little_splay_from_index_splay__* (MimicMap-paper wp1_tmech_csv_pip_coordinates_v1)", "mimicmap_heldout_rmse_deg": {"constrained_bernstein5": 0.020, "unconstrained_global_quartic": 0.0039, "affine_mimic": 0.60}, "mjcf_polycoef_ascending": [0.0022, 2.1798, -1.0491, 0, 0], "mjcf_note": "earlier 2nd-order fit kept in the MJCF; within 0.001 rad of the MimicMap fits"},
+      "little": {
+        "follower": "l_f_joint5_1",
+        "leader": "l_f_joint2_1",
+        "reference_data": "../021_DIP_PIP_分指对应角度完整.xlsx sheet 2 (user-confirmed reliable)",
+        "authoritative_fits": "data/MimicMap-paper/coupling_representative_models.json little_splay_from_index_splay__* (MimicMap-paper wp1_tmech_csv_pip_coordinates_v1)",
+        "mimicmap_heldout_rmse_deg": {"constrained_bernstein5": 0.02, "unconstrained_global_quartic": 0.0039, "affine_mimic": 0.6},
+        "mjcf_polycoef_ascending": [0.0022, 2.1798, -1.0491, 0, 0],
+        "mjcf_note": "earlier 2nd-order fit kept in the MJCF; within 0.001 rad of the MimicMap fits"
+      },
       "mimicmap_single_valued_domain_rad": [0.00205, 0.34782],
-            "linkage_note": "index-little double closed chain can be eliminated; 7-point fit 0.000379 deg held-out, but link lengths not identifiable; keep the polynomial (MimicMap 2026-11-04)"
+      "linkage_note": "index-little double closed chain can be eliminated; 7-point fit 0.000379 deg held-out, but link lengths not identifiable; keep the polynomial (MimicMap 2026-11-04)"
     }
   },
-
   "actuator_model_in_mjcf": {
     "file": "../mjcf/dexhand021_left_convex_mimic.xml",
     "note": "MJCF option timestep is 0.001; armhand-mjlab trains at 0.002, so 'physics steps' below are 2 ms each",
     "groups": {
-      "mcp_*_2":   {"stall_nm": 0.9, "w_noload_rad_s": 7.06,  "kp_nm_per_rad": 3, "kd": 0.1, "class": "tendon_flexion", "stall_basis": "derived: 10 N tip force x measured lever arm", "w_basis": "fitted to measured no-load speed at resistance x0.70"},
-      "pip_*_3":   {"stall_nm": 0.6, "w_noload_rad_s": 14.79, "kp_nm_per_rad": 3, "kd": 0.1, "class": "tendon_flexion", "stall_basis": "derived", "w_basis": "refit 2026-09-17 after the motor moved to the PIP"},
+      "mcp_*_2": {"stall_nm": 0.9, "w_noload_rad_s": 7.06, "kp_nm_per_rad": 3, "kd": 0.1, "class": "tendon_flexion", "stall_basis": "derived: 10 N tip force x measured lever arm", "w_basis": "fitted to measured no-load speed at resistance x0.70"},
+      "pip_*_3": {"stall_nm": 0.6, "w_noload_rad_s": 14.79, "kp_nm_per_rad": 3, "kd": 0.1, "class": "tendon_flexion", "stall_basis": "derived", "w_basis": "refit 2026-09-17 after the motor moved to the PIP"},
       "thumb_rot_1_1": {"stall_nm": 1.2, "w_noload_rad_s": 8.98, "kp_nm_per_rad": 3, "kd": 0.1, "class": "direct_drive", "stall_basis": "GUESS", "w_basis": "fitted"},
       "abduction_2_1": {"stall_nm": 0.8, "w_noload_rad_s": 3.99, "kp_nm_per_rad": 3, "kd": 0.1, "class": "direct_drive", "stall_basis": "GUESS", "w_basis": "fitted"}
     },
@@ -162,7 +201,6 @@
     "kp_volts_rule": "controller kp_V = kp_tau * V_n / tau_stall (V_n = 24); edit only 'controller=' attributes",
     "kp_x2_history": "kp x2 fits open-loop small steps better but the policy trained on it failed on hardware (v50 vs v49, 2026-09-18); reverted. Validate drive changes by training a policy and running it on the hand."
   },
-
   "recommended_sim_drive_sysid": {
     "name": "armhand-mjlab drive='sysid' (assets/dexrobot021.py SYSID_*)",
     "status": "grid-search compromise, not an optimum; applied as scales on top of the MJCF",
@@ -171,25 +209,99 @@
     "abduction_joints_2_1_4_1_5_1": {"kp_scale": 0.5, "joint_damping_scale": 1.0},
     "command_delay": {"physics_steps": [14, 26], "seconds": [0.028, 0.052], "resample_every_steps": 250},
     "acceptance": {
-      "mcp": {"sweep_speed_table_within_15pct": 0.50, "step_t50_within_20pct": 0.50, "step_t90_within_20pct": 0.97},
-      "pip": {"sweep_speed_table_within_15pct": 0.50, "step_t50_within_20pct": 0.88, "step_t90_within_20pct": 0.91},
+      "mcp": {"sweep_speed_table_within_15pct": 0.5, "step_t50_within_20pct": 0.5, "step_t90_within_20pct": 0.97},
+      "pip": {"sweep_speed_table_within_15pct": 0.5, "step_t50_within_20pct": 0.88, "step_t90_within_20pct": 0.91},
       "thumb_rot": {"sweep_speed_table_within_15pct": 0.25, "step_t50_within_20pct": 0.59, "step_t90_within_20pct": 0.91},
       "abduction": {"sweep_speed_table_within_15pct": 0.83, "step_t50_within_20pct": [0.12, 0.17], "step_t90_within_20pct": [0.54, 0.62]}
     },
     "residual_structure": "linear PD is ~25 % slow at 1-2 deg and 30-60 % fast at 6-11 deg; symmetric speed cap 3.8 rad/s vs hardware 6.8 flex / 4.3 ext; no MJCF parameter set removes it",
     "randomised_variant_mix": {
       "name": "drive='mix' (DrvRandHist), log-uniform per env, totals vs MJCF",
-      "frictionloss": [0.015, 0.5], "flexion_damping": [0.5, 6.0], "abduction_damping": [0.5, 2.0],
-      "flexion_kp": [0.78, 1.6], "abduction_kp": [0.4, 1.1], "command_delay_s": [0.002, 0.052]
+      "frictionloss": [0.015, 0.5],
+      "flexion_damping": [0.5, 6.0],
+      "abduction_damping": [0.5, 2.0],
+      "flexion_kp": [0.78, 1.6],
+      "abduction_kp": [0.4, 1.1],
+      "command_delay_s": [0.002, 0.052]
     },
     "hardware_validation": "not yet: y-axis rig check of v85 (SysId) / v86 (DrvRandHist) / v87 (MJCF) pending (armhand-mjlab docs/09 sec 0-now8)"
   },
-
   "not_identified": {
     "armature": "step fit: x0.5-x5 of MJCF all consistent, >= x10 excluded; sweep fit cannot pin it (free motion is firmware kinematics); follower armature completely unidentifiable",
     "stall_torque": "derived (tendon groups) or guessed (thumb rot, abduction); hardware latches long before reaching it",
     "frictionloss_physical": "the x0.03-0.25 scales compensate the small-error shape gap; not a measured friction",
     "contact_parameters": "tangential 1.0 / torsional 0.003 / solref 0.02 are nominal; contact sweep: tangential saturated 0.5-1.4, solimp inert, solref time constant and torsional friction explain at most 1/3 of the real 1-s rotation decay (docs/07 sec 7k)",
     "firmware_control_law": "IMPEDANCE_GRASP law, internal interpolation/filtering: asked to vendor, no reply (armhand-mjlab docs/05)"
-  }
+  },
+  "updated_on": "2026-11-05",
+  "rate_20hz_E033R": {
+    "source": "data/DexWM-mjlab/real/E033R (2026-11-05); analysis in its analysis/ folder; scripts/real/rate20hz.py and analyze_rate20hz.py in DexWM-mjlab",
+    "conditions": "free motion, empty hand, IMPEDANCE_GRASP, palm facing the floor, arm still, other joints near 0; 2 repeats, one day, one hand. No contact: says nothing about the latch.",
+    "send_rate_decision": "the policy runs at 20 Hz and resends its target at 62.5 Hz (user, 2026-11-05)",
+    "sine_1hz_gain_phase_deg": {
+      "note": "8 deg, spread 6 deg, mean of 2 repeats; resend is one segment: 20 Hz target staircase sent at 100 Hz",
+      "l_f_joint2_2": {"sent_20hz": [0.89, -56], "resent_100hz": [0.92, -38], "sine_62_5hz": [0.92, -35]},
+      "l_f_joint2_3": {"sent_20hz": [0.95, -52], "resent_100hz": [0.91, -26], "sine_62_5hz": [0.94, -38]},
+      "l_f_joint1_1": {"sent_20hz": [0.96, -41], "resent_100hz": [0.94, -29], "sine_62_5hz": [0.98, -29]},
+      "l_f_joint2_1": {"sent_20hz": [0.22, -130], "resent_100hz": [0.2, -78], "sine_62_5hz": [0.25, -119]}
+    },
+    "not_measured": "the 20 Hz staircase resent at 62.5 Hz, the rate actually chosen",
+    "lead_clamped_speed_rad_s": {
+      "note": "target = q + clamp(target + (1/24 rad) a - q, +-lead) at 20 Hz frames, a = 1, back and forth over +-8 deg (spread +-6); median speed while moving",
+      "lead_deg": [2.0, 5.0, 8.6],
+      "l_f_joint2_2": [0.33, 0.5, 0.72],
+      "l_f_joint2_3": [0.38, 0.53, 0.71],
+      "l_f_joint1_1": [0.36, 0.61, 0.8],
+      "l_f_joint2_1": [0.12, 0.19, 0.22]
+    },
+    "speed_vs_error_rad_s": {
+      "note": "same estimator for both rates: encoder, +-1 read at 20 Hz, each rate's own best lag. Not comparable with free_motion_kinematics' 64 ms estimator",
+      "abs_error_bins_deg": ["1-2", "2-3", "3-4", "4-6", "6-8"],
+      "l_f_joint2_2": {"20hz": [0.25, 0.47, 0.61, 0.61, 0.64], "62_5hz": [0.4, 0.59, 0.68, 0.63, 0.8]},
+      "l_f_joint2_3": {"20hz": [0.31, 0.44, 0.64, 0.66, 0.71], "62_5hz": [0.36, 0.51, 0.66, 0.67, 0.71]},
+      "l_f_joint1_1": {"20hz": [0.35, 0.48, 0.44, 0.76, 0.8], "62_5hz": [0.39, 0.62, 0.69, 0.86, 0.89]},
+      "l_f_joint2_1": {"20hz": [0.08, 0.13, 0.14, 0.15, 0.17], "62_5hz": [0.08, 0.13, 0.15, 0.16, 0.16]}
+    },
+    "repeatability": "62.5 Hz index MCP matches 2026-10-25: 1 Hz gain/phase 0.92/-35 against 0.92/-36",
+    "board_faults": 0,
+    "not_explained": "the mechanism of the 20 Hz lag (firmware acting on the next frame is a guess); CAN messages 0x401-0x406 with payloads 0x55, 0x77 printed at connection only"
+  },
+  "hardware_vision_20261105": {
+    "source": "MimicMap-paper 07961e0, data/MimicMap-paper/hardware_vision_20261105/ (fits.json has every coefficient); Daheng MER2-301 + 8 mm mocap balls",
+    "priority": "independent hardware measurement; takes precedence over the vendor-table readings and the MJCF/URDF couplings below where they disagree",
+    "pip_dip": {
+      "sdk_dip_reading_is_pip": {"vision_pip_vs_sdk_slope": {"index": 0.998, "middle": 0.991}},
+      "shape": "passive DIP >= PIP, concave: local dDIP/dPIP ~1.3 at low PIP falling to ~0.74 at 50-70 deg",
+      "vendor_csv_reading": "leader column (raw Y) is PIP, follower (raw X) is DIP; the CSV header was corrected to Y=PIP,X=DIP on 2026-11-05",
+      "current_mjcf_polynomial_vs_measured_deg": {"index": {"rms": 12.18, "max": 16.61}, "middle": {"rms": 12.55, "max": 16.53}},
+      "corrected_vendor_csv_vs_measured_rms_deg": {"index": 2.27, "middle": 1.51},
+      "measured_quartic_rad_ascending": {"index": [0.011333189842725615, 1.326078487812453, 0.03435483480862504, -0.5182250500266327, 0.22004987424360495], "middle": [0.006875303773997855, 1.4511165551273464, -0.5956527004173207, 0.42526852927099923, -0.18712572115233725]},
+      "measured_domain_deg": {"index": [3.7, 70.1], "middle": [3.6, 69.7]},
+      "sparse_7_point_holdout_rms_deg": {"index": {"freudenstein": 0.524, "quartic": 0.497, "bernstein5": 0.448}, "middle": {"freudenstein": 0.269, "quartic": 0.228, "bernstein5": 0.245}},
+      "dip_zero": "anchored to the vendor zero at the 4 deg reference posture; the 2026-09-15 protractor found DIP -10 deg in the zero pose -- zero convention open"
+    },
+    "splay": {
+      "sdk_ff_spr_is_not_index_splay": "index splay ~= 0.50 x SDK; little ~= 0.94 x SDK (~0.99 extrapolated to zero gravity) -- the SDK value is closest to the LITTLE-finger splay; paper Fig.5 draws the single MPR angle sensor on the little-finger side",
+      "index_from_sdk_up_deg_ascending_fingers_down70": [-1.073491382512888, 0.4398095053052878, 0.0019379148802147763],
+      "index_from_sdk_down_deg_ascending_fingers_down70": [-0.394937773248788, 0.41181536507665695, 0.0027898599958462024],
+      "dead_zone_end_sdk_deg_up": 2.42,
+      "ring_from_index_deg_ascending": [-0.22387318362330316, 0.9846072055319148],
+      "little_from_index_deg_ascending": [-0.16632258323006288, 2.1087879080396705, -0.01680502336886154],
+      "little_from_index_rad_ascending": [-0.002902876697786917, 2.10878790803967, -0.9628569136544874],
+      "current_mjcf_little_polynomial_vs_measured_rms_deg": 0.72,
+      "hysteresis_deg": {"index": "0.7-0.85", "ring": "~1.3", "little": "1.6-1.9"},
+      "reachable": "SDK 0-30 all reachable (no hard stop); index ~13.7, ring ~13.2, little ~25.4 deg at SDK 30 from the adducted rest",
+      "gravity": "horizontal (gravity in the splay plane) lowers ring/index to 0.93; little/index unaffected"
+    },
+    "thumb_cmr_th_rot": {
+      "vision_angle_vs_sdk_slope": 1.001,
+      "nonlinearity": "repeatable +-1 deg (step ~-1.4 deg between 40 and 50 deg); per-branch residual lookup in fits.json cmr.residual_lookup_deg",
+      "leave_one_round_out_rms_deg": {"linear": 0.604, "linear+lut": 0.226},
+      "hysteresis_deg": "<=0.4 at 3-40 deg, 1.1-2.4 at 50-80 deg",
+      "reachable_sdk_max_deg": 106.0,
+      "note": "joint_command_to_feedback_fit l_f_joint1_1 (slope 1.07, offset -7.6) compares command with feedback, not with the true angle"
+    },
+    "actuator_notes": "start dead zones: PIP and CMR ~1.2 deg, splay ~2.5 deg; commanding below a mechanical rest winds up the joint PID and the finger then breaks away at 50-64 deg/s"
+  },
+  "joint_mapping_note_2026_11_05": "ff_spr reading ~ little-finger splay, index splay ~0.50 x ff_spr (not 1:1 with l_f_joint2_1); see hardware_vision_20261105.splay"
 }

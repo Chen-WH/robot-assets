@@ -1,0 +1,106 @@
+{
+ "kind": "sweep",
+ "rate_hz": 20.0,
+ "amp_deg": 8.0,
+ "repeat": 0,
+ "freqs": [
+  1.0,
+  2.0
+ ],
+ "joint": "l_f_joint2_2",
+ "dt": 0.05,
+ "operator_note": "started by the session on the operator's word, operator at the e-stop. quick run, palm orientation not stated yet",
+ "centre_rad": 0.65,
+ "joint_names": [
+  "l_f_joint1_1",
+  "l_f_joint1_2",
+  "l_f_joint1_3",
+  "l_f_joint2_1",
+  "l_f_joint2_2",
+  "l_f_joint2_3",
+  "l_f_joint3_2",
+  "l_f_joint3_3",
+  "l_f_joint4_2",
+  "l_f_joint4_3",
+  "l_f_joint5_2",
+  "l_f_joint5_3"
+ ],
+ "stamp": "20261105_143718",
+ "hold_pose_rad": [
+  0.0,
+  0.0,
+  0.00942477796076938,
+  0.007155849933176751,
+  0.65,
+  0.019024088846738195,
+  0.00942477796076938,
+  0.00942477796076938,
+  0.00942477796076938,
+  0.0,
+  0.00942477796076938,
+  0.00942477796076938
+ ],
+ "provenance": {
+  "repo": "8e9782e",
+  "armhand": "6b75d0f",
+  "pyzlg_dexhand": "fa68b5c",
+  "argv": [
+   "scripts/real/rate20hz.py",
+   "--execute",
+   "--operator-confirmed",
+   "--quick",
+   "--joints",
+   "l_f_joint2_2",
+   "--note",
+   "quick run, palm orientation not stated yet"
+  ],
+  "python": "3.11.15"
+ },
+ "delta_rad": 0.041666666666666664,
+ "segments": [
+  {
+   "freq_hz": 1.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 20,
+   "meas_start": 40,
+   "meas_stop": 160,
+   "stop": 186
+  },
+  {
+   "freq_hz": 2.0,
+   "amp_rad": 0.13962634015954636,
+   "start": 186,
+   "meas_start": 196,
+   "meas_stop": 256,
+   "stop": 272
+  }
+ ],
+ "checks": {
+  "late_share": 0.0,
+  "period_median_s": 0.04999556299299002,
+  "period_max_s": 0.050490288995206356,
+  "nan_reads": 0,
+  "other_joint_nan_reads": 0,
+  "distinct_reads": 30,
+  "problems": [],
+  "span_deg": 15.820000000000002,
+  "demod": [
+   {
+    "freq_hz": 1.0,
+    "amp_rad": 0.13962634015954636,
+    "mag": 0.8789111742025401,
+    "phase_deg": -55.48958963161736,
+    "cmd_amp_rad": 0.13962070061532847,
+    "resp_amp_rad": 0.12271419392079964
+   },
+   {
+    "freq_hz": 2.0,
+    "amp_rad": 0.13962634015954636,
+    "mag": 0.5799664027586775,
+    "phase_deg": -114.93408038319743,
+    "cmd_amp_rad": 0.1396487633884818,
+    "resp_amp_rad": 0.08099159095211549
+   }
+  ]
+ }
+}

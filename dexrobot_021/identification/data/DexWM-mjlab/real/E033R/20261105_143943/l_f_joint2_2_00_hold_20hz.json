@@ -1,0 +1,64 @@
+{
+ "kind": "hold",
+ "rate_hz": 20.0,
+ "seconds": 2.0,
+ "joint": "l_f_joint2_2",
+ "dt": 0.05,
+ "operator_note": "started by the session on the operator's word, operator at the e-stop. full run, palm orientation not stated yet",
+ "centre_rad": 0.65,
+ "joint_names": [
+  "l_f_joint1_1",
+  "l_f_joint1_2",
+  "l_f_joint1_3",
+  "l_f_joint2_1",
+  "l_f_joint2_2",
+  "l_f_joint2_3",
+  "l_f_joint3_2",
+  "l_f_joint3_3",
+  "l_f_joint4_2",
+  "l_f_joint4_3",
+  "l_f_joint5_2",
+  "l_f_joint5_3"
+ ],
+ "stamp": "20261105_143943",
+ "hold_pose_rad": [
+  0.0,
+  0.0,
+  0.00942477796076938,
+  0.005235987755982988,
+  0.65,
+  0.019024088846738195,
+  0.00942477796076938,
+  0.00942477796076938,
+  0.00942477796076938,
+  0.0,
+  0.00942477796076938,
+  0.00942477796076938
+ ],
+ "provenance": {
+  "repo": "8e9782e",
+  "armhand": "6b75d0f",
+  "pyzlg_dexhand": "fa68b5c",
+  "argv": [
+   "scripts/real/rate20hz.py",
+   "--execute",
+   "--operator-confirmed",
+   "--joints",
+   "l_f_joint2_2",
+   "--note",
+   "full run, palm orientation not stated yet"
+  ],
+  "python": "3.11.15"
+ },
+ "delta_rad": 0.041666666666666664,
+ "checks": {
+  "late_share": 0.0,
+  "period_median_s": 0.05000897595891729,
+  "period_max_s": 0.05012536299182102,
+  "nan_reads": 0,
+  "other_joint_nan_reads": 0,
+  "distinct_reads": 2,
+  "problems": [],
+  "span_deg": 0.5399999999999983
+ }
+}

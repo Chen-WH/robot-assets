@@ -1,0 +1,12 @@
+6 segments, 0 aborted, 0 failed their checks
+
+=== l_f_joint2_2
+hold: noise 0.000 deg, offset from the command -0.70 deg
+sweep  20.0 Hz 4 deg (1): lag  12 ms  speed  0.20   0.29   0.28   0.34    --     --   (bins (1, 2, 3, 4, 6, 8, 11))
+sweep  20.0 Hz 8 deg (1): lag  20 ms  speed  0.18   0.32   0.37   0.62   0.65   0.78  (bins (1, 2, 3, 4, 6, 8, 11))
+sweep  62.5 Hz 8 deg (1): lag   8 ms  speed  0.46   0.57   0.68   0.69   0.85    --   (bins (1, 2, 3, 4, 6, 8, 11))
+  gain/phase 20 Hz 4 deg r0: 1Hz 0.92/-48  2Hz 0.76/-108
+  gain/phase 20 Hz 8 deg r0: 1Hz 0.88/-55  2Hz 0.58/-115
+  gain/phase 62.5 Hz 8 deg r0: 1Hz 0.92/-35  2Hz 0.59/-81
+lead  2.0 deg a 1.0: speed median 0.35 p90 0.62 rad/s, lead median 1.46 deg, at the clamp 41%, current 0 mA, travelled 19.1 deg
+poll: not a measurement of the response, see rate20hz.py

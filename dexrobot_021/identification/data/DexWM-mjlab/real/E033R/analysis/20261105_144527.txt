@@ -1,0 +1,6 @@
+3 segments, 0 aborted, 0 failed their checks
+
+=== l_f_joint2_2
+lead  8.6 deg a 1.0: speed median 0.72 p90 1.36 rad/s, lead median 6.41 deg, at the clamp 1%, current 7 mA, travelled 28.9 deg
+lead  8.6 deg a 0.5: speed median 0.48 p90 1.04 rad/s, lead median 2.80 deg, at the clamp 0%, current 4 mA, travelled 24.6 deg
+poll: not a measurement of the response, see rate20hz.py

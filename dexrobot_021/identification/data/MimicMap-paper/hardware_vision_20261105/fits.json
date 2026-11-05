@@ -1,0 +1,667 @@
+{
+ "date": "2026-11-05",
+ "hand": "DexHand 021 left (bench)",
+ "method": "Coupling maps fitted to the 2026-11-05 vision measurements on the bench DexHand 021 (left).",
+ "conventions": {
+  "angles": "degrees unless the key ends in _rad",
+  "polynomials": "ascending powers",
+  "pip_dip_zero": "PIP from SDK at the reference posture; DIP anchored to the corrected vendor CSV",
+  "splay_zero": "rest (adducted) posture at SDK ~1.4 deg"
+ },
+ "pip_dip": {
+  "index": {
+   "trial": "hardware_runs/pipdip_vision_v1/formal_001",
+   "n_points": 87,
+   "pip_reference_deg": 4.085,
+   "dip_anchor_deg": 6.0945234108057456,
+   "domain_deg": [
+    3.655598045919385,
+    70.13016711424186
+   ],
+   "quartic_all_rad_ascending": {
+    "coefficients": [
+     0.011333189842725615,
+     1.326078487812453,
+     0.03435483480862504,
+     -0.5182250500266327,
+     0.22004987424360495
+    ],
+    "residual_rms_deg": 0.4345389342105976,
+    "residual_max_deg": 0.9720933981921228
+   },
+   "quartic_up_rad_ascending": {
+    "coefficients": [
+     0.01552235209449117,
+     1.2626620352319866,
+     0.24469832550201556,
+     -0.7729530638609226,
+     0.32108480211727275
+    ],
+    "residual_rms_deg": 0.44085112885361544
+   },
+   "quartic_down_rad_ascending": {
+    "coefficients": [
+     0.005086067961825284,
+     1.422359086629694,
+     -0.30830697149233555,
+     -0.07584269475910135,
+     0.03359315180110364
+    ],
+    "residual_rms_deg": 0.4057205495251129
+   },
+   "hysteresis_down_minus_up_deg": {
+    "mean": 0.11691694832164298,
+    "min": -0.5965911821842912,
+    "max": 0.33849980082197595
+   },
+   "current_mjcf_polynomial_vs_measured": {
+    "rms_deg": 12.177139042261775,
+    "max_deg": 16.60923565115669
+   },
+   "corrected_vendor_csv_vs_measured": {
+    "rms_deg": 2.267037079005286,
+    "max_deg": 5.011846286727774,
+    "note": "same anchor, so this is the shape error"
+   },
+   "sparse_7_point": {
+    "train_setpoints_deg": [
+     4.0,
+     10.0,
+     25.0,
+     35.0,
+     45.0,
+     60.0,
+     70.0
+    ],
+    "held_out": "all 3-repeat points (both directions)",
+    "freudenstein": {
+     "holdout_rms_deg": 0.5238805006208329,
+     "holdout_max_deg": 1.2601889249313345,
+     "holdout_mean_deg": 0.024232189890841326,
+     "fit": {
+      "parameters": [
+       -0.010000000000000002,
+       0.06400930744835602,
+       -0.05651576934400008,
+       -0.030352654460773024,
+       0.9575087733992393
+      ],
+      "training_rmse_deg": 0.5795048339767985
+     }
+    },
+    "quartic": {
+     "holdout_rms_deg": 0.49723884494307896,
+     "holdout_max_deg": 1.2722259379466132,
+     "holdout_mean_deg": 0.1548445491999723,
+     "fit": {
+      "basis": "power",
+      "coefficients": [
+       0.09925390422475683,
+       1.3740468365447074,
+       0.6764649729674364,
+       -1.8862787897521973,
+       0.9689241600330836
+      ],
+      "domain_rad": [
+       0.06380222203076413,
+       1.2240023211173707
+      ],
+      "metadata": {
+       "method": "quartic",
+       "degree": 4
+      }
+     }
+    },
+    "bernstein5": {
+     "holdout_rms_deg": 0.44802113479695305,
+     "holdout_max_deg": 1.1145564671473218,
+     "holdout_mean_deg": 0.10511217799158873,
+     "fit": {
+      "basis": "bernstein",
+      "coefficients": [
+       0.09607863625469314,
+       0.39632237910460466,
+       0.6976967015308645,
+       0.9275541010643293,
+       1.0619160445553657,
+       1.2302044796940912
+      ],
+      "domain_rad": [
+       0.06380222203076413,
+       1.2240023211173707
+      ],
+      "metadata": {
+       "method": "bernstein5",
+       "degree": 5,
+       "smoothness": 0.001,
+       "monotonic": "increasing",
+       "output_limits_rad": [
+        0.0,
+        1.5707963267948966
+       ],
+       "solver": "deterministic_active_set_enumeration",
+       "iterations": 128,
+       "converged": true,
+       "kkt_residual": 3.0531133177191805e-16
+      }
+     }
+    }
+   }
+  },
+  "middle": {
+   "trial": "hardware_runs/pipdip_vision_middle_v1/formal_001",
+   "n_points": 87,
+   "pip_reference_deg": 3.809999999999999,
+   "dip_anchor_deg": 5.695089794717786,
+   "domain_deg": [
+    3.591737558331297,
+    69.6620469777697
+   ],
+   "quartic_all_rad_ascending": {
+    "coefficients": [
+     0.006875303773997855,
+     1.4511165551273464,
+     -0.5956527004173207,
+     0.42526852927099923,
+     -0.18712572115233725
+    ],
+    "residual_rms_deg": 0.19623499056240043,
+    "residual_max_deg": 0.7070867418536785
+   },
+   "quartic_up_rad_ascending": {
+    "coefficients": [
+     0.00792021676693145,
+     1.4442344284687987,
+     -0.5938644674670034,
+     0.43182029520286935,
+     -0.18953256605024055
+    ],
+    "residual_rms_deg": 0.16436751451858156
+   },
+   "quartic_down_rad_ascending": {
+    "coefficients": [
+     0.0029670628642587933,
+     1.5001345173398968,
+     -0.7610183756054516,
+     0.6458606091403889,
+     -0.28680198644024724
+    ],
+    "residual_rms_deg": 0.20115216252468401
+   },
+   "hysteresis_down_minus_up_deg": {
+    "mean": 0.02820389836665301,
+    "min": -0.6842695716302976,
+    "max": 0.14529445025598892
+   },
+   "current_mjcf_polynomial_vs_measured": {
+    "rms_deg": 12.55486485122151,
+    "max_deg": 16.528379797305345
+   },
+   "corrected_vendor_csv_vs_measured": {
+    "rms_deg": 1.5053793358442935,
+    "max_deg": 3.7596514027792125,
+    "note": "same anchor, so this is the shape error"
+   },
+   "sparse_7_point": {
+    "train_setpoints_deg": [
+     4.0,
+     10.0,
+     25.0,
+     35.0,
+     45.0,
+     60.0,
+     70.0
+    ],
+    "held_out": "all 3-repeat points (both directions)",
+    "freudenstein": {
+     "holdout_rms_deg": 0.26945132520309234,
+     "holdout_max_deg": 1.033402491525157,
+     "holdout_mean_deg": 0.08603258473786435,
+     "fit": {
+      "parameters": [
+       -0.010000000000000009,
+       0.08446312107262156,
+       -0.06774450033559228,
+       -0.04249725320599268,
+       0.950567242627074
+      ],
+      "training_rmse_deg": 0.12702417984522243
+     }
+    },
+    "quartic": {
+     "holdout_rms_deg": 0.22802348555648033,
+     "holdout_max_deg": 0.8926937856381706,
+     "holdout_mean_deg": 0.08801489917560659,
+     "fit": {
+      "basis": "power",
+      "coefficients": [
+       0.094861477782103,
+       1.5778792580040957,
+       -0.594837862360595,
+       0.376166329020055,
+       -0.2041926794284059
+      ],
+      "domain_rad": [
+       0.06268764626042302,
+       1.2158320834410465
+      ],
+      "metadata": {
+       "method": "quartic",
+       "degree": 4
+      }
+     }
+    },
+    "bernstein5": {
+     "holdout_rms_deg": 0.24491187429702915,
+     "holdout_max_deg": 0.9053832785296352,
+     "holdout_mean_deg": 0.10711375284858807,
+     "fit": {
+      "basis": "bernstein",
+      "coefficients": [
+       0.09601296384846783,
+       0.4038455229656801,
+       0.6696059252202371,
+       0.9070902190032957,
+       1.1022977898512942,
+       1.2509312454756791
+      ],
+      "domain_rad": [
+       0.06268764626042302,
+       1.2158320834410465
+      ],
+      "metadata": {
+       "method": "bernstein5",
+       "degree": 5,
+       "smoothness": 0.001,
+       "monotonic": "increasing",
+       "output_limits_rad": [
+        0.0,
+        1.5707963267948966
+       ],
+       "solver": "deterministic_active_set_enumeration",
+       "iterations": 128,
+       "converged": true,
+       "kkt_residual": 4.440892098500626e-16
+      }
+     }
+    }
+   }
+  }
+ },
+ "splay": {
+  "down70": {
+   "trial": "hardware_runs/splay_vision_v1/down70_formal_001",
+   "n_points": 87,
+   "reference_sdk_deg": 1.4057275541795669,
+   "sdk_range_deg": [
+    1.1878947368421053,
+    29.869999999999997
+   ],
+   "index_from_sdk_up_deg_ascending": {
+    "coefficients": [
+     -1.073491382512888,
+     0.4398095053052878,
+     0.0019379148802147763
+    ],
+    "residual_rms_deg": 0.06041837478334907,
+    "sdk_domain_deg": [
+     3.6847058823529415,
+     29.869999999999997
+    ]
+   },
+   "index_from_sdk_down_deg_ascending": {
+    "coefficients": [
+     -0.394937773248788,
+     0.41181536507665695,
+     0.0027898599958462024
+    ],
+    "residual_rms_deg": 0.0610363121929102,
+    "sdk_domain_deg": [
+     4.080588235294118,
+     28.67058823529412
+    ]
+   },
+   "little_from_sdk_up_deg_ascending": {
+    "coefficients": [
+     -2.694416918167119,
+     0.9636840979300674,
+     -0.0004804359504938824
+    ],
+    "residual_rms_deg": 0.09539009492652964,
+    "sdk_domain_deg": [
+     3.6847058823529415,
+     29.869999999999997
+    ]
+   },
+   "little_from_sdk_down_deg_ascending": {
+    "coefficients": [
+     -1.2707677662941579,
+     0.9446712411645757,
+     -0.00019971251289162669
+    ],
+    "residual_rms_deg": 0.09780145739721932,
+    "sdk_domain_deg": [
+     4.080588235294118,
+     28.67058823529412
+    ]
+   },
+   "index_up_dead_zone_end_sdk_deg": 2.4151092495162043,
+   "ring_from_index_deg_ascending": {
+    "coefficients": [
+     -0.22387318362330316,
+     0.9846072055319148
+    ],
+    "residual_rms_deg": 0.27946939879713767
+   },
+   "little_from_index_deg_ascending": {
+    "coefficients": [
+     -0.16632258323006288,
+     2.1087879080396705,
+     -0.01680502336886154
+    ],
+    "residual_rms_deg": 0.1678688022927333
+   },
+   "little_from_index_rad_ascending": {
+    "coefficients": [
+     -0.002902876697786917,
+     2.10878790803967,
+     -0.9628569136544874
+    ],
+    "residual_rms_deg": 0.16786880229273343
+   },
+   "current_mjcf_little_vs_measured": {
+    "rms_deg": 0.7220461289385771,
+    "max_deg": 1.2431475267520768,
+    "note": "index and little both relative to rest = joint zero"
+   },
+   "sdk_as_index_1to1_error_deg_at_sdk_max": 16.074439498623335
+  },
+  "horizontal": {
+   "trial": "hardware_runs/splay_vision_v1/formal_002",
+   "n_points": 51,
+   "reference_sdk_deg": 4.381237064270152,
+   "sdk_range_deg": [
+    3.994444444444445,
+    16.038888888888884
+   ],
+   "index_from_sdk_up_deg_ascending": {
+    "coefficients": [
+     -1.8621017231263037,
+     0.3553232355085245,
+     0.005193498018732875
+    ],
+    "residual_rms_deg": 0.11742385425229236,
+    "sdk_domain_deg": [
+     3.994444444444445,
+     16.038888888888884
+    ]
+   },
+   "index_from_sdk_down_deg_ascending": {
+    "coefficients": [
+     -1.7795825737876927,
+     0.40961975748430923,
+     0.0034604302510740617
+    ],
+    "residual_rms_deg": 0.05322929285475407,
+    "sdk_domain_deg": [
+     4.308235294117647,
+     14.941764705882353
+    ]
+   },
+   "little_from_sdk_up_deg_ascending": {
+    "coefficients": [
+     -3.666870478382063,
+     0.6614823893270371,
+     0.01225934845552275
+    ],
+    "residual_rms_deg": 0.28566222021802895,
+    "sdk_domain_deg": [
+     3.994444444444445,
+     16.038888888888884
+    ]
+   },
+   "little_from_sdk_down_deg_ascending": {
+    "coefficients": [
+     -4.2494167626841595,
+     1.0330111915770683,
+     -0.005423577296950616
+    ],
+    "residual_rms_deg": 0.10305295617824196,
+    "sdk_domain_deg": [
+     4.308235294117647,
+     14.941764705882353
+    ]
+   },
+   "index_up_dead_zone_end_sdk_deg": 4.890944688747311,
+   "ring_from_index_deg_ascending": {
+    "coefficients": [
+     -0.10246435355306123,
+     0.9350279804592635
+    ],
+    "residual_rms_deg": 0.2529809421459503
+   },
+   "little_from_index_deg_ascending": {
+    "coefficients": [
+     -0.09193715563861932,
+     2.0979966901497087,
+     -0.02575313042793541
+    ],
+    "residual_rms_deg": 0.18787840131087036
+   },
+   "little_from_index_rad_ascending": {
+    "coefficients": [
+     -0.0016046060708123204,
+     2.097996690149708,
+     -1.4755456827706326
+    ],
+    "residual_rms_deg": 0.1878784013108704
+   },
+   "current_mjcf_little_vs_measured": {
+    "rms_deg": 0.5462222288900915,
+    "max_deg": 0.9287518175743638,
+    "note": "index and little both relative to rest = joint zero"
+   },
+   "sdk_as_index_1to1_error_deg_at_sdk_max": 10.756152224039175
+  }
+ },
+ "cmr": {
+  "trial": "hardware_runs/cmr_vision_v1/formal_001",
+  "n_points": 63,
+  "zero": "vision angle 0 = rest posture at the lowest setpoint (3 deg)",
+  "linear_deg": {
+   "slope": 1.0010429695191136,
+   "intercept_deg": -2.5738549739774648,
+   "residual_sd_deg": 0.6022107223562659,
+   "residual_max_deg": 1.3010497090902575
+  },
+  "residual_lookup_deg": {
+   "up": [
+    {
+     "sdk_deg": 3.1459999999999995,
+     "residual_deg": -0.575426208129676,
+     "sd_deg": 0.2718117324527717,
+     "n": 3
+    },
+    {
+     "sdk_deg": 9.710666666666667,
+     "residual_deg": 0.08729994751322619,
+     "sd_deg": 0.04666999319650906,
+     "n": 3
+    },
+    {
+     "sdk_deg": 19.772666666666666,
+     "residual_deg": -0.05160676294455987,
+     "sd_deg": 0.009719841210470672,
+     "n": 3
+    },
+    {
+     "sdk_deg": 29.646666666666665,
+     "residual_deg": 0.9539938563739673,
+     "sd_deg": 0.046980052513703165,
+     "n": 3
+    },
+    {
+     "sdk_deg": 39.900000000000006,
+     "residual_deg": 0.6061118837613696,
+     "sd_deg": 0.21421971069831522,
+     "n": 3
+    },
+    {
+     "sdk_deg": 49.577999999999996,
+     "residual_deg": -0.7986860942253079,
+     "sd_deg": 0.18666743564108812,
+     "n": 3
+    },
+    {
+     "sdk_deg": 59.63066666666666,
+     "residual_deg": -0.5382389429039852,
+     "sd_deg": 0.2207884599902525,
+     "n": 3
+    },
+    {
+     "sdk_deg": 69.63455555555555,
+     "residual_deg": -0.4023076901167523,
+     "sd_deg": 0.18958167837249526,
+     "n": 3
+    },
+    {
+     "sdk_deg": 79.612,
+     "residual_deg": -0.3577884913454928,
+     "sd_deg": 0.07077059195925517,
+     "n": 3
+    },
+    {
+     "sdk_deg": 89.858,
+     "residual_deg": 0.03285697162073594,
+     "sd_deg": 0.022390216211361103,
+     "n": 3
+    },
+    {
+     "sdk_deg": 99.56,
+     "residual_deg": -0.3181143327685305,
+     "sd_deg": 0.1378363196797691,
+     "n": 3
+    }
+   ],
+   "down": [
+    {
+     "sdk_deg": 3.336,
+     "residual_deg": -0.7963671869717067,
+     "sd_deg": 0.044846505307166655,
+     "n": 3
+    },
+    {
+     "sdk_deg": 10.365333333333334,
+     "residual_deg": -0.43383111640688554,
+     "sd_deg": 0.038514822908878844,
+     "n": 3
+    },
+    {
+     "sdk_deg": 20.212666666666667,
+     "residual_deg": -0.16672429375702436,
+     "sd_deg": 0.037557377818199886,
+     "n": 3
+    },
+    {
+     "sdk_deg": 30.396,
+     "residual_deg": 0.46823837989419914,
+     "sd_deg": 0.024624937709566846,
+     "n": 3
+    },
+    {
+     "sdk_deg": 40.367333333333335,
+     "residual_deg": 0.5491535333093106,
+     "sd_deg": 0.08484051427950479,
+     "n": 3
+    },
+    {
+     "sdk_deg": 50.29911111111111,
+     "residual_deg": 0.7467091984907531,
+     "sd_deg": 0.1045698851879061,
+     "n": 3
+    },
+    {
+     "sdk_deg": 60.291333333333334,
+     "residual_deg": 1.1646826444694842,
+     "sd_deg": 0.10046327773705592,
+     "n": 3
+    },
+    {
+     "sdk_deg": 70.00055555555555,
+     "residual_deg": 0.6339956002063806,
+     "sd_deg": 0.39762315161741624,
+     "n": 3
+    },
+    {
+     "sdk_deg": 80.48866666666667,
+     "residual_deg": -0.09431431119902811,
+     "sd_deg": 0.03673833750965592,
+     "n": 3
+    },
+    {
+     "sdk_deg": 90.194,
+     "residual_deg": -0.7096365848705043,
+     "sd_deg": 0.1272696775298161,
+     "n": 3
+    }
+   ]
+  },
+  "leave_one_round_out_rms_deg": {
+   "linear": 0.6040806801646715,
+   "linear+lut": 0.22622893868303975
+  },
+  "axis_refinement_vs_model_deg": 2.0581567587434946,
+  "ball_disagreement_deg": {
+   "rms": 0.0669742130443717,
+   "max": 0.11886534391248915
+  },
+  "repeatability_sd_deg": {
+   "median": 0.14064199113924428,
+   "max": 0.47944215228313564
+  },
+  "hysteresis": [
+   {
+    "setpoint_deg": 3.0,
+    "down_minus_up_deg": -0.030742814633399007
+   },
+   {
+    "setpoint_deg": 10.0,
+    "down_minus_up_deg": 0.1342184001250688
+   },
+   {
+    "setpoint_deg": 20.0,
+    "down_minus_up_deg": 0.3253413757759418
+   },
+   {
+    "setpoint_deg": 30.0,
+    "down_minus_up_deg": 0.2643593886798925
+   },
+   {
+    "setpoint_deg": 40.0,
+    "down_minus_up_deg": 0.4108623973032124
+   },
+   {
+    "setpoint_deg": 50.0,
+    "down_minus_up_deg": 2.267258500735956
+   },
+   {
+    "setpoint_deg": 60.0,
+    "down_minus_up_deg": 2.3642773092357743
+   },
+   {
+    "setpoint_deg": 70.0,
+    "down_minus_up_deg": 1.4026850171671157
+   },
+   {
+    "setpoint_deg": 80.0,
+    "down_minus_up_deg": 1.1410551834248963
+   },
+   {
+    "setpoint_deg": 90.0,
+    "down_minus_up_deg": -0.40614311873281395
+   }
+  ],
+  "reachable_sdk_max_deg": 106.0,
+  "reachable_note": "probe_002: thumb stalls at SDK ~106 deg (URDF limit 126 deg)"
+ }
+}

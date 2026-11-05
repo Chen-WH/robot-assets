@@ -1,15 +1,22 @@
 # DexHand 021（左手）辨识结果汇总
 
-本目录汇总 armhand-mjlab、MimicMap-paper、SpinScope-paper 三个项目里对**实验台上这只左手 DexHand 021**做过的辨识和标定，供之后的真机实验直接取用，不必再回各项目翻找。
+本目录汇总 armhand-mjlab、MimicMap-paper、SpinScope-paper、DexWM-mjlab 四个项目里对**实验台上这只左手 DexHand 021**做过的辨识和标定，供之后的真机实验直接取用，不必再回各项目翻找。
 
 - 机器可读的数值：[`dexrobot021_left_identification.json`](dexrobot021_left_identification.json)
 - 拷过来的原始数据和分析输出：`data/`。每个文件的来源仓库、原路径、提交号和 sha256 见 [`MANIFEST.json`](MANIFEST.json)
 - 厂商给的耦合原始表就在上一级目录：`../末端指节映射关系.csv`、`../021_DIP_PIP_分指对应角度完整.xlsx`。耦合拟合以 MimicMap-paper 的结果为准（`data/MimicMap-paper/coupling_representative_models.json`，见第 6 节）
 - 臂–手安装、外部相机、桌面的标定不在这里，在 `../../scene/calibration/`（MimicMap-paper 维护）
 
-汇总日期 2026-11-04。来源提交：armhand-mjlab `6b75d0f`，MimicMap-paper `4e06e21`。SpinScope-paper 里的辨识内容（`results/coupling_study_record.md`、`results/armfit_2026-10-22/`）都是从 armhand-mjlab 原样复制来的，没有独立的辨识。
+汇总日期 2026-11-04；2026-11-05 补 20 Hz 实验（第 3.4 节）和真机视觉标定（第 10 节）。来源提交：armhand-mjlab `6b75d0f`，MimicMap-paper `4e06e21`（视觉标定为 `07961e0`，分支 `hardware-vision-calibration-20261105`），DexWM-mjlab `3f6b6eb`。SpinScope-paper 里的辨识内容（`results/coupling_study_record.md`、`results/armfit_2026-10-22/`）都是从 armhand-mjlab 原样复制来的，没有独立的辨识。
 
 > **用之前先看第 8 节「没有辨识出来的量」。** 这里很多数是在特定条件下拟合出来的，或者只是推导值、猜测值。表里都标了依据。
+>
+> **2026-11-05 的真机视觉实测（第 10 节）与本页旧结论有冲突时，以第 10 节为准**：
+> - PIP→DIP 实际是 DIP ≥ PIP，第 6 节里 MJCF/URDF 的耦合方向是反的；
+> - SDK `ff_spr` 读数约等于小指侧摆角，食指侧摆只有读数的约 0.5 倍；
+> - 拇指 CMR 的比例是准确的，但有 ±1° 的非线性。
+>
+> 资产（MJCF/URDF）尚未按这些结论修改。
 
 ---
 
@@ -19,7 +26,7 @@
 |---|---|---|
 | `l_f_joint1_1` | `th_rot` | 拇指旋转（CMR），蜗杆直驱 |
 | `l_f_joint1_2` / `1_3` | `th_mcp` / `th_dip` | 拇指 MCP / MPP |
-| `l_f_joint2_1` | `ff_spr` | 四指外展，滚珠丝杠 + 曲柄连杆；`4_1`、`5_1` 跟随 |
+| `l_f_joint2_1` | `ff_spr` | 四指外展，滚珠丝杠 + 曲柄连杆；`4_1`、`5_1` 跟随。**实测：SDK 读数约等于小指侧摆，食指约为读数的 0.50 倍，并非 1:1**（第 10 节） |
 | `l_f_joint{2..5}_2` | `{ff,mf,rf,lf}_mcp` | MCP 屈曲，绳驱 |
 | `l_f_joint{2..5}_3` | `{ff,mf,rf,lf}_dip` | **PIP**，绳驱；DIP（`*_4`）由连杆跟随 |
 
@@ -29,7 +36,7 @@
 
 ### 命令–反馈静态偏置（`data/armhand-mjlab/calib/joint_verification.json`）
 
-空手，每个关节 3 个设定点，拟合 `实测 = slope × 命令 + offset`：
+空手，每个关节 3 个设定点，拟合 `实测 = slope × 命令 + offset`。**这里的「实测」是 SDK 反馈读数，不是外部测得的真实关节角**；读数与真实角的关系见第 10 节：
 
 | 关节 | slope | offset (°) | 最大误差 (°) |
 |---|---|---|---|
@@ -50,7 +57,7 @@
 | 量 | 值 | 来源 |
 |---|---|---|
 | 控制频率 | 62.5 Hz（16 ms） | 各项目统一 |
-| 关节读数量化 | 0.09°（最小非零变化；保持时 73 % 的读数不变，读数呈阶梯） | armhand `deploy/hand.py` |
+| 关节读数量化 | 0.09°（最小非零变化；保持时 73 % 的读数不变，读数呈阶梯）。**因关节而异**：食指 MCP、PIP 约 0.54°，拇指旋转、外展约 0.09–0.1°，其余 8 个关节没有查。算速度要用电机编码器（食指 MCP 上 1.48 mrad 一格） | armhand `deploy/hand.py`；分关节的数来自 DexWM-mjlab E033R |
 | 关节读数相对电机编码器的滞后 | 约 6 ms（空载时幅值比为 1，相位差随频率线性增长） | 扫频，docs/01 §3.2 |
 | 命令滞后 | **16–28 ms**（MCP 24、PIP 20、拇指旋转 16、外展 28 ms） | 扫频，取使速度最接近误差的单值函数的滞后 |
 | 阶跃起步死区时间 | 约 40–60 ms，比扫频相位给出的更长 | 大阶跃，docs/01 §3.2 |
@@ -59,6 +66,7 @@
 | SDK 侧滤波 | `move_joints` 直接下发；150 Hz、α 0.2 的滤波只在 SDK 的 ROS 示例里。固件内部有没有滤波未知 | docs/01 §3.1 补充 |
 | 指尖触觉 `touch[*].normal_force` | 实际接触力 5.3 N 时读数为 0.00，未标定前不能当力计用 | docs/04 #48 |
 | rpm 反馈 | 饱和在约 32 400，不可用 | docs/04 #47 |
+| 不带角度的 `move_joints` | **不是保持目标**。在两个目标之间穿插这种帧时，8° 误差下电流 0 mA，1 Hz 正弦增益只有 0.04–0.11。不能用来轮询读数 | DexWM-mjlab E033R |
 
 `HALL_POSITION` 不动；`SPEED`、`CURRENT` 模式下电机不被驱动；`PROTECT_HALL_POSITION` 跳了 5.5°，并且六块板同时报温度高。都不要用。
 
@@ -106,6 +114,32 @@
 - 运动电流：屈曲 80–137 mA，伸展 60–80 mA；保持时为 0（蜗杆自锁）。
 - 外展比其他通道慢约 5 倍，它的传动在机械上与绳驱通道不同。
 
+### 3.4 20 Hz 发送（DexWM-mjlab E033R，2026-11-05，`data/DexWM-mjlab/real/E033R/`）
+
+自由运动，手里没东西，`IMPEDANCE_GRASP`，**掌心朝下**，其他关节在 0° 附近，2 轮。没有接触，不说明锁板。
+
+**同样的 20 Hz 目标阶梯，只改发送频率**（1 Hz，8°，外展 6°；增益 / 相位）：
+
+| 关节 | 20 Hz 发送 | 100 Hz 重发同一目标（各 1 段） | 62.5 Hz 连续正弦 |
+|---|---|---|---|
+| 食指 MCP | 0.89 / −56° | 0.92 / −38° | 0.92 / −35° |
+| 食指 PIP | 0.95 / −52° | 0.91 / −26° | 0.94 / −38° |
+| 拇指旋转 | 0.96 / −41° | 0.94 / −29° | 0.98 / −29° |
+| 外展 | 0.22 / −130° | 0.20 / −78° | 0.25 / −119° |
+
+- 只发 20 Hz 帧，1 Hz 下相位额外落后约 20°（约 50 ms）。同样的目标重发就没有这部分。机理（比如固件要等下一帧）是推测。
+- **2026-11-05 决定：策略 20 Hz，发送 62.5 Hz。“20 Hz 目标用 62.5 Hz 重发”本身没有测过。**
+
+**任务动作解码下的速度**：目标 = q + clamp(目标 + a/24 rad − q, ±限幅)，20 Hz 发送，a = 1，来回 ±8°（外展 ±6°），运动时的中位速度（rad/s）：
+
+| 限幅 | MCP | PIP | 拇指旋转 | 外展 |
+|---|---|---|---|---|
+| 2° | 0.33 | 0.38 | 0.36 | 0.12 |
+| 5° | 0.50 | 0.53 | 0.61 | 0.19 |
+| 8.6° | 0.72 | 0.71 | 0.80 | 0.22 |
+
+误差和速度的对比见 JSON 的 `rate_20hz_E033R`，它用 ±1 读（100 ms）估计，**不能和第 3.1 节的 64 ms 估计直接比**。同一天 62.5 Hz 的食指 MCP 和 2026-10-25 一致（1 Hz：0.92 / −35° 对 0.92 / −36°）。
+
 ---
 
 ## 4. 传动柔性（只在带载时可见）
@@ -136,6 +170,8 @@
 
 ### PIP → DIP（`*_3` → `*_4`）
 
+> **2026-11-05 实测推翻了下面的方向**：被动 DIP ≥ PIP。厂商 CSV 的 leader 列（原表头 Y）是 PIP，follower 列（X）是 DIP，表头已改为 `Y=PIP, X=DIP`。下面的 MJCF 多项式和 URDF mimic 都是 DIP < PIP，与实测相差 RMS 约 12°、最大约 16.6°。实测拟合见第 10 节。下面的旧内容保留作记录。
+
 - **参考数据以 `../末端指节映射关系.csv` 为准**：厂商用外部动捕拟合单根手指得到，各指可互换。`../021_DIP_PIP_分指对应角度完整.xlsx` 第一张表的 C/G 两列**不是**同时测得的 PIP–DIP 角度对，不要用它当 PIP–DIP 数据（MimicMap-paper，2026-10-29 用户确认）。
 - MJCF 现用多项式（弧度，升幂）：`q4 = 0.0001 + 0.6446 q3 + 0.2340 q3² − 0.0631 q3³ + 0.0359 q3⁴`，与 CSV 的 RMSE 为 0.06°。
 - URDF 线性 mimic：`q4 = 0.9023 q3 − 0.0410`。
@@ -143,6 +179,8 @@
 - Freudenstein 四杆前端（`data/MimicMap-paper/pip_dip_freudenstein_calibration.json`）：用 7 个点拟合，留出误差约 3e-6°。得到的杆长只是等效参数化，不是真实尺寸；高阶导数对噪声敏感。
 
 ### 外展（`2_1` → `4_1`、`5_1`）
+
+> 2026-11-05 实测：无名指与食指 1:1（0.99）；小指（食指）与厂商曲线相差 RMS 0.22°，与下面的 MJCF 二次式相差 RMS 0.72°，这部分可以继续用。**问题在 SDK→食指这一步**：`ff_spr` 读数不是 `2_1` 关节角（第 10 节）。
 
 - 无名指：`q4_1 = q2_1`，这是规定的恒等关系。
 - 小指：参考数据是 Excel 第二张表（食指/无名指外展对小指外展），用户确认这张表可靠。**以 MimicMap 的拟合为准**（`data/MimicMap-paper/coupling_representative_models.json` 中的 `little_splay_from_index_splay__*`，单值区间 [0.002, 0.348] rad）：约束五次 Bernstein 留出 RMSE 0.020°，无约束四次多项式 0.0039°，仿射 0.60°。
@@ -224,7 +262,47 @@
 | `armhand-mjlab/analysis/armfit_lag2.*` | 阶跃数据上电枢惯量 × kp × 摩擦的网格拟合 |
 | `MimicMap-paper/coupling_*` | PIP–DIP、小指外展的代表性拟合、指标、来源记录 |
 | `MimicMap-paper/pip_dip_freudenstein_calibration.json` | Freudenstein 四杆拟合 |
+| `MimicMap-paper/hardware_vision_20261105/` | 2026-11-05 真机视觉标定（第 10 节）：`fits.json` 是全部拟合系数，`*_points.csv` 是逐点实测数据，`findings.zh-CN.md` 是结论和受影响的代码清单，`daheng_fit_rotation.json` 是当时大恒相机的朝向 |
+| `DexWM-mjlab/real/E033R/` | 2026-11-05 的 20 Hz 实验（第 3.4 节）：每次运行一个目录，`analysis/` 是分析输出。掌心朝向以 `OPERATOR_NOTE.json` 为准。`*_poll_*` 段的电机被不带角度的帧停了，不是响应数据；`*_ABORTED` 是我设的越界边界太紧造成的中止 |
 
-复现脚本留在原项目：armhand-mjlab 的 `scripts/deploy/{sysid,noload,modesweep,ftpress,verify_hand}.py`、`scripts/analysis/{sweepfit,stepcheck,armfit,noloadfit}.py`，MimicMap-paper 的 `experiments/wp1_sparse_calibration/`。
+复现脚本留在原项目：armhand-mjlab 的 `scripts/deploy/{sysid,noload,modesweep,ftpress,verify_hand}.py`、`scripts/analysis/{sweepfit,stepcheck,armfit,noloadfit}.py`，MimicMap-paper 的 `experiments/wp1_sparse_calibration/`，DexWM-mjlab 的 `scripts/real/{rate20hz,analyze_rate20hz}.py`。
 
 **更新约定**：原项目有了新的辨识结果，就在这里补数据，更新 JSON 和本页，并在 `MANIFEST.json` 里记录来源提交。原始数据只增不改。
+
+---
+
+## 10. 2026-11-05 真机视觉标定（MimicMap-paper `07961e0`）
+
+方法：用大恒 MER2-301 相机，每个指节贴一个 8 mm 动捕球，每个点用视觉判稳后采 10 帧，每项实验做 3 轮往返。相机朝向由 UR 纯平移的消失点标定，精度 0.05°；被测平面相对像面倾斜约 2.4°，带来的角度误差约 0.03°。全部系数在 `data/MimicMap-paper/hardware_vision_20261105/fits.json`。
+
+### 10.1 PIP → DIP（食指、中指）
+
+| | 食指 | 中指 |
+|---|---|---|
+| 视觉 PIP / SDK `*_dip` 读数的斜率 | 0.998 | 0.991 |
+| 当前 MJCF 多项式与实测的偏差（RMS / 最大） | 12.2° / 16.6° | 12.6° / 16.5° |
+| 修正读法后的厂商 CSV 与实测（RMS） | 2.27° | 1.51° |
+| 全部点四次多项式残差（主要是迟滞） | 0.44° | 0.20° |
+| 7 点稀疏拟合留出 RMS（Freudenstein / 四次 / Bernstein-5） | 0.52 / 0.50 / 0.45° | 0.27 / 0.23 / 0.25° |
+
+- DIP 是 PIP 的上凸函数，局部斜率从低角度的约 1.3 降到 50–70° 的约 0.74。PIP 超过 55° 后，实测 DIP 比厂商曲线低 2–5°；食指与中指相差约 2°。
+- 拟合系数在 JSON 的 `hardware_vision_20261105.pip_dip.measured_quartic_rad_ascending`（弧度，升幂，系数作用于原始角度，没有归一化），有效范围约为 PIP 4–70°。
+- DIP 的绝对零位沿用厂商零位。第 1 节量角器测得零位姿态下 DIP 为 −10°，零位约定尚未统一。
+
+### 10.2 四指侧摆（`ff_spr`）
+
+- 测了两种姿态：水平（重力落在侧摆平面内）和手指朝下 70°（重力力矩降为 0.34 倍）。SDK 0–30° 全程可达，没有碰到机械限位。SDK 30° 时，相对并拢静止位，食指 13.7°、无名指 13.2°、小指 25.4°。
+- **食指 ≈ 0.50 × SDK，小指 ≈ 0.94 × SDK（外推到零重力约 0.99）。** 论文 Fig. 5 中，外展模块唯一的角度传感器画在小指一侧。空程段里读数会跳而手指不动，说明传感器在驱动侧，不在手指关节上。
+- 上行时 SDK 约 2.4–2.8° 以下是空程。迟滞：食指 0.7–0.85°，无名指约 1.3°，小指 1.6–1.9°。
+- 无名指 = 0.985 × 食指；小指（食指）用二次曲线，残差 0.17°。SDK→食指的标定曲线分上行和下行两条，见 `fits.json` 的 `splay.down70`。
+
+### 10.3 拇指 CMR（`th_rot`）
+
+- 视觉转角 / SDK 读数的斜率为 1.001，比例准确。存在可重复的约 ±1° 非线性：40–50° 之间有约 −1.4° 的台阶。用上行、下行两张残差查找表修正后，留一轮交叉检验的误差 RMS 从 0.60° 降到 0.23°。
+- 迟滞：3–40° 时 ≤0.4°，50–80° 时 1.1–2.4°。MCP 和 PIP 都为 0 时，SDK 约 106° 拇指停住（URDF 上限 126°）。
+
+### 10.4 执行器行为（标定时观察到的）
+
+- 起步死区：PIP 和 CMR 约 1.2°，侧摆约 2.5°。
+- 指令低于机械静止角时，PID 积分饱和，手指会以 50–64°/s 冲出去。最低设定点要放在静止角之上。
+

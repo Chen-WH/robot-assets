@@ -1,0 +1,18 @@
+12 segments, 1 aborted, 0 failed their checks
+  aborted: l_f_joint2_2_11_lead_20hz_lead8.6_a1_ABORTED.json frame 99: -14.3 deg from the centre
+
+=== l_f_joint2_2
+hold: noise 0.084 deg, offset from the command -0.70 deg
+sweep  20.0 Hz 4 deg (2): lag  56 ms  speed  0.26   0.33   0.34   0.57    --     --   (bins (1, 2, 3, 4, 6, 8, 11))
+sweep  20.0 Hz 8 deg (2): lag  52 ms  speed  0.25   0.47   0.61   0.61   0.64   0.78  (bins (1, 2, 3, 4, 6, 8, 11))
+sweep  62.5 Hz 8 deg (2): lag  20 ms  speed  0.40   0.59   0.68   0.63   0.80   0.76  (bins (1, 2, 3, 4, 6, 8, 11))
+  gain/phase 20 Hz 4 deg r0: 0.5Hz 0.95/-22  1Hz 0.93/-45  2Hz 0.74/-100  3Hz 0.54/-142  4Hz 0.28/-167
+  gain/phase 20 Hz 8 deg r0: 0.5Hz 0.98/-22  1Hz 0.88/-55  2Hz 0.57/-122  3Hz 0.35/-147  4Hz 0.23/-179
+  gain/phase 62.5 Hz 8 deg r0: 0.5Hz 0.99/-15  1Hz 0.91/-35  2Hz 0.59/-81  3Hz 0.37/-109  4Hz 0.30/-124
+  gain/phase 20 Hz 4 deg r1: 0.5Hz 0.97/-23  1Hz 0.90/-44  2Hz 0.75/-109  3Hz 0.52/-131  4Hz 0.30/-173
+  gain/phase 20 Hz 8 deg r1: 0.5Hz 0.97/-24  1Hz 0.90/-57  2Hz 0.57/-118  3Hz 0.34/-145  4Hz 0.22/+179
+  gain/phase 62.5 Hz 8 deg r1: 0.5Hz 0.98/-16  1Hz 0.92/-34  2Hz 0.59/-81  3Hz 0.38/-105  4Hz 0.28/-127
+lead  2.0 deg a 1.0: speed median 0.33 p90 0.51 rad/s, lead median 1.46 deg, at the clamp 42%, current 0 mA, travelled 18.5 deg
+lead  2.0 deg a 0.5: speed median 0.33 p90 0.50 rad/s, lead median 1.45 deg, at the clamp 30%, current 0 mA, travelled 18.0 deg
+lead  5.0 deg a 1.0: speed median 0.50 p90 1.03 rad/s, lead median 3.37 deg, at the clamp 18%, current 5 mA, travelled 23.5 deg
+lead  5.0 deg a 0.5: speed median 0.47 p90 0.97 rad/s, lead median 2.83 deg, at the clamp 0%, current 3 mA, travelled 21.8 deg

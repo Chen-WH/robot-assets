@@ -1,0 +1,106 @@
+{
+ "l_f_joint2_1": {
+  "hold_noise_deg": 0.3728173145120813,
+  "hold_offset_deg": -0.10732472209317084,
+  "speed": {
+   "20hz_3deg": {
+    "lag_s": 0.056,
+    "by_error_rad_s": [
+     0.07526588943418282,
+     0.09248414654159356,
+     0.10562811465252288,
+     null,
+     null,
+     null
+    ],
+    "records": 2
+   },
+   "20hz_6deg": {
+    "lag_s": 0.052000000000000005,
+    "by_error_rad_s": [
+     0.07768479561618334,
+     0.13031706452389352,
+     0.14376361816527697,
+     0.1485590629427695,
+     0.17057450600416876,
+     null
+    ],
+    "records": 2
+   },
+   "62.5hz_6deg": {
+    "lag_s": 0.024,
+    "by_error_rad_s": [
+     0.07729257432365517,
+     0.13142304672405797,
+     0.1470835369803871,
+     0.15782978225585673,
+     0.15568908404796747,
+     null
+    ],
+    "records": 2
+   }
+  },
+  "lead": [
+   {
+    "lead_deg": 2.0,
+    "action": 1.0,
+    "speed_median": 0.12307957766826273,
+    "speed_p90": 0.20180719616951487,
+    "lead_median_deg": 1.894999999999999,
+    "at_clamp_share": 0.475,
+    "current_mA_median": 16.0,
+    "span_deg": 12.870000000000001
+   },
+   {
+    "lead_deg": 2.0,
+    "action": 0.5,
+    "speed_median": 0.12512035909687536,
+    "speed_p90": 0.18313144135989332,
+    "lead_median_deg": 1.7999999999999994,
+    "at_clamp_share": 0.425,
+    "current_mA_median": 11.5,
+    "span_deg": 13.700000000000001
+   },
+   {
+    "lead_deg": 5.0,
+    "action": 1.0,
+    "speed_median": 0.1920027665197529,
+    "speed_p90": 0.36126714255831643,
+    "lead_median_deg": 4.329999999999999,
+    "at_clamp_share": 0.31666666666666665,
+    "current_mA_median": 23.0,
+    "span_deg": 13.8
+   },
+   {
+    "lead_deg": 5.0,
+    "action": 0.5,
+    "speed_median": 0.19214067416295352,
+    "speed_p90": 0.3530701063267089,
+    "lead_median_deg": 4.070000000000001,
+    "at_clamp_share": 0.20833333333333334,
+    "current_mA_median": 22.5,
+    "span_deg": 14.11
+   },
+   {
+    "lead_deg": 8.6,
+    "action": 1.0,
+    "speed_median": 0.22144654904595487,
+    "speed_p90": 0.354547349509849,
+    "lead_median_deg": 6.358661497474472,
+    "at_clamp_share": 0.23333333333333334,
+    "current_mA_median": 26.0,
+    "span_deg": 13.9
+   },
+   {
+    "lead_deg": 8.6,
+    "action": 0.5,
+    "speed_median": 0.21477559717437697,
+    "speed_p90": 0.38983287552912577,
+    "lead_median_deg": 5.397324146378431,
+    "at_clamp_share": 0.075,
+    "current_mA_median": 25.0,
+    "span_deg": 13.59
+   }
+  ]
+ }
+}
