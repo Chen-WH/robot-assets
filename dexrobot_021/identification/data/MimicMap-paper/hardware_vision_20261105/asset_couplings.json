@@ -1,0 +1,131 @@
+{
+ "source": "MimicMap-paper results/wp1_hardware_vision_v1 (2026-11-05 vision calibration)",
+ "pip_dip": {
+  "index": {
+   "polycoef": [
+    0.0,
+    1.4375985226502248,
+    -0.28260349233866655,
+    -0.1759146172341197,
+    0.09536371798097953
+   ],
+   "residual_rms_deg": 0.44471207067742763,
+   "residual_max_deg": 1.030984298527076,
+   "measured_pip_domain_deg": [
+    3.655598045919385,
+    70.13016711424186
+   ],
+   "monotone_on_0_to_pip_upper": true,
+   "dip_at_pip_upper_rad": 1.2771620782550606,
+   "urdf_mimic": {
+    "multiplier": 0.9703504957666508,
+    "offset": 0.10212699782463434,
+    "max_deviation_from_polynomial_deg": 5.851445949693288
+   }
+  },
+  "middle": {
+   "polycoef": [
+    0.0,
+    1.52075078894567,
+    -0.7968500379234322,
+    0.6452322806907124,
+    -0.26805415396418225
+   ],
+   "residual_rms_deg": 0.20518544661195348,
+   "residual_max_deg": 0.7183236914641176,
+   "measured_pip_domain_deg": [
+    3.591737558331297,
+    69.6620469777697
+   ],
+   "monotone_on_0_to_pip_upper": true,
+   "dip_at_pip_upper_rad": 1.2822853130791647,
+   "urdf_mimic": {
+    "multiplier": 0.9950464625401689,
+    "offset": 0.09384145294824017,
+    "max_deviation_from_polynomial_deg": 6.022734166128364
+   }
+  },
+  "mean": {
+   "polycoef": [
+    0.0,
+    1.4791746557979475,
+    -0.5397267651310493,
+    0.23465883172829632,
+    -0.08634521799160136
+   ],
+   "note": "ring, little, thumb (not measured)",
+   "monotone_on_0_to_pip_upper": true,
+   "dip_at_pip_upper_rad": 1.2797236956671127,
+   "urdf_mimic": {
+    "multiplier": 0.9826984791534101,
+    "offset": 0.09798422538643728,
+    "max_deviation_from_polynomial_deg": 5.614082573501474
+   }
+  },
+  "finger_assignment": {
+   "joint1_4_from_joint1_3": "mean",
+   "joint2_4_from_joint2_3": "index",
+   "joint3_4_from_joint3_3": "middle",
+   "joint4_4_from_joint4_3": "mean",
+   "joint5_4_from_joint5_3": "mean"
+  }
+ },
+ "splay": {
+  "ring_from_index": {
+   "polycoef": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "urdf_mimic": {
+    "multiplier": 1.0,
+    "offset": 0.0
+   },
+   "note": "measured 0.985-0.99, ~1.0 extrapolated to zero gravity"
+  },
+  "little_from_index": {
+   "polycoef": [
+    0.0,
+    2.0615810497089067,
+    -0.8031417324819825,
+    0.0,
+    0.0
+   ],
+   "residual_rms_deg": 0.17986274661012044,
+   "urdf_mimic": {
+    "multiplier": 1.868827033913231,
+    "offset": 0.007690836920970366,
+    "max_deviation_from_polynomial_deg": 0.4406524964949924
+   },
+   "measured_index_domain_deg": [
+    -0.06659880357123404,
+    13.791102435489377
+   ]
+  }
+ },
+ "limits_rad": {
+  "joint2_1": [
+   0.0,
+   0.24
+  ],
+  "joint4_1": [
+   0.0,
+   0.24
+  ],
+  "joint5_1": [
+   0.0,
+   0.454
+  ],
+  "joint1_1": [
+   0.0,
+   1.85
+  ],
+  "joint_4_dip": [
+   null,
+   1.29
+  ],
+  "note": "joint_4_dip keeps its lower limit; MCP, PIP (1.3), thumb MCP/PIP unchanged (not measured or already consistent)"
+ }
+}

@@ -167,7 +167,7 @@
         "note": "seven CSV points; link lengths are an equivalent parameterisation, not identified real dimensions; high-order derivatives noise-sensitive"
       },
       "domain_rad": [0.000305, 1.51287],
-      "WARNING_2026_11_05": "Hardware vision measurement (hardware_vision_20261105) shows DIP >= PIP; the mjcf_polynomial and linear_mimic_urdf below are INVERTED (12 deg RMS off). Not changed in the assets yet."
+      "WARNING_2026_11_05": "Assets UPDATED 2026-11-05 to the hardware vision calibration (see hardware_vision_20261105.assets_applied); mjcf_polynomial / linear_mimic_urdf below are the OLD, inverted values kept for the record."
     },
     "abduction": {
       "ring": {"follower": "l_f_joint4_1", "leader": "l_f_joint2_1", "polycoef_ascending": [0, 1, 0, 0, 0], "source": "prescribed identity"},
@@ -301,7 +301,28 @@
       "reachable_sdk_max_deg": 106.0,
       "note": "joint_command_to_feedback_fit l_f_joint1_1 (slope 1.07, offset -7.6) compares command with feedback, not with the true angle"
     },
-    "actuator_notes": "start dead zones: PIP and CMR ~1.2 deg, splay ~2.5 deg; commanding below a mechanical rest winds up the joint PID and the finger then breaks away at 50-64 deg/s"
+    "actuator_notes": "start dead zones: PIP and CMR ~1.2 deg, splay ~2.5 deg; commanding below a mechanical rest winds up the joint PID and the finger then breaks away at 50-64 deg/s",
+    "assets_applied": {
+      "tool": "../tools/apply_hand_calibration.py",
+      "coefficients": "data/MimicMap-paper/hardware_vision_20261105/asset_couplings.json",
+      "sdk_calibration": "sdk_joint_calibration_left.json",
+      "pip_dip_polycoef": {
+        "index": [0.0, 1.4375985226502248, -0.28260349233866655, -0.1759146172341197, 0.09536371798097953],
+        "middle": [0.0, 1.52075078894567, -0.7968500379234322, 0.6452322806907124, -0.26805415396418225],
+        "mean": [0.0, 1.4791746557979475, -0.5397267651310493, 0.23465883172829632, -0.08634521799160136]
+      },
+      "finger_assignment": {"joint1_4_from_joint1_3": "mean", "joint2_4_from_joint2_3": "index", "joint3_4_from_joint3_3": "middle", "joint4_4_from_joint4_3": "mean", "joint5_4_from_joint5_3": "mean"},
+      "little_from_index_polycoef": [0.0, 2.0615810497089067, -0.8031417324819825, 0.0, 0.0],
+      "limits_rad": {
+        "joint2_1": [0.0, 0.24],
+        "joint4_1": [0.0, 0.24],
+        "joint5_1": [0.0, 0.454],
+        "joint1_1": [0.0, 1.85],
+        "joint_4_dip": [null, 1.29],
+        "note": "joint_4_dip keeps its lower limit; MCP, PIP (1.3), thumb MCP/PIP unchanged (not measured or already consistent)"
+      },
+      "usd": "not regenerated (../usd was converted from the old URDFs)"
+    }
   },
   "joint_mapping_note_2026_11_05": "ff_spr reading ~ little-finger splay, index splay ~0.50 x ff_spr (not 1:1 with l_f_joint2_1); see hardware_vision_20261105.splay"
 }
