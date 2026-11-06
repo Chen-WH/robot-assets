@@ -52,7 +52,7 @@
     <parent link="right_hand_base" />
     <child link="r_f_link1_1" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.85" effort="10" velocity="1.5" />
+    <limit lower="0" upper="2.2" effort="10" velocity="1.5" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
   <link name="r_f_link1_2">
@@ -142,8 +142,8 @@
     <parent link="r_f_link1_3" />
     <child link="r_f_link1_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.05" upper="1.29" effort="10" velocity="1.5" />
-    <mimic joint="r_f_joint1_3" multiplier="0.982698" offset="0.097984" />
+    <limit lower="-0.05" upper="1.39" effort="10" velocity="1.5" />
+    <mimic joint="r_f_joint1_3" multiplier="1.046639" offset="0.085808" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
   <link name="r_f_link2_1">
@@ -173,7 +173,7 @@
     <parent link="right_hand_base" />
     <child link="r_f_link2_1" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="0.24" effort="10" velocity="1.5" />
+    <limit lower="0" upper="0.316" effort="10" velocity="1.5" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
   <link name="r_f_link2_2">
@@ -263,8 +263,8 @@
     <parent link="r_f_link2_3" />
     <child link="r_f_link2_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.05" upper="1.29" effort="10" velocity="1.5" />
-    <mimic joint="r_f_joint2_3" multiplier="0.97035" offset="0.102127" />
+    <limit lower="-0.05" upper="1.39" effort="10" velocity="1.5" />
+    <mimic joint="r_f_joint2_3" multiplier="1.046639" offset="0.085808" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
   <link name="r_f_link3_1">
@@ -381,8 +381,8 @@
     <parent link="r_f_link3_3" />
     <child link="r_f_link3_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.05" upper="1.29" effort="10" velocity="1.5" />
-    <mimic joint="r_f_joint3_3" multiplier="0.995046" offset="0.093841" />
+    <limit lower="-0.05" upper="1.39" effort="10" velocity="1.5" />
+    <mimic joint="r_f_joint3_3" multiplier="1.046639" offset="0.085808" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
   <link name="r_f_link4_1">
@@ -412,7 +412,7 @@
     <parent link="right_hand_base" />
     <child link="r_f_link4_1" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="0.24" effort="10" velocity="1.5" />
+    <limit lower="0" upper="0.316" effort="10" velocity="1.5" />
     <mimic joint="r_f_joint2_1" multiplier="1" offset="0" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
@@ -503,8 +503,8 @@
     <parent link="r_f_link4_3" />
     <child link="r_f_link4_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.05" upper="1.29" effort="10" velocity="1.5" />
-    <mimic joint="r_f_joint4_3" multiplier="0.982698" offset="0.097984" />
+    <limit lower="-0.05" upper="1.39" effort="10" velocity="1.5" />
+    <mimic joint="r_f_joint4_3" multiplier="1.046639" offset="0.085808" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
   <link name="r_f_link5_1">
@@ -534,8 +534,8 @@
     <parent link="right_hand_base" />
     <child link="r_f_link5_1" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="0.454" effort="10" velocity="1.5" />
-    <mimic joint="r_f_joint2_1" multiplier="1.868827" offset="0.007691" />
+    <limit lower="0" upper="0.6" effort="10" velocity="1.5" />
+    <mimic joint="r_f_joint2_1" multiplier="1.855124" offset="0.018378" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
   <link name="r_f_link5_2">
@@ -625,8 +625,8 @@
     <parent link="r_f_link5_3" />
     <child link="r_f_link5_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.05" upper="1.29" effort="10" velocity="1.5" />
-    <mimic joint="r_f_joint5_3" multiplier="0.982698" offset="0.097984" />
+    <limit lower="-0.05" upper="1.39" effort="10" velocity="1.5" />
+    <mimic joint="r_f_joint5_3" multiplier="1.046639" offset="0.085808" />
     <joint_properties damping="0.3" friction="0.5" />
   </joint>
   <link name="r_f_link1_pad">

@@ -7,7 +7,7 @@
     "armhand-mjlab": {"path": "~/Git/armhand-mjlab", "commit": "6b75d0f", "docs": ["docs/01-驱动与接触建模.md", "docs/04-踩过的坑.md", "docs/07-真机部署.md", "docs/09-真机实验操作手册.md", "docs/10-耦合与旋转各向异性.md sec 21"]},
     "MimicMap-paper": {"path": "~/research/MimicMap-paper", "commit": "4e06e21", "docs": ["research/calibration/README.md", "research/calibration/linkage_identification.zh-CN.md", "research/hardware/README.md", "research/execution/README.md"]},
     "SpinScope-paper": {"path": "~/research/SpinScope-paper", "note": "results/coupling_study_record.md and results/armfit_2026-10-22 are verbatim copies of armhand-mjlab; no independent identification"},
-    "vendor": ["../末端指节映射关系.csv", "../021_DIP_PIP_分指对应角度完整.xlsx", "Yuan et al. 2025 RA-L (DexHand 021)"],
+    "vendor": ["../nominal/末端指节映射关系.csv", "../nominal/021_DIP_PIP_分指对应角度完整.xlsx", "Yuan et al. 2025 RA-L (DexHand 021)"],
     "DexWM-mjlab": {"path": "~/Git/DexWM-mjlab", "commit": "3f6b6eb", "docs": ["docs/04-实验登记表.md E033R", "docs/02-平台与数据.md"]}
   },
   "joint_mapping": {
@@ -155,7 +155,7 @@
   "coupling": {
     "convention": "angles in rad; follower = f(leader); leader is the motor joint",
     "pip_dip": {
-      "reference_data": "../末端指节映射关系.csv (vendor mocap of one finger, fingers interchangeable). Excel sheet 1 columns C/G are NOT PIP-DIP pairs: do not use",
+      "reference_data": "../nominal/末端指节映射关系.csv (vendor mocap of one finger, fingers interchangeable). Excel sheet 1 columns C/G are NOT PIP-DIP pairs: do not use",
       "mjcf_polynomial": {"follower": "l_f_joint*_4", "leader": "l_f_joint*_3", "polycoef_ascending": [0.0001, 0.6446, 0.234, -0.0631, 0.0359], "rmse_vs_csv_deg": 0.06},
       "linear_mimic_urdf": {"q4": "0.9023 * q3 - 0.0410"},
       "mimicmap_fits_file": "data/MimicMap-paper/coupling_representative_models.json",
@@ -174,7 +174,7 @@
       "little": {
         "follower": "l_f_joint5_1",
         "leader": "l_f_joint2_1",
-        "reference_data": "../021_DIP_PIP_分指对应角度完整.xlsx sheet 2 (user-confirmed reliable)",
+        "reference_data": "../nominal/021_DIP_PIP_分指对应角度完整.xlsx sheet 2 (user-confirmed reliable)",
         "authoritative_fits": "data/MimicMap-paper/coupling_representative_models.json little_splay_from_index_splay__* (MimicMap-paper wp1_tmech_csv_pip_coordinates_v1)",
         "mimicmap_heldout_rmse_deg": {"constrained_bernstein5": 0.02, "unconstrained_global_quartic": 0.0039, "affine_mimic": 0.6},
         "mjcf_polycoef_ascending": [0.0022, 2.1798, -1.0491, 0, 0],

@@ -4,7 +4,7 @@
 
 - 机器可读的数值：[`dexrobot021_left_identification.json`](dexrobot021_left_identification.json)
 - 拷过来的原始数据和分析输出：`data/`。每个文件的来源仓库、原路径、提交号和 sha256 见 [`MANIFEST.json`](MANIFEST.json)
-- **耦合与关节限位以 2026-11-05 真机视觉标定为准**（第 10、10.5 节；资产已按它更新，系数见 `data/MimicMap-paper/hardware_vision_20261105/asset_couplings.json`，SDK 换算见 `sdk_joint_calibration_left.json`）。厂商给的两份原始表 `../末端指节映射关系.csv`、`../021_DIP_PIP_分指对应角度完整.xlsx` **只留作参考**（表头已更正为 leader=PIP、follower=DIP；修正读法后与实测差 RMS 约 1.5–2.3°，PIP>55° 处偏高 2–5°），不再作为拟合数据源。
+- **耦合与关节限位以 2026-11-05 真机视觉标定为准**（第 10、10.5 节；资产已按它更新，系数见 `data/MimicMap-paper/hardware_vision_20261105/asset_couplings.json`，SDK 换算见 `sdk_joint_calibration_left.json`）。厂商给的两份原始表 `../nominal/末端指节映射关系.csv`、`../nominal/021_DIP_PIP_分指对应角度完整.xlsx` **只留作参考**（表头已更正为 leader=PIP、follower=DIP；修正读法后与实测差 RMS 约 1.5–2.3°，PIP>55° 处偏高 2–5°），不再作为拟合数据源。
 - 臂–手安装、外部相机、桌面的标定不在这里，在 `../../scene/calibration/`（MimicMap-paper 维护）
 
 汇总日期 2026-11-04；2026-11-05 补 20 Hz 实验（第 3.4 节）和真机视觉标定（第 10 节）。来源提交：armhand-mjlab `6b75d0f`，MimicMap-paper `4e06e21`（视觉标定为 `07961e0`，分支 `hardware-vision-calibration-20261105`），DexWM-mjlab `3f6b6eb`。SpinScope-paper 里的辨识内容（`results/coupling_study_record.md`、`results/armfit_2026-10-22/`）都是从 armhand-mjlab 原样复制来的，没有独立的辨识。
@@ -16,7 +16,7 @@
 > - SDK `ff_spr` 读数约等于小指侧摆角，食指侧摆只有读数的约 0.5 倍；
 > - 拇指 CMR 的比例是准确的，但有 ±1° 的非线性。
 >
-> **2026-11-05 晚，资产已按实测更新**（`../tools/apply_hand_calibration.py`，左右手、`scene/` 下的 UR10 组合模型都已更新）：PIP→DIP 等式约束、小指侧摆约束、URDF mimic、侧摆、CMR、DIP 的上下限。SDK 读数与关节角之间的换算统一放在 [`sdk_joint_calibration_left.json`](sdk_joint_calibration_left.json)。USD 资产（`../usd/`）是旧 URDF 转换的，尚未重新生成。
+> **2026-11-05 晚，左手资产已按实测更新**（`../tools/apply_hand_calibration.py`，左手和 `scene/` 下的 UR10 组合模型；右手没有实测，2026-11-06 起按厂商表格拟合，见第 10.6 节）：PIP→DIP 等式约束、小指侧摆约束、URDF mimic、侧摆、CMR、DIP 的上下限。SDK 读数与关节角之间的换算统一放在 [`sdk_joint_calibration_left.json`](sdk_joint_calibration_left.json)。USD 资产（`../usd/`）是旧 URDF 转换的，尚未重新生成。
 
 ---
 
@@ -172,7 +172,7 @@
 
 > **2026-11-05 实测推翻了下面的方向，资产已按实测更新**（见第 10.5 节）：被动 DIP ≥ PIP。厂商 CSV 的 leader 列（原表头 Y）是 PIP，follower 列（X）是 DIP，表头已改为 `Y=PIP, X=DIP`。下面记录的旧 MJCF 多项式和旧 URDF mimic 都是 DIP < PIP，与实测相差 RMS 约 12°、最大约 16.6°。下面的旧内容保留作记录。
 
-- **参考数据以 `../末端指节映射关系.csv` 为准**：厂商用外部动捕拟合单根手指得到，各指可互换。`../021_DIP_PIP_分指对应角度完整.xlsx` 第一张表的 C/G 两列**不是**同时测得的 PIP–DIP 角度对，不要用它当 PIP–DIP 数据（MimicMap-paper，2026-10-29 用户确认）。
+- **参考数据以 `../nominal/末端指节映射关系.csv` 为准**：厂商用外部动捕拟合单根手指得到，各指可互换。`../nominal/021_DIP_PIP_分指对应角度完整.xlsx` 第一张表的 C/G 两列**不是**同时测得的 PIP–DIP 角度对，不要用它当 PIP–DIP 数据（MimicMap-paper，2026-10-29 用户确认）。
 - MJCF 现用多项式（弧度，升幂）：`q4 = 0.0001 + 0.6446 q3 + 0.2340 q3² − 0.0631 q3³ + 0.0359 q3⁴`，与 CSV 的 RMSE 为 0.06°。
 - URDF 线性 mimic：`q4 = 0.9023 q3 − 0.0410`。
 - MimicMap 拟合（`data/MimicMap-paper/coupling_representative_models.json`）：约束五次 Bernstein（λ 1e-3、单调、输出限 [0, π/2]）留出 RMSE 0.072°；无约束四次多项式 0.021°；仿射 2.78°。定义域 [0.0003, 1.513] rad。**注意：该文件里的幂基和 Bernstein 系数都定义在归一化变量 `t = (x − lo)/(hi − lo)` 上，不是原始角度 x 上。** 本次汇总已核对：它们与 MJCF 多项式在 0.2 / 0.6 / 1.2 rad 处相差不到 0.002 rad。
@@ -308,7 +308,7 @@
 
 ### 10.5 已写入资产（2026-11-05 晚）
 
-系数由 MimicMap-paper `experiments/wp1_sparse_calibration/hardware_pipdip/derive_asset_couplings.py` 生成，存放在 `data/MimicMap-paper/hardware_vision_20261105/asset_couplings.json`；由 `../tools/apply_hand_calibration.py` 写入 `../mjcf/dexhand021_{left,right}_{convex,primitive}_mimic.xml`、`../urdf/` 下对应的 4 个文件，以及 `../../scene/{mjcf/ur10_dexhand_{grasp,inhand}.xml,urdf/ur10_dexhand.urdf}`。左右手使用同一套数值，但只在左手上实测过。
+系数由 MimicMap-paper `experiments/wp1_sparse_calibration/hardware_pipdip/derive_asset_couplings.py` 生成，存放在 `data/MimicMap-paper/hardware_vision_20261105/asset_couplings.json`；由 `../tools/apply_hand_calibration.py` 写入 `../mjcf/dexhand021_{left,right}_{convex,primitive}_mimic.xml`、`../urdf/` 下对应的 4 个文件，以及 `../../scene/{mjcf/ur10_dexhand_{grasp,inhand}.xml,urdf/ur10_dexhand.urdf}`。本节数值只用于左手（`l_`）和 `scene/`；右手见第 10.6 节。
 
 | 约束 / 限位 | 新值（弧度，升幂） | 旧值 |
 |---|---|---|
@@ -324,4 +324,18 @@
 - 多项式过原点（DIP 零位取厂商零位）。PIP 实测范围为 4–70°，70–74.5° 是外推；多项式在 [0, 1.3] 上单调。
 - `sdk_joint_calibration_left.json`：`*_dip` = PIP；`ff_spr` ↔ `2_1` 有上行、下行和中间三条表，空程约在 SDK 2.4° 处结束；`th_rot` ↔ `1_1` 用线性关系加残差查找表。控制和读数换算都以它为准。
 - 以前用旧系数生成的仿真结果和策略，都需要用新资产重新验证。
+
+### 10.6 右手：按厂商表格拟合（2026-11-06）
+
+右手没有实测（用户决定，2026-11-06）。系数由 MimicMap-paper `experiments/wp1_sparse_calibration/hardware_pipdip/derive_vendor_couplings.py` 从 `../nominal/` 的两份厂商表格生成，存放在 `data/MimicMap-paper/vendor_nominal_right/asset_couplings.json`，同样由 `../tools/apply_hand_calibration.py` 写入 `r_` 关节。模型形式与左手相同：
+
+| 约束 / 限位 | 值（弧度，升幂） | 来源 |
+|---|---|---|
+| `*_4(*_3)` 五指共用 | 0, 1.517298, −0.573651, 0.252366, −0.061947（拟合残差 RMS 0.03°） | `末端指节映射关系.csv` 全部 61 行，leader=PIP、follower=DIP，过原点四次式 |
+| `5_1(2_1)` 小指 | 0, 2.204951, −1.107047（0.09°） | Excel 第二张表 302 行，过原点二次式 |
+| `4_1(2_1)` 无名指 | 1:1 | 厂商 |
+| URDF mimic `*_4` / `5_1` | 1.046639 / 0.085808；1.855124 / 0.018378 | 多项式在 [0, 1.3]、[0, 0.316] 上的线性最小二乘 |
+| 上限 `2_1`、`4_1` / `5_1` / `1_1` / `*_4` | 0.316 / 0.6 / 2.2 / 1.39 | 厂商原始 URDF；`*_4` 覆盖 f(PIP 1.3)=1.3805 |
+
+- 右手没有 SDK 换算表；`sdk_joint_calibration_left.json` 只适用于实测的左手。
 

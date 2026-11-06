@@ -1,0 +1,136 @@
+{
+ "source": "robot-assets dexrobot_021/nominal vendor tables (right hand; not measured on hardware)",
+ "pip_dip": {
+  "index": {
+   "polycoef": [
+    0.0,
+    1.5172978013433283,
+    -0.5736506276707768,
+    0.25236607433367964,
+    -0.06194670022004439
+   ],
+   "residual_rms_deg": 0.028537797809935463,
+   "residual_max_deg": 0.06079307370281606,
+   "data_pip_domain_deg": [
+    0.017502153,
+    85.00648228
+   ],
+   "n_rows": 61,
+   "monotone_on_0_to_pip_upper": true,
+   "dip_at_pip_upper_rad": 1.3805398757953395,
+   "urdf_mimic": {
+    "multiplier": 1.0466390889723616,
+    "offset": 0.08580789163450223,
+    "max_deviation_from_polynomial_deg": 4.916430039572901
+   }
+  },
+  "middle": {
+   "polycoef": [
+    0.0,
+    1.5172978013433283,
+    -0.5736506276707768,
+    0.25236607433367964,
+    -0.06194670022004439
+   ],
+   "residual_rms_deg": 0.028537797809935463,
+   "residual_max_deg": 0.06079307370281606,
+   "data_pip_domain_deg": [
+    0.017502153,
+    85.00648228
+   ],
+   "n_rows": 61,
+   "monotone_on_0_to_pip_upper": true,
+   "dip_at_pip_upper_rad": 1.3805398757953395,
+   "urdf_mimic": {
+    "multiplier": 1.0466390889723616,
+    "offset": 0.08580789163450223,
+    "max_deviation_from_polynomial_deg": 4.916430039572901
+   }
+  },
+  "mean": {
+   "polycoef": [
+    0.0,
+    1.5172978013433283,
+    -0.5736506276707768,
+    0.25236607433367964,
+    -0.06194670022004439
+   ],
+   "residual_rms_deg": 0.028537797809935463,
+   "residual_max_deg": 0.06079307370281606,
+   "data_pip_domain_deg": [
+    0.017502153,
+    85.00648228
+   ],
+   "n_rows": 61,
+   "monotone_on_0_to_pip_upper": true,
+   "dip_at_pip_upper_rad": 1.3805398757953395,
+   "urdf_mimic": {
+    "multiplier": 1.0466390889723616,
+    "offset": 0.08580789163450223,
+    "max_deviation_from_polynomial_deg": 4.916430039572901
+   }
+  },
+  "finger_assignment": "one vendor curve for all fingers (vendor: fingers interchangeable)"
+ },
+ "splay": {
+  "ring_from_index": {
+   "polycoef": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "urdf_mimic": {
+    "multiplier": 1.0,
+    "offset": 0.0
+   },
+   "note": "vendor: ring = index"
+  },
+  "little_from_index": {
+   "polycoef": [
+    0.0,
+    2.204950735858937,
+    -1.1070465564720942,
+    0.0,
+    0.0
+   ],
+   "residual_rms_deg": 0.08614893266513818,
+   "residual_max_deg": 0.22909213134225273,
+   "n_rows": 302,
+   "urdf_mimic": {
+    "multiplier": 1.855124024013756,
+    "offset": 0.01837803086689429,
+    "max_deviation_from_polynomial_deg": 1.0529836044342078
+   },
+   "data_index_domain_deg": [
+    0.0,
+    19.929481889625
+   ],
+   "little_at_index_upper_rad": 0.5862191915883467
+  }
+ },
+ "limits_rad": {
+  "joint2_1": [
+   0.0,
+   0.316
+  ],
+  "joint4_1": [
+   0.0,
+   0.316
+  ],
+  "joint5_1": [
+   0.0,
+   0.6
+  ],
+  "joint1_1": [
+   0.0,
+   2.2
+  ],
+  "joint_4_dip": [
+   null,
+   1.39
+  ],
+  "note": "original vendor URDF limits; joint_4_dip upper covers f(PIP 1.3)"
+ }
+}
