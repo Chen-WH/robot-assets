@@ -4,7 +4,7 @@
 
 - 机器可读的数值：[`dexrobot021_left_identification.json`](dexrobot021_left_identification.json)
 - 拷过来的原始数据和分析输出：`data/`。每个文件的来源仓库、原路径、提交号和 sha256 见 [`MANIFEST.json`](MANIFEST.json)
-- 厂商给的耦合原始表就在上一级目录：`../末端指节映射关系.csv`、`../021_DIP_PIP_分指对应角度完整.xlsx`。耦合拟合以 MimicMap-paper 的结果为准（`data/MimicMap-paper/coupling_representative_models.json`，见第 6 节）
+- **耦合与关节限位以 2026-11-05 真机视觉标定为准**（第 10、10.5 节；资产已按它更新，系数见 `data/MimicMap-paper/hardware_vision_20261105/asset_couplings.json`，SDK 换算见 `sdk_joint_calibration_left.json`）。厂商给的两份原始表 `../末端指节映射关系.csv`、`../021_DIP_PIP_分指对应角度完整.xlsx` **只留作参考**（表头已更正为 leader=PIP、follower=DIP；修正读法后与实测差 RMS 约 1.5–2.3°，PIP>55° 处偏高 2–5°），不再作为拟合数据源。
 - 臂–手安装、外部相机、桌面的标定不在这里，在 `../../scene/calibration/`（MimicMap-paper 维护）
 
 汇总日期 2026-11-04；2026-11-05 补 20 Hz 实验（第 3.4 节）和真机视觉标定（第 10 节）。来源提交：armhand-mjlab `6b75d0f`，MimicMap-paper `4e06e21`（视觉标定为 `07961e0`，分支 `hardware-vision-calibration-20261105`），DexWM-mjlab `3f6b6eb`。SpinScope-paper 里的辨识内容（`results/coupling_study_record.md`、`results/armfit_2026-10-22/`）都是从 armhand-mjlab 原样复制来的，没有独立的辨识。
