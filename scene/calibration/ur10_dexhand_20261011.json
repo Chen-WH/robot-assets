@@ -72,22 +72,22 @@
   ],
   "T_base_external_d435": [
     [
-      0.5160476444199331,
-      -0.2960814623377371,
-      0.8037602853765452,
-      -0.5192561482969467
+      0.6110609337329548,
+      -0.3286834838295013,
+      0.7201192281303918,
+      -0.3693158605583101
     ],
     [
-      -0.8564698756897409,
-      -0.16475734552183793,
-      0.48919767899346883,
-      -1.0517234209210509
+      -0.7914557155230779,
+      -0.23733604937313357,
+      0.5632667663139782,
+      -1.2266237890605618
     ],
     [
-      -0.012416953114098614,
-      -0.9408457816010787,
-      -0.3386074932998639,
-      0.4741426896036931
+      -0.014226230395358452,
+      -0.9141327951264275,
+      -0.4051652098133337,
+      0.5085086202083761
     ],
     [
       0.0,
@@ -198,7 +198,8 @@
     "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/board_after_kinect_024/check/report.json": "4251b2989fdba1858ca1fc7d4aed33a4386846be3c842c414cf067d189e630f2",
     "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/camera_update_025/validation.json": "7b5fa854cc6430983321f12d1713abcc479aedd5cf3d83c319455b12559567a0",
     "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/validate_kinect_recalibration.py": "15dbab74b00c33a29af5a866648674ed9d5c13dc36c808909d43f279e8135901",
-    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/can_central_022/camera_movement_assessment.json": "cfc6bb5d6ceb1c48f92e3f111edb61c6ebc753325831d249a71d264d7f6aa5bb"
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/foundationpose/session_20261011_001/can_central_022/camera_movement_assessment.json": "cfc6bb5d6ceb1c48f92e3f111edb61c6ebc753325831d249a71d264d7f6aa5bb",
+    "/home/chenwh/research/MimicMap-paper/hardware_runs/camera_setup_20261106/recal2c/fit.json": "8165cff1c3e6613a37b953dcf0e5e9c6675bf32782951ad9d3e9d90a90d8cc36"
   },
   "limitations": [
     "Visual registration is not independent mechanical metrology.",
