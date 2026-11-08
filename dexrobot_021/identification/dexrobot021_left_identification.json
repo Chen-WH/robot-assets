@@ -36,7 +36,7 @@
       "l_f_joint1_1": {"slope": 1.0705, "offset_deg": -7.59, "residual_deg": 0.71, "max_error_deg": 3.71, "commanded_span_deg": [60.16, 99.69]},
       "l_f_joint1_2": {"slope": 0.9716, "offset_deg": 0.51, "residual_deg": 0.73, "max_error_deg": 1.25},
       "l_f_joint1_3": {"slope": 0.9405, "offset_deg": 1.78, "residual_deg": 0.46, "max_error_deg": 1.29},
-      "l_f_joint2_1": {"slope": 0.905, "offset_deg": 0.39, "residual_deg": 0.5, "max_error_deg": 0.82},
+      "l_f_joint2_1": {"slope": 0.905, "offset_deg": 0.39, "residual_deg": 0.5, "max_error_deg": 0.82, "channel_2026_11_08": "ff_spr SDK reading (drive side of the linkage play, ~ little-finger splay), NOT the index joint l_f_joint2_1: index ~0.51x, little ~0.94x, plus play (splay_reinterpretation_20261108)"},
       "l_f_joint2_2": {"slope": 0.9645, "offset_deg": 0.51, "residual_deg": 0.47, "max_error_deg": 1.25},
       "l_f_joint2_3": {"slope": 0.9469, "offset_deg": 1.59, "residual_deg": 0.31, "max_error_deg": 1.2},
       "l_f_joint3_2": {"slope": 0.9771, "offset_deg": -0.07, "residual_deg": 0.21, "max_error_deg": 1.17},
@@ -47,6 +47,7 @@
       "l_f_joint5_3": {"slope": 0.9485, "offset_deg": 1.48, "residual_deg": 0.44, "max_error_deg": 1.16}
     },
     "status": "static command/feedback bias 0.8-3.7 deg; NOT written into JOINT_MAP or any asset (no held-out validation)",
+    "status_2026_11_08": "vision calibration: PIP and thumb CMR readings track the true angle (slope 0.99-1.00), so the PIP / thumb-rotation biases here are the firmware not reaching the command, not reading error",
     "independent_angle_checks": {
       "index_mcp_vs_side_camera": "Kinect side view, SDK 20/37/55/74.5 deg: slope 1.025 (re-shot 0.966), residual <= 2.8 deg, linear over the full travel",
       "index_pip_protractor": "SDK feedback 36.5 / 54.5 deg -> protractor PIP 33 / 51 deg; zero pose DIP -10 deg (paper -9 deg); data/armhand-mjlab/calib/overlay_20260915_220928_protractor.json",
@@ -65,6 +66,9 @@
       "l_f_joint2_3": 0.54,
       "l_f_joint1_1": 0.09,
       "l_f_joint2_1": 0.1,
+      "all_ten_flexion_mcp_pip": 0.54,
+      "l_f_joint2_1_units_2026_11_08": "ff_spr reading: 0.1 SDK deg = index ~0.05, little ~0.09 deg",
+      "note_2026_11_08": "all ten flexion readings (thumb and finger MCP, PIP) step 0.54 deg: BlindGrasp-mjlab E020 encoder-calibration recordings, 2026-11-05",
       "note": "smallest non-zero step of the joint read in 62.5 Hz sweeps (E033R; the 2026-10-25 index MCP sweep gives 0.54 too). The other eight joints not checked. Use the motor encoder for speeds: 1.48 mrad per count on the index MCP."
     }
   },
@@ -80,6 +84,7 @@
     "angle_less_frame_warning": "move_joints with no angle does NOT hold the target: at 8 deg of error the current read 0 mA and a 1 Hz sine had gain 0.04-0.11 when these frames ran between targets (E033R). Do not poll with them while a joint should move."
   },
   "free_motion_kinematics": {
+    "abduction_units_2026_11_08": "every abduction / l_f_joint2_1 entry in this section is the ff_spr SDK reading (drive side of the linkage play, ~ little-finger splay), NOT the index joint l_f_joint2_1: index ~0.51x, little ~0.94x, plus play (splay_reinterpretation_20261108)",
     "source": "docs/01 sec 3.2; data/armhand-mjlab/analysis/phase_*.{json,txt}; data/armhand-mjlab/calib/sysid_*",
     "speed_vs_error_8deg_sweep_rad_s": {
       "abs_error_bins_deg": ["1-2", "2-3", "3-4", "4-6", "6-8", "8-11"],
@@ -191,6 +196,7 @@
       "mcp_*_2": {"stall_nm": 0.9, "w_noload_rad_s": 7.06, "kp_nm_per_rad": 3, "kd": 0.1, "class": "tendon_flexion", "stall_basis": "derived: 10 N tip force x measured lever arm", "w_basis": "fitted to measured no-load speed at resistance x0.70"},
       "pip_*_3": {"stall_nm": 0.6, "w_noload_rad_s": 14.79, "kp_nm_per_rad": 3, "kd": 0.1, "class": "tendon_flexion", "stall_basis": "derived", "w_basis": "refit 2026-09-17 after the motor moved to the PIP"},
       "thumb_rot_1_1": {"stall_nm": 1.2, "w_noload_rad_s": 8.98, "kp_nm_per_rad": 3, "kd": 0.1, "class": "direct_drive", "stall_basis": "GUESS", "w_basis": "fitted"},
+      "abduction_2_1_w_basis_2026_11_08": "w was fitted to ff_spr reading speeds on the index joint 2_1; the index moves ~0.5x the reading, so the model's index splay runs ~2x fast: a 6 deg index step in the nominal MJCF (no gravity) has t50 0.15 s vs ~0.35 s for the real index (derived, README 3.5). Fix: keep the actuator on 2_1 with w ~halved and stall torque x2 (virtual work, dq5/dq2 ~2), or drive 5_1, what ff_spr reads (BlindGrasp-mjlab v3 does this at load time and refits its Sea abd terms, docs/03 E022)",
       "abduction_2_1": {"stall_nm": 0.8, "w_noload_rad_s": 3.99, "kp_nm_per_rad": 3, "kd": 0.1, "class": "direct_drive", "stall_basis": "GUESS", "w_basis": "fitted"}
     },
     "joint_classes": {
@@ -198,6 +204,7 @@
       "direct_drive": {"damping": 0.035, "armature": 0.002, "frictionloss": 0.042},
       "passive_linkage": {"damping": 0.035, "armature": 0.0002, "frictionloss": 0.014}
     },
+    "ctrlrange_not_updated_2026_11_08": "act_l_f_joint2_1 ctrlrange still 0-0.316 (joint 0-0.24) and act_l_f_joint1_1 0-2.2 (joint 0-1.85, real stop ~106 deg) after the 2026-11-05 limit update; fix in ../tools/apply_hand_calibration.py",
     "kp_volts_rule": "controller kp_V = kp_tau * V_n / tau_stall (V_n = 24); edit only 'controller=' attributes",
     "kp_x2_history": "kp x2 fits open-loop small steps better but the policy trained on it failed on hardware (v50 vs v49, 2026-09-18); reverted. Validate drive changes by training a policy and running it on the hand."
   },
@@ -212,6 +219,7 @@
       "mcp": {"sweep_speed_table_within_15pct": 0.5, "step_t50_within_20pct": 0.5, "step_t90_within_20pct": 0.97},
       "pip": {"sweep_speed_table_within_15pct": 0.5, "step_t50_within_20pct": 0.88, "step_t90_within_20pct": 0.91},
       "thumb_rot": {"sweep_speed_table_within_15pct": 0.25, "step_t50_within_20pct": 0.59, "step_t90_within_20pct": 0.91},
+      "abduction_validity_2026_11_08": "INVALID as stated: compares the simulated index 2_1 with the ff_spr reading (~ little splay); the abduction kp x0.5 and these ratios must be redone in matching coordinates",
       "abduction": {"sweep_speed_table_within_15pct": 0.83, "step_t50_within_20pct": [0.12, 0.17], "step_t90_within_20pct": [0.54, 0.62]}
     },
     "residual_structure": "linear PD is ~25 % slow at 1-2 deg and 30-60 % fast at 6-11 deg; symmetric speed cap 3.8 rad/s vs hardware 6.8 flex / 4.3 ext; no MJCF parameter set removes it",
@@ -227,14 +235,19 @@
     "hardware_validation": "not yet: y-axis rig check of v85 (SysId) / v86 (DrvRandHist) / v87 (MJCF) pending (armhand-mjlab docs/09 sec 0-now8)"
   },
   "not_identified": {
+    "splay_finger_dynamics": "every dynamic splay recording has only the drive-side ff_spr reading; finger response is derived from the static calibration (slope + play), never measured directly",
+    "splay_push_or_stall": "never measured; MJCF 0.8 N*m is a guess on the index coordinate (on the little-finger coordinate the same torque is ~2x on the index)",
+    "mcp_reading_vs_true_angle": "vision calibration covered PIP, splay and thumb CMR only; MCP has one Kinect side-view check",
+    "dip_absolute_zero": "vision fits keep the vendor zero; protractor found DIP -10 deg in the zero pose",
     "armature": "step fit: x0.5-x5 of MJCF all consistent, >= x10 excluded; sweep fit cannot pin it (free motion is firmware kinematics); follower armature completely unidentifiable",
     "stall_torque": "derived (tendon groups) or guessed (thumb rot, abduction); hardware latches long before reaching it",
     "frictionloss_physical": "the x0.03-0.25 scales compensate the small-error shape gap; not a measured friction",
     "contact_parameters": "tangential 1.0 / torsional 0.003 / solref 0.02 are nominal; contact sweep: tangential saturated 0.5-1.4, solimp inert, solref time constant and torsional friction explain at most 1/3 of the real 1-s rotation decay (docs/07 sec 7k)",
     "firmware_control_law": "IMPEDANCE_GRASP law, internal interpolation/filtering: asked to vendor, no reply (armhand-mjlab docs/05)"
   },
-  "updated_on": "2026-11-05",
+  "updated_on": "2026-11-08",
   "rate_20hz_E033R": {
+    "l_f_joint2_1_units_2026_11_08": "ff_spr SDK reading (drive side of the linkage play, ~ little-finger splay), NOT the index joint l_f_joint2_1: index ~0.51x, little ~0.94x, plus play (splay_reinterpretation_20261108)",
     "source": "data/DexWM-mjlab/real/E033R (2026-11-05); analysis in its analysis/ folder; scripts/real/rate20hz.py and analyze_rate20hz.py in DexWM-mjlab",
     "conditions": "free motion, empty hand, IMPEDANCE_GRASP, palm facing the floor, arm still, other joints near 0; 2 repeats, one day, one hand. No contact: says nothing about the latch.",
     "send_rate_decision": "the policy runs at 20 Hz and resends its target at 62.5 Hz (user, 2026-11-05)",
@@ -324,5 +337,18 @@
       "usd": "not regenerated (../usd was converted from the old URDFs)"
     }
   },
-  "joint_mapping_note_2026_11_05": "ff_spr reading ~ little-finger splay, index splay ~0.50 x ff_spr (not 1:1 with l_f_joint2_1); see hardware_vision_20261105.splay"
+  "joint_mapping_note_2026_11_05": "ff_spr reading ~ little-finger splay, index splay ~0.50 x ff_spr (not 1:1 with l_f_joint2_1); see hardware_vision_20261105.splay",
+  "splay_reinterpretation_20261108": {
+    "source": "data/analysis_20261108/splay_finger.py on data/armhand-mjlab/calib/sysid_l_f_joint2_1_* and sysstep_l_f_joint2_1_*; outputs splay_finger.txt (play from the down70 branch fits) and splay_finger_wide.txt (play from the hysteresis quoted in findings.zh-CN.md: *_wide)",
+    "model": "reading -> play (half-width h, SDK deg) -> centre branch; index h 0.47 (wide 0.79), slope 0.506; little h 0.73 (wide 0.93), slope 0.943; fingers down 70 deg",
+    "status": "DERIVED, not a measurement of finger motion",
+    "speed_scale_vs_reading": {"index": 0.51, "little": 0.94},
+    "noload_p90_rad_s": {"reading": 1.17, "index": 0.59, "little": 1.1},
+    "sweep_0p1_0p3hz_finger_over_reading_gain": {"index": [0.86, 0.92], "index_wide": [0.77, 0.9], "little": [0.86, 0.98], "little_wide": [0.78, 0.95]},
+    "sweep_0p1_0p3hz_extra_phase_lag_deg": {"index": [2, 8], "index_wide": [5, 16], "little": [5, 15], "little_wide": [7, 18]},
+    "sweep_1hz_gain_vs_own_command": {"reading": [0.22, 0.25], "index": [0.19, 0.24], "index_wide": [0.13, 0.18], "little": [0.16, 0.21], "little_wide": [0.09, 0.17]},
+    "bandwidth_minus3db_hz": [0.4, 0.5],
+    "steps_5_14deg_t50_delay_vs_reading_s": {"index": [0.01, 0.06], "index_wide": [0.03, 0.08], "little": [0.04, 0.08], "little_wide": [0.05, 0.12], "t90_delta_max": 0.06},
+    "reversing_3deg_step_finger_travel_deg": {"index": [0.9, 1.0], "index_wide": [0.6, 0.7], "little": [1.4, 1.6], "little_wide": [1.0, 1.3], "should_travel": {"index": 1.52, "little": 2.83}}
+  }
 }

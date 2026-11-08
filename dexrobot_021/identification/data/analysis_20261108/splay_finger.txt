@@ -1,0 +1,82 @@
+index: SDK gap between branches 0.93 deg, centre slope 0.506
+little: up 0.948s-2.60, down 0.938s-1.23; slope 0.943, SDK gap 1.45
+half-widths (SDK deg) {'index': np.float64(0.47), 'little': np.float64(0.73)}
+
+== sweeps: gain/phase vs command (command in SDK deg); finger gain is per finger-deg of the finger's own command
+sysid_l_f_joint2_1_noload_3deg_r0_202610 centre 9.1 amp 3.0
+    0.50Hz read 0.79/-70 index 0.72/-79 little 0.74/-86
+    0.75Hz read 0.44/+260 index 0.40/+243 little 0.37/+232
+    1.00Hz read 0.25/-116 index 0.24/-136 little 0.21/-151
+    1.25Hz read 0.16/-107 index 0.15/-143 little 0.12/-163
+    1.50Hz read 0.12/-97 index 0.09/+219 little 0.05/+191
+    2.00Hz read 0.05/-130 index 0.04/+187 little 0.01/+179
+    2.50Hz read 0.01/+200 index 0.02/+173 little 0.01/+177
+    3.00Hz read 0.03/+226 index 0.02/+180 little 0.00/+103
+    4.00Hz read 0.02/+271 index 0.01/+164 little 0.00/+168
+    6.00Hz read 0.03/-124 index 0.00/-91 little 0.00/-144
+sysid_l_f_joint2_1_noload_3deg_r1_202610 centre 9.1 amp 3.0
+    0.50Hz read 0.76/-69 index 0.69/-80 little 0.69/-87
+    0.75Hz read 0.42/+260 index 0.38/+245 little 0.35/+234
+    1.00Hz read 0.24/-113 index 0.23/-134 little 0.21/-149
+    1.25Hz read 0.14/-114 index 0.12/-141 little 0.10/-158
+    1.50Hz read 0.06/-131 index 0.06/+210 little 0.03/+191
+    2.00Hz read 0.04/-112 index 0.03/-155 little 0.01/+186
+    2.50Hz read 0.03/+74 index 0.00/+29 little 0.00/+251
+    3.00Hz read 0.00/+157 index 0.00/+296 little 0.00/+40
+    4.00Hz read 0.01/+106 index 0.00/+103 little 0.00/+265
+    6.00Hz read 0.01/-56 index 0.00/-7 little 0.00/-113
+sysid_l_f_joint2_1_noload_6deg_r0_202610 centre 9.1 amp 6.0
+    0.50Hz read 0.68/-76 index 0.63/-83 little 0.66/-87
+    0.75Hz read 0.39/+255 index 0.35/+243 little 0.35/+236
+    1.00Hz read 0.23/-121 index 0.22/-138 little 0.20/-149
+    1.25Hz read 0.14/-130 index 0.14/-153 little 0.12/-167
+    1.50Hz read 0.10/-123 index 0.10/+208 little 0.07/+192
+    2.00Hz read 0.06/-121 index 0.06/+192 little 0.03/+176
+    2.50Hz read 0.03/+231 index 0.02/+184 little 0.01/+164
+    3.00Hz read 0.02/+175 index 0.01/+170 little 0.01/+147
+    4.00Hz read 0.02/+226 index 0.00/+156 little 0.00/+107
+    6.00Hz read 0.01/-194 index 0.00/-248 little 0.00/-108
+sysid_l_f_joint2_1_noload_6deg_r1_202610 centre 9.1 amp 6.0
+    0.50Hz read 0.67/-76 index 0.62/-83 little 0.64/-87
+    0.75Hz read 0.39/+255 index 0.36/+244 little 0.36/+237
+    1.00Hz read 0.22/-122 index 0.19/-140 little 0.17/-150
+    1.25Hz read 0.15/-123 index 0.14/-148 little 0.12/-161
+    1.50Hz read 0.10/-123 index 0.11/+208 little 0.09/+191
+    2.00Hz read 0.05/-122 index 0.05/+183 little 0.02/+174
+    2.50Hz read 0.02/+234 index 0.03/+171 little 0.01/+159
+    3.00Hz read 0.01/+231 index 0.01/+183 little 0.00/+149
+    4.00Hz read 0.02/+251 index 0.01/+167 little 0.00/+167
+    6.00Hz read 0.00/-217 index 0.00/-178 little 0.00/-262
+sysid_l_f_joint2_1_noload_lowf_3deg_r0_2 centre 9.1 amp 3.0
+    0.10Hz read 0.93/-18 index 0.80/-25 little 0.80/-31
+    0.15Hz read 0.93/+336 index 0.80/+330 little 0.80/+324
+    0.20Hz read 0.92/-27 index 0.79/-33 little 0.80/-39
+    0.30Hz read 0.88/-37 index 0.76/-45 little 0.78/-52
+    0.40Hz read 0.87/-52 index 0.77/-61 little 0.80/-67
+    0.50Hz read 0.79/+291 index 0.71/+281 little 0.73/+274
+    0.75Hz read 0.44/+260 index 0.40/+243 little 0.38/+232
+    1.00Hz read 0.25/-113 index 0.22/-136 little 0.16/-150
+sysid_l_f_joint2_1_noload_lowf_6deg_r0_2 centre 9.1 amp 6.0
+    0.10Hz read 0.96/-14 index 0.87/-16 little 0.91/-19
+    0.15Hz read 0.98/-17 index 0.89/-20 little 0.93/+337
+    0.20Hz read 0.98/-22 index 0.89/-26 little 0.94/-29
+    0.30Hz read 0.96/-39 index 0.88/-44 little 0.94/-47
+    0.40Hz read 0.81/-60 index 0.75/-65 little 0.79/-69
+    0.50Hz read 0.68/+286 index 0.63/+279 little 0.66/+275
+    0.75Hz read 0.38/+257 index 0.36/+245 little 0.37/+238
+    1.00Hz read 0.23/-120 index 0.21/-137 little 0.20/-146
+
+== steps (sysstep): t50 / t90 (s) of reading vs fingers
+step(SDK)  read t50/t90 | index t50/t90 move | little t50/t90 move
+ -14  0.38/0.74 | 0.39/0.78 -5.8 | 0.42/0.78 -11.2
+ -10  0.54/0.81 | 0.56/0.81 -3.8 | 0.58/0.82 -7.2
+  -7  0.49/0.75 | 0.54/0.81 -2.7 | 0.57/0.81 -5.1
+  -6  0.50/0.73 | 0.54/0.73 -2.3 | 0.56/0.73 -4.2
+  -5  0.43/0.71 | 0.46/0.71 -1.9 | 0.50/0.72 -3.4
+  -3  0.23/0.43 | 0.33/0.56 -1.0 | 0.38/0.61 -1.6
+  +3  0.35/0.46 | 0.38/0.50 +0.9 | 0.45/0.50 +1.4
+  +5  0.40/0.53 | 0.42/0.53 +1.5 | 0.45/0.53 +2.6
+  +6  0.39/0.63 | 0.42/0.64 +2.4 | 0.44/0.64 +4.3
+  +7  0.41/0.63 | 0.44/0.63 +2.4 | 0.45/0.63 +4.6
+ +10  0.42/0.78 | 0.48/0.79 +4.2 | 0.48/0.79 +8.0
+ +14  0.30/0.71 | 0.34/0.74 +6.1 | 0.34/0.74 +11.8
